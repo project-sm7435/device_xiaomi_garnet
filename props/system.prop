@@ -9,6 +9,9 @@ ro.vold.umsdirtyratio=20
 # CNE
 persist.vendor.cne.feature=1
 
+# Camera 
+persist.camera.aux.packagelist=*
+
 # Device
 ro.product.mod_device=garnet_global
 
