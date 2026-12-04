@@ -8,3 +8,5 @@ dontaudit {
 
 dontaudit untrusted_app ashmem_device:chr_file open;
 
+dontaudit kernel device:dir write;
+
