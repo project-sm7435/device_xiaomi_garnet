@@ -12,3 +12,7 @@ allow vendor_init proc_swappiness:file w_file_perms;
 allow init proc_swappiness:file w_file_perms;
 
 allow init vendor_sysfs_sd:file rw_file_perms;
+
+# SSR & Modem
+set_prop(vendor_init, vendor_ssr_prop)
+set_prop(vendor_init, vendor_modem_diag_prop)
