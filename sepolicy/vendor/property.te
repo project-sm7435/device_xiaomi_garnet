@@ -22,7 +22,3 @@ vendor_public_prop(vendor_thermal_normal_prop)
 
 # Bluetooth
 vendor_public_prop(vendor_bt_stack_prop)
-
-# SSR & Modem
-vendor_internal_prop(vendor_ssr_prop)
-vendor_internal_prop(vendor_modem_diag_prop)
