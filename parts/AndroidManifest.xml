@@ -148,6 +148,15 @@
                 android:value="parts_display_group" />
         </activity>
 
+        <activity
+            android:name=".touch.TouchPerAppActivity"
+            android:label="@string/touch_per_app_title"
+            android:exported="false" />
+
+        <service
+            android:name=".touch.TouchMonitorService"
+            android:exported="false" />
+
         <!-- Auto HBM activity -->
         <activity
             android:name=".autohbm.AutoHbmActivity"

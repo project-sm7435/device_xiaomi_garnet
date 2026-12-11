@@ -1,5 +1,6 @@
 package org.lineageos.settings.touch;
 
+import android.content.Intent;
 import android.content.SharedPreferences;
 import android.os.Bundle;
 import android.widget.CompoundButton;
@@ -24,13 +25,37 @@ public class TouchSettingsFragment extends SettingsBasePreferenceFragment
         setPreferencesFromResource(R.xml.touch_settings, rootKey);
         mPrefs = PreferenceManager.getDefaultSharedPreferences(requireContext());
 
+        boolean gameSupported = TouchUtils.isGameModeSupported();
+
         MainSwitchPreference gameMode = findPreference(TouchUtils.KEY_GAME_MODE);
         if (gameMode != null) {
-            if (!TouchUtils.isGameModeSupported()) {
+            if (!gameSupported) {
                 getPreferenceScreen().removePreference(gameMode);
             } else {
                 gameMode.setChecked(mPrefs.getBoolean(TouchUtils.KEY_GAME_MODE, false));
                 gameMode.addOnSwitchChangeListener(this);
+            }
+        }
+
+        SwitchPreferenceCompat autoBoost = findPreference(TouchUtils.KEY_AUTO_BOOST);
+        if (autoBoost != null) {
+            if (!gameSupported) {
+                getPreferenceScreen().removePreference(autoBoost);
+            } else {
+                autoBoost.setChecked(mPrefs.getBoolean(TouchUtils.KEY_AUTO_BOOST, true));
+                autoBoost.setOnPreferenceChangeListener(this);
+            }
+        }
+
+        Preference perApp = findPreference(TouchUtils.KEY_PER_APP_BOOST);
+        if (perApp != null) {
+            if (!gameSupported) {
+                getPreferenceScreen().removePreference(perApp);
+            } else {
+                perApp.setOnPreferenceClickListener(p -> {
+                    startActivity(new Intent(requireContext(), TouchPerAppActivity.class));
+                    return true;
+                });
             }
         }
 
@@ -69,12 +94,18 @@ public class TouchSettingsFragment extends SettingsBasePreferenceFragment
     public void onCheckedChanged(CompoundButton buttonView, boolean isChecked) {
         mPrefs.edit().putBoolean(TouchUtils.KEY_GAME_MODE, isChecked).apply();
         TouchUtils.setGameMode(isChecked);
+        TouchUtils.startService(requireContext());
     }
 
     @Override
     public boolean onPreferenceChange(Preference preference, Object newValue) {
         String key = preference.getKey();
-        if (TouchUtils.KEY_SUPER_RES.equals(key)) {
+        if (TouchUtils.KEY_AUTO_BOOST.equals(key)) {
+            boolean enabled = (Boolean) newValue;
+            mPrefs.edit().putBoolean(TouchUtils.KEY_AUTO_BOOST, enabled).apply();
+            TouchUtils.startService(requireContext());
+            return true;
+        } else if (TouchUtils.KEY_SUPER_RES.equals(key)) {
             boolean enabled = (Boolean) newValue;
             mPrefs.edit().putBoolean(TouchUtils.KEY_SUPER_RES, enabled).apply();
             TouchUtils.setSuperResolution(enabled);
