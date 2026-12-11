@@ -116,4 +116,19 @@
         <item>10000</item>
     </string-array>
 
+
+    <!-- Touch edge mode -->
+    <string-array name="touch_edge_mode_entries">
+        <item>Off</item>
+        <item>Portrait</item>
+        <item>Landscape (90°)</item>
+        <item>Landscape (270°)</item>
+    </string-array>
+    <string-array name="touch_edge_mode_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+    </string-array>
+
 </resources>
