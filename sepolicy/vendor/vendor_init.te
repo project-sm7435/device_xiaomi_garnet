@@ -1,0 +1,3 @@
+# FocalTech / Xiaomi touch controls
+allow vendor_init proc_touchpanel:file setattr;
+allow vendor_init sysfs_touch_rate:file setattr;
