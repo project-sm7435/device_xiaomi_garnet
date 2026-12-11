@@ -1,17 +1,27 @@
 package org.lineageos.settings.touch;
 
 import android.content.Context;
+import android.content.Intent;
 import android.content.SharedPreferences;
+import android.content.pm.ApplicationInfo;
+import android.content.pm.PackageManager;
+import android.os.UserHandle;
 import android.util.Log;
 
 import androidx.preference.PreferenceManager;
 
 import org.lineageos.settings.utils.FileUtils;
 
+import java.util.HashSet;
+import java.util.Set;
+
 public final class TouchUtils {
     private static final String TAG = "TouchUtils";
 
     public static final String KEY_GAME_MODE = "touch_game_mode";
+    public static final String KEY_AUTO_BOOST = "touch_auto_boost";
+    public static final String KEY_PER_APP_BOOST = "touch_per_app_boost";
+    public static final String KEY_BOOST_APPS = "touch_boost_apps";
     public static final String KEY_SUPER_RES = "touch_super_resolution";
     public static final String KEY_EDGE_MODE = "touch_edge_mode";
     public static final String KEY_POCKET_MODE = "touch_pocket_mode";
@@ -67,6 +77,39 @@ public final class TouchUtils {
         }
     }
 
+    public static boolean isGamePackage(Context context, String packageName) {
+        if (packageName == null || packageName.isEmpty()) return false;
+        try {
+            ApplicationInfo info = context.getPackageManager().getApplicationInfo(packageName, 0);
+            return info.category == ApplicationInfo.CATEGORY_GAME
+                    || (info.flags & ApplicationInfo.FLAG_IS_GAME) != 0;
+        } catch (PackageManager.NameNotFoundException e) {
+            return false;
+        }
+    }
+
+    public static boolean shouldBoostForPackage(Context context, String packageName) {
+        SharedPreferences prefs = PreferenceManager.getDefaultSharedPreferences(context);
+        if (prefs.getBoolean(KEY_GAME_MODE, false)) {
+            return true;
+        }
+        if (!prefs.getBoolean(KEY_AUTO_BOOST, true)) {
+            return false;
+        }
+        Set<String> selectedApps = prefs.getStringSet(KEY_BOOST_APPS, new HashSet<>());
+        if (selectedApps.contains(packageName)) {
+            return true;
+        }
+        return isGamePackage(context, packageName);
+    }
+
+    public static void startService(Context context) {
+        if (isGameModeSupported()) {
+            context.startServiceAsUser(new Intent(context, TouchMonitorService.class),
+                    UserHandle.CURRENT);
+        }
+    }
+
     public static void restorePreferences(Context context) {
         SharedPreferences prefs = PreferenceManager.getDefaultSharedPreferences(context);
         boolean gameMode = prefs.getBoolean(KEY_GAME_MODE, false);
@@ -81,5 +124,6 @@ public final class TouchUtils {
         setSuperResolution(superRes);
         setEdgeMode(edgeMode);
         setPocketMode(pocketMode);
+        startService(context);
     }
 }

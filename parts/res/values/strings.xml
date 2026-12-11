@@ -190,5 +190,10 @@
     <string name="touch_edge_mode_title">Edge mistouch prevention</string>
     <string name="touch_pocket_mode_title">Pocket mistouch prevention</string>
     <string name="touch_pocket_mode_summary">Block accidental touches when the device is in a pocket</string>
+    <string name="touch_auto_boost_title">Auto-enable for games &amp; selected apps</string>
+    <string name="touch_auto_boost_summary">Automatically enable touch boost when opening detected games or chosen apps</string>
+    <string name="touch_per_app_title">Per-app touch boost</string>
+    <string name="touch_per_app_summary">Choose which apps should auto-enable touch sampling boost</string>
+    <string name="touch_search_apps_hint">Search apps</string>
 
 </resources>
