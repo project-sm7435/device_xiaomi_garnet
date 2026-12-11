@@ -1,0 +1,6 @@
+cc_library_shared {
+    name: "libhash_memory_shim",
+    srcs: ["libhash_memory_shim.cpp"],
+    compile_multilib: "64",
+    system_ext_specific: true,
+}
