@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <com.android.settingslib.widget.LayoutPreference
+        android:key="touch_hero_banner"
+        android:layout="@layout/touch_hero_banner"
+        android:selectable="false" />
+
+    <com.android.settingslib.widget.MainSwitchPreference
+        android:key="touch_game_mode"
+        android:title="@string/touch_game_mode_title"
+        android:defaultValue="false" />
+
+    <androidx.preference.SwitchPreferenceCompat
+        android:key="touch_super_resolution"
+        android:title="@string/touch_super_res_title"
+        android:summary="@string/touch_super_res_summary"
+        android:defaultValue="true" />
+
+    <androidx.preference.ListPreference
+        android:key="touch_edge_mode"
+        android:title="@string/touch_edge_mode_title"
+        android:entries="@array/touch_edge_mode_entries"
+        android:entryValues="@array/touch_edge_mode_values"
+        android:defaultValue="0"
+        app:useSimpleSummaryProvider="true" />
+
+    <androidx.preference.SwitchPreferenceCompat
+        android:key="touch_pocket_mode"
+        android:title="@string/touch_pocket_mode_title"
+        android:summary="@string/touch_pocket_mode_summary"
+        android:defaultValue="false" />
+
+</PreferenceScreen>
