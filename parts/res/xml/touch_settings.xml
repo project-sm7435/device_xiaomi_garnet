@@ -14,6 +14,17 @@
         android:defaultValue="false" />
 
     <androidx.preference.SwitchPreferenceCompat
+        android:key="touch_auto_boost"
+        android:title="@string/touch_auto_boost_title"
+        android:summary="@string/touch_auto_boost_summary"
+        android:defaultValue="true" />
+
+    <androidx.preference.Preference
+        android:key="touch_per_app_boost"
+        android:title="@string/touch_per_app_title"
+        android:summary="@string/touch_per_app_summary" />
+
+    <androidx.preference.SwitchPreferenceCompat
         android:key="touch_super_resolution"
         android:title="@string/touch_super_res_title"
         android:summary="@string/touch_super_res_summary"
