@@ -196,9 +196,15 @@ ro.media.xml_variant.profiles=_parrot_v0
 debug.sdm.support_writeback=0
 
 # Perf
+log.tag.vendor.qti.hardware.servicetrackeraidl-service=E
+ro.vendor.beluga.c=0x4800
+ro.vendor.beluga.p=0x3
+ro.vendor.beluga.s=0x900
+ro.vendor.beluga.t=0x240
 ro.vendor.extension_library=libqti-perfd-client.so
-ro.vendor.perf-hal.ver=2.3
+ro.vendor.perf-hal.ver=3
 ro.vendor.perf.scroll_opt=1
+ro.vendor.qspm.enable=true
 vendor.perf.framepacing.enable=1
 
 # Radio
