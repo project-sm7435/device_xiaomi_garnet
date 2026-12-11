@@ -28,3 +28,7 @@ type proc_walt, fs_type, proc_type;
 
 # Wifi
 type vendor_mac_vendor_data_file, data_file_type, file_type, mlstrustedobject;
+
+# FocalTech / Xiaomi touch controls
+type proc_touchpanel, fs_type, proc_type;
+type sysfs_touch_rate, fs_type, sysfs_type;
