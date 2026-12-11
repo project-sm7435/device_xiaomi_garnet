@@ -178,4 +178,17 @@
     <string name="thermal_search_hint_short">Search\u2026</string>
     <string name="thermal_profile_footer">The selected profile is applied automatically while the app is in use.</string>
 
+
+    <!-- Touch & Game Control Settings -->
+    <string name="touch_settings_title">Touch &amp; Game Control</string>
+    <string name="touch_settings_summary">Configure touch sampling boost, 16x super resolution, and mistouch prevention</string>
+    <string name="touch_hero_title">2160Hz instant touch sampling rate\n16x super resolution touch control</string>
+    <string name="touch_hero_summary">Thanks to 16 times more precise than normal screen control, the screen can bring faster and more stable game control.</string>
+    <string name="touch_game_mode_title">Touch boost &amp; game mode</string>
+    <string name="touch_super_res_title">16x super resolution touch</string>
+    <string name="touch_super_res_summary">Use 16x sub-pixel touch precision for smoother aiming and scrolling</string>
+    <string name="touch_edge_mode_title">Edge mistouch prevention</string>
+    <string name="touch_pocket_mode_title">Pocket mistouch prevention</string>
+    <string name="touch_pocket_mode_summary">Block accidental touches when the device is in a pocket</string>
+
 </resources>

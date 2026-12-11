@@ -33,6 +33,7 @@ import android.view.Display;
 import android.view.Display.HdrCapabilities;
 
 import org.lineageos.settings.thermal.ThermalUtils;
+import org.lineageos.settings.touch.TouchUtils;
 
 public class BootCompletedReceiver extends BroadcastReceiver {
     private static final boolean DEBUG = false;
@@ -54,6 +55,7 @@ public class BootCompletedReceiver extends BroadcastReceiver {
     private static void onLockedBootCompleted(Context context) {
             ThermalUtils.startService(context);
             overrideHdrTypes(context);
+            TouchUtils.restorePreferences(context);
     }
 
     private static void overrideHdrTypes(Context context) {
