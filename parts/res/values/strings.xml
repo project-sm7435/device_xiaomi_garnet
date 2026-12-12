@@ -196,4 +196,16 @@
     <string name="touch_per_app_summary">Choose which apps should auto-enable touch sampling boost</string>
     <string name="touch_search_apps_hint">Search apps</string>
 
+
+    <!-- Smart Charging -->
+    <string name="charging_title">Smart charging</string>
+    <string name="charging_summary">Thermal protection, emergency turbo, and heavy-load control</string>
+    <string name="charging_smart_title">Use smart charging</string>
+    <string name="charging_emergency_title">Emergency charging</string>
+    <string name="charging_emergency_summary">Hold full 67W charging up to 41.5°C when battery is at or below 15% until it reaches 25%</string>
+    <string name="charging_heavy_load_title">Heavy load smart charging</string>
+    <string name="charging_heavy_load_summary">Limit charging heat aggressively while gaming, benchmarking, or using the camera with screen on</string>
+    <string name="charging_footer_info">Thermal Guard (43.0°C) stays active automatically to protect battery health even when smart charging is off.</string>
+    <string name="charging_night_title">Smart charging at night</string>
+    <string name="charging_night_summary">Pause charging at 80% overnight (22:00–05:30) and finish to 100% before morning</string>
 </resources>
