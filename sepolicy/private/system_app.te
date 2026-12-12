@@ -1,0 +1,3 @@
+
+# Smart Charging
+set_prop(system_app, garnet_charging_prop)

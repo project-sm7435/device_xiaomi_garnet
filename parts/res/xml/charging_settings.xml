@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <com.android.settingslib.widget.LayoutPreference
+        android:key="charging_hero_banner"
+        android:layout="@layout/charging_hero_banner"
+        android:selectable="false" />
+
+    <com.android.settingslib.widget.MainSwitchPreference
+        android:key="charging_smart"
+        android:title="@string/charging_smart_title"
+        android:defaultValue="true" />
+
+    <SwitchPreferenceCompat
+        android:key="charging_emergency"
+        android:title="@string/charging_emergency_title"
+        android:summary="@string/charging_emergency_summary"
+        android:defaultValue="true" />
+
+    <SwitchPreferenceCompat
+        android:key="charging_heavy_load"
+        android:title="@string/charging_heavy_load_title"
+        android:summary="@string/charging_heavy_load_summary"
+        android:defaultValue="true" />
+
+    <SwitchPreferenceCompat
+        android:key="charging_night"
+        android:title="@string/charging_night_title"
+        android:summary="@string/charging_night_summary"
+        android:defaultValue="true" />
+
+    <com.android.settingslib.widget.FooterPreference
+        android:key="charging_footer"
+        android:title="@string/charging_footer_info"
+        android:selectable="false" />
+
+</PreferenceScreen>
