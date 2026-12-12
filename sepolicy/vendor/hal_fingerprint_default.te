@@ -1,0 +1,3 @@
+# Allow fingerprint HAL to request QTI Perf2 boosts
+hal_client_domain(hal_fingerprint_default, vendor_hal_perf)
+

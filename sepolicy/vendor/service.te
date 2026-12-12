@@ -1,2 +1,6 @@
 type vendor_hal_alarmaidl_service, service_manager_type, hal_service_type;
 type hal_misys_service, hal_service_type, service_manager_type;
+
+# PowerOpt AIDL service
+type vendor_hal_poweroptservice_service, hal_service_type, protected_service, service_manager_type;
+
