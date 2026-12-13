@@ -1602,7 +1602,7 @@ system_ext/lib64/vendor.qti.hardware.iop@2.0.so
 system_ext/lib64/vendor.qti.hardware.limits@1.0.so;MODULE_SUFFIX=_system_ext
 system_ext/lib64/vendor.qti.hardware.limits@1.1.so;MODULE_SUFFIX=_system_ext
 system_ext/lib64/vendor.qti.qspmhal-V1-ndk.so;MODULE_SUFFIX=_system_ext
-system_ext/lib64/vendor.qti.qspmhal@1.0.so
+system_ext/lib64/vendor.qti.qspmhal@1.0.so;MODULE_SUFFIX=_system_ext
 vendor/bin/hw/vendor.qti.hardware.iop@2.0-service
 vendor/bin/hw/vendor.qti.hardware.perf2-hal-service
 vendor/bin/hw/vendor.qti.hardware.servicetrackeraidl-service
