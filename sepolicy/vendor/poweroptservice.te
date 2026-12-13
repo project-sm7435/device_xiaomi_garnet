@@ -1,3 +1,4 @@
 # Allow AIDL IPowerModule service registration and client access
 hal_attribute_service(vendor_hal_poweroptservice, vendor_hal_poweroptservice_service)
 
+binder_use(vendor_hal_poweroptservice_qti)
