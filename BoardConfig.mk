@@ -116,9 +116,7 @@ BOARD_KERNEL_CMDLINE := \
     disable_dma32=on \
     sysctl.kernel.firmware_config.force_sysfs_fallback=1 \
     bootinfo.fingerprint=$(LINEAGE_VERSION) \
-    swinfo.fingerprint=$(LINEAGE_VERSION) \
-    rcu_nocbs=0-7 \
-    rcutree.enable_rcu_lazy=1
+    swinfo.fingerprint=$(LINEAGE_VERSION)
 
 BOARD_BOOTCONFIG := \
     androidboot.hardware=qcom \
