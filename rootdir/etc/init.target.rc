@@ -28,7 +28,6 @@
 #
 
 import /vendor/etc/init/hw/init.qti.kernel.rc
-import /vendor/etc/init/hw/init.mi_thermald.rc
 import /vendor/etc/init/hw/init.batterysecret.rc
 import /system/etc/init/init.factory.rc
 import /vendor/etc/init/init.charge_logger.rc
@@ -53,14 +52,6 @@ on init
      # Initial cpuctl
     chmod 0666 /dev/cpuctl/background/cpu.shares
     chmod 0666 /dev/cpuctl/top-app/cpu.shares
-
-on early-fs
-    start vold
-    # Xiaomi Thermal Profiles permissions
-    chmod 0664 /sys/class/thermal/thermal_message/sconfig
-    chown system system /sys/class/thermal/thermal_message/sconfig
-    chmod 0666 /sys/class/thermal/thermal_message/temp_state
-    chown system system /sys/class/thermal/thermal_message/temp_state
 
 on fs
     start hwservicemanager
@@ -178,11 +169,6 @@ on early-boot
     verity_update_state
 
 on boot
-    chown system system /sys/class/thermal/thermal_message/sconfig
-    chown system system /sys/class/thermal/thermal_message/charger_temp
-    chown system system /sys/class/thermal/thermal_message/board_sensor_temp_comp
-    chown system system /sys/class/thermal/thermal_message/cpu_nolimit_temp
-    chown system system /sys/class/thermal/thermal_message/balance_mode
     chown cameraserver cameraserver /sys/class/thermal/thermal_message/flash_state
     chown system system /sys/module/perf_helper/mimd/mimdtrigger
     write /dev/cpuset/audio-app/cpus 0-7
