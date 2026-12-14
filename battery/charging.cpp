@@ -14,7 +14,8 @@
 #define S_NODE "/sys/class/power_supply/battery/status"
 #define L_NODE "/sys/class/power_supply/battery/charge_control_limit"
 #define NIGHT_NODE "/sys/class/qcom-battery/night_charging"
-#define SCONFIG_NODE "/sys/class/thermal/thermal_message/sconfig"
+#define GPUCLK_NODE "/sys/class/kgsl/kgsl-3d0/gpuclk"
+#define HEAVY_GPU_HZ 500000000
 #define BRIGHTNESS_NODE "/sys/class/backlight/panel0-backlight/brightness"
 
 #define PROP_SMART "persist.sys.garnet.charging.smart"
@@ -90,9 +91,10 @@ static void sync_night_charging(int want_night) {
          want_night, cur, ok ? "" : " | write failed");
 }
 
-static bool is_heavy_sconfig(int sc) {
-    // ThermalUtils: 9=Gaming, 10=Benchmark, 12=Camera
-    return sc == 9 || sc == 10 || sc == 12;
+static bool is_heavy_gpu() {
+    long long hz = 0;
+    std::ifstream f(GPUCLK_NODE);
+    return (f >> hz) && hz >= HEAVY_GPU_HZ;
 }
 
 static int normal_tier(int t) {
@@ -173,12 +175,10 @@ int main() {
         int cap = -1;
         read_int(C_NODE, cap);
 
-        int sconfig = 0;
-        read_int(SCONFIG_NODE, sconfig);
-
         int brightness = 0;
         bool screen_on = read_int(BRIGHTNESS_NODE, brightness) && brightness > 0;
-        bool heavy_active = heavy_en && screen_on && is_heavy_sconfig(sconfig);
+        bool heavy_gpu = screen_on && is_heavy_gpu();
+        bool heavy_active = heavy_en && heavy_gpu;
 
         // Priority 0 (Safety): Thermal Guard is always active
         if (t >= GUARD_ON) {
@@ -239,9 +239,9 @@ int main() {
         }
 
         if (state != prev_state) {
-            LOGI("state %s -> %s | %d.%dC cap=%d%% sc=%d scr=%d night=%d | want=%d",
+            LOGI("state %s -> %s | %d.%dC cap=%d%% gpu_heavy=%d scr=%d night=%d | want=%d",
                  state_name(prev_state), state_name(state),
-                 t / 10, t % 10, cap, sconfig, screen_on ? 1 : 0, want_night, want);
+                 t / 10, t % 10, cap, heavy_gpu ? 1 : 0, screen_on ? 1 : 0, want_night, want);
             prev_state = state;
         }
 
