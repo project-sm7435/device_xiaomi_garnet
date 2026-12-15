@@ -8,7 +8,7 @@ init_daemon_domain(charging)
 allow charging vendor_sysfs_battery_supply:dir r_dir_perms;
 allow charging vendor_sysfs_battery_supply:file rw_file_perms;
 
-# Allow reading thermal sconfig for Heavy Load smart charging
+# Allow reading quiet_therm skin temperature for Heavy Load smart charging
 r_dir_file(charging, sysfs_thermal)
 
 # Allow reading panel backlight brightness for screen ON/OFF detection
@@ -21,7 +21,3 @@ get_prop(charging, garnet_charging_prop)
 # Allow controlling Xiaomi hardware night_charging (80% overnight hold)
 allow charging vendor_sysfs_qcom_battery:dir r_dir_perms;
 allow charging vendor_sysfs_qcom_battery:file rw_file_perms;
-
-# Allow reading GPU clock for Heavy Load smart charging
-allow charging vendor_sysfs_kgsl:dir r_dir_perms;
-allow charging vendor_sysfs_kgsl_gpuclk:file r_file_perms;
