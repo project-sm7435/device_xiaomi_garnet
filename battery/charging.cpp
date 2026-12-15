@@ -1,5 +1,7 @@
 #include <chrono>
+#include <cstring>
 #include <ctime>
+#include <dirent.h>
 #include <fstream>
 #include <string>
 #include <thread>
@@ -14,8 +16,6 @@
 #define S_NODE "/sys/class/power_supply/battery/status"
 #define L_NODE "/sys/class/power_supply/battery/charge_control_limit"
 #define NIGHT_NODE "/sys/class/qcom-battery/night_charging"
-#define GPUCLK_NODE "/sys/class/kgsl/kgsl-3d0/gpuclk"
-#define HEAVY_GPU_HZ 500000000
 #define BRIGHTNESS_NODE "/sys/class/backlight/panel0-backlight/brightness"
 
 #define PROP_SMART "persist.sys.garnet.charging.smart"
@@ -23,16 +23,18 @@
 #define PROP_HEAVY "persist.sys.garnet.charging.heavy_load"
 #define PROP_NIGHT "persist.sys.garnet.charging.night"
 
-#define HYST 10            // 1.0C cooling hysteresis per step
-#define GUARD_ON 430       // 43.0C Thermal Guard trigger
-#define GUARD_OFF 415      // 41.5C Thermal Guard exit
-#define EMERG_CAP_ON 15    // <= 15% Emergency trigger
-#define EMERG_CAP_OFF 25   // >= 25% Emergency exit
-#define EMERG_TEMP_MAX 415 // 41.5C Emergency ceiling
+#define HYST 10             // 1.0C cooling hysteresis per step
+#define GUARD_ON 430        // 43.0C Thermal Guard trigger
+#define GUARD_OFF 415       // 41.5C Thermal Guard release
+#define EMERG_CAP_ON 15     // <= 15% enter Emergency
+#define EMERG_CAP_OFF 25    // >= 25% exit Emergency
+#define EMERG_TEMP_MAX 415  // 41.5C max temp for Emergency
+#define SKIN_HEAVY_ON 45000  // 45.0C quiet_therm (~40.5C batt) enter Heavy Load
+#define SKIN_HEAVY_OFF 42500 // 42.5C quiet_therm (~38.0C batt) exit Heavy Load
 
 enum State {
-    STATE_OFF = 0,
-    STATE_NORMAL,
+    STATE_NORMAL = 0,
+    STATE_OFF,
     STATE_EMERGENCY,
     STATE_HEAVY,
     STATE_GUARD,
@@ -42,16 +44,10 @@ static const char* state_name(State s) {
     switch (s) {
         case STATE_GUARD:     return "GUARD";
         case STATE_HEAVY:     return "HEAVY";
-        case STATE_EMERGENCY: return "EMERG";
-        case STATE_NORMAL:    return "NORMAL";
-        default:              return "OFF";
+        case STATE_EMERGENCY: return "EMERGENCY";
+        case STATE_OFF:       return "OFF";
+        default:              return "NORMAL";
     }
-}
-
-static bool get_prop_bool(const char* key, bool def) {
-    char val[PROP_VALUE_MAX] = {0};
-    if (__system_property_get(key, val) <= 0) return def;
-    return val[0] == '1' || val[0] == 't' || val[0] == 'T';
 }
 
 static bool read_int(const char* path, int& v) {
@@ -59,10 +55,9 @@ static bool read_int(const char* path, int& v) {
     return static_cast<bool>(f >> v);
 }
 
-static bool read_str(const char* path, std::string& out) {
+static bool read_str(const char* path, std::string& s) {
     std::ifstream f(path);
-    if (!f.is_open()) return false;
-    return static_cast<bool>(std::getline(f, out));
+    return static_cast<bool>(f >> s);
 }
 
 static bool write_int(const char* path, int v) {
@@ -73,28 +68,42 @@ static bool write_int(const char* path, int v) {
     return f.good();
 }
 
+static bool get_prop_bool(const char* key, bool def_val) {
+    char val[PROP_VALUE_MAX] = {};
+    if (__system_property_get(key, val) <= 0) return def_val;
+    return std::strcmp(val, "1") == 0 || std::strcmp(val, "true") == 0;
+}
+
+static std::string find_quiet_therm_node() {
+    DIR* dir = opendir("/sys/class/thermal");
+    if (!dir) return "";
+    struct dirent* ent;
+    std::string result;
+    while ((ent = readdir(dir)) != nullptr) {
+        if (std::strncmp(ent->d_name, "thermal_zone", 12) != 0) continue;
+        std::string base = std::string("/sys/class/thermal/") + ent->d_name;
+        std::string type;
+        if (read_str((base + "/type").c_str(), type) && type == "quiet_therm") {
+            result = base + "/temp";
+            break;
+        }
+    }
+    closedir(dir);
+    return result;
+}
+
 static bool is_night_window() {
     std::time_t now = std::time(nullptr);
     struct tm lt {};
     if (!localtime_r(&now, &lt)) return false;
-    if (lt.tm_year + 1900 < 2024) return false; // skip until RTC synced
     int mins = lt.tm_hour * 60 + lt.tm_min;
-    // 22:00 (1320) -> 05:30 (330)
     return mins >= (22 * 60) || mins < (5 * 60 + 30);
 }
 
-static void sync_night_charging(int want_night) {
+static void sync_night_charging(int want) {
     int cur = -1;
-    if (read_int(NIGHT_NODE, cur) && cur == want_night) return;
-    bool ok = write_int(NIGHT_NODE, want_night);
-    LOGI("night_charging -> %d (was %d)%s",
-         want_night, cur, ok ? "" : " | write failed");
-}
-
-static bool is_heavy_gpu() {
-    long long hz = 0;
-    std::ifstream f(GPUCLK_NODE);
-    return (f >> hz) && hz >= HEAVY_GPU_HZ;
+    if (read_int(NIGHT_NODE, cur) && cur == want) return;
+    write_int(NIGHT_NODE, want);
 }
 
 static int normal_tier(int t) {
@@ -130,10 +139,13 @@ static int heavy_threshold(int idx) {
 int main() {
     bool thermal_guard = false;
     bool emergency_active = false;
+    bool heavy_active = false;
     int normal_want = 0;
     int heavy_want = 5;
     State prev_state = STATE_NORMAL;
     int last_log_key = -1;
+
+    std::string skin_node = find_quiet_therm_node();
 
     int init_cur = -1;
     if (read_int(L_NODE, init_cur) &&
@@ -142,7 +154,8 @@ int main() {
         normal_want = init_cur;
     }
 
-    LOGI("smart charging daemon started");
+    LOGI("smart charging daemon started (skin=%s)",
+         skin_node.empty() ? "none" : skin_node.c_str());
 
     while (true) {
         int t = 0;
@@ -159,6 +172,7 @@ int main() {
         if (discharging) {
             thermal_guard = false;
             emergency_active = false;
+            heavy_active = false;
             normal_want = 0;
             heavy_want = 5;
             prev_state = STATE_NORMAL;
@@ -172,40 +186,47 @@ int main() {
         bool heavy_en = smart_en && get_prop_bool(PROP_HEAVY, true);
         bool night_en = smart_en && get_prop_bool(PROP_NIGHT, true);
 
-        int cap = -1;
+        int cap = 50;
         read_int(C_NODE, cap);
 
         int brightness = 0;
         bool screen_on = read_int(BRIGHTNESS_NODE, brightness) && brightness > 0;
-        bool heavy_gpu = screen_on && is_heavy_gpu();
-        bool heavy_active = heavy_en && heavy_gpu;
 
-        // Priority 0 (Safety): Thermal Guard is always active
-        if (t >= GUARD_ON) {
+        if (skin_node.empty()) skin_node = find_quiet_therm_node();
+        int skin_mc = 0;
+        bool has_skin = !skin_node.empty() && read_int(skin_node.c_str(), skin_mc);
+        if (has_skin && skin_mc > 0 && skin_mc < 1000) skin_mc *= 1000;
+
+        if (!heavy_en || !screen_on || !has_skin) {
+            heavy_active = false;
+        } else if (!heavy_active && skin_mc >= SKIN_HEAVY_ON) {
+            heavy_active = true;
+        } else if (heavy_active && skin_mc <= SKIN_HEAVY_OFF) {
+            heavy_active = false;
+        }
+
+        // Priority 0: Thermal Guard (always active)
+        if (!thermal_guard && t >= GUARD_ON) {
             thermal_guard = true;
-        } else if (t <= GUARD_OFF) {
+        } else if (thermal_guard && t <= GUARD_OFF) {
             thermal_guard = false;
         }
 
-        // Priority 2: Emergency Charging latch
-        if (emerg_en && cap >= 0) {
-            if (!emergency_active && cap <= EMERG_CAP_ON &&
-                !heavy_active && t < EMERG_TEMP_MAX) {
-                emergency_active = true;
-            } else if (emergency_active &&
-                       (cap >= EMERG_CAP_OFF || t >= EMERG_TEMP_MAX)) {
-                emergency_active = false;
-            }
-        } else {
+        // Priority 2: Emergency Charging
+        if (!emerg_en || heavy_active || thermal_guard || t >= EMERG_TEMP_MAX) {
+            emergency_active = false;
+        } else if (!emergency_active && cap <= EMERG_CAP_ON) {
+            emergency_active = true;
+        } else if (emergency_active && cap >= EMERG_CAP_OFF) {
             emergency_active = false;
         }
 
-        // Hardware Night Charging (hold 80% during 22:00-05:30 unless Emergency)
+        // Hardware night charging (paused during Emergency)
         int want_night = (night_en && !emergency_active && is_night_window()) ? 1 : 0;
         sync_night_charging(want_night);
 
-        State state = STATE_OFF;
-        int want = 0;
+        State state;
+        int want;
 
         if (thermal_guard) {
             state = STATE_GUARD;
@@ -239,9 +260,10 @@ int main() {
         }
 
         if (state != prev_state) {
-            LOGI("state %s -> %s | %d.%dC cap=%d%% gpu_heavy=%d scr=%d night=%d | want=%d",
+            LOGI("state %s -> %s | batt=%d.%dC skin=%d.%dC cap=%d%% scr=%d night=%d | want=%d",
                  state_name(prev_state), state_name(state),
-                 t / 10, t % 10, cap, heavy_gpu ? 1 : 0, screen_on ? 1 : 0, want_night, want);
+                 t / 10, t % 10, skin_mc / 1000, (skin_mc % 1000) / 100,
+                 cap, screen_on ? 1 : 0, want_night, want);
             prev_state = state;
         }
 
@@ -249,8 +271,10 @@ int main() {
         read_int(L_NODE, cur);
 
         if (last_log_key == -1) {
-            LOGI("[%s] %d.%dC cap=%d%% night=%d | want %d | now %d",
-                 state_name(state), t / 10, t % 10, cap, want_night, want, cur);
+            LOGI("[%s] batt=%d.%dC skin=%d.%dC cap=%d%% night=%d | want %d | now %d",
+                 state_name(state), t / 10, t % 10,
+                 skin_mc / 1000, (skin_mc % 1000) / 100,
+                 cap, want_night, want, cur);
             last_log_key = 0;
         }
 
@@ -262,9 +286,10 @@ int main() {
             int key = static_cast<int>(state) * 100000 +
                       want * 10000 + (cur + 1) * 100 + (after + 1);
             if (key != last_log_key) {
-                LOGI("[%s] %d.%dC cap=%d%% night=%d | want %d | was %d | now %d%s",
-                     state_name(state), t / 10, t % 10, cap, want_night,
-                     want, cur, after, ok ? "" : " | write failed");
+                LOGI("[%s] batt=%d.%dC skin=%d.%dC cap=%d%% night=%d | want %d | was %d | now %d%s",
+                     state_name(state), t / 10, t % 10,
+                     skin_mc / 1000, (skin_mc % 1000) / 100,
+                     cap, want_night, want, cur, after, ok ? "" : " | write failed");
                 last_log_key = key;
             }
         }
