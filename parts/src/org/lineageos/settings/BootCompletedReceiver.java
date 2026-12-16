@@ -32,6 +32,7 @@ import android.util.Log;
 import android.view.Display;
 import android.view.Display.HdrCapabilities;
 
+import org.lineageos.settings.thermal.GameThermalUtils;
 import org.lineageos.settings.touch.TouchUtils;
 
 public class BootCompletedReceiver extends BroadcastReceiver {
@@ -64,5 +65,6 @@ public class BootCompletedReceiver extends BroadcastReceiver {
     }
 
     private static void onBootCompleted(Context context) {
+        GameThermalUtils.startService(context);
     }
 }

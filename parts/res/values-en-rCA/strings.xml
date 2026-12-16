@@ -165,15 +165,15 @@
     <string name="others_group_title">Others</string>
 
     <!-- Thermal profile descriptions -->
-    <string name="thermal_default_desc">System default behavior, with no per-app thermal tuning.</string>
-    <string name="thermal_benchmark_desc">Maximum performance with relaxed thermal limits. The device may heat up.</string>
-    <string name="thermal_browser_desc">Balanced tuning for browsing the web and reading.</string>
-    <string name="thermal_camera_desc">Tuned for taking photos and recording videos.</string>
-    <string name="thermal_dialer_desc">Light tuning for voice calls, with low heat and power use.</string>
-    <string name="thermal_gaming_desc">Sustained performance for games, allowing higher temperatures.</string>
-    <string name="thermal_navigation_desc">Steady tuning for maps and turn-by-turn navigation, even with the screen on for long periods.</string>
-    <string name="thermal_streaming_desc">Balanced tuning for long video and music streaming sessions.</string>
-    <string name="thermal_video_desc">Efficient tuning for local video playback, with low heat and power use.</string>
+    <string name="thermal_default_desc">Balanced performance and temperature</string>
+    <string name="thermal_benchmark_desc">Maximum performance for benchmarks</string>
+    <string name="thermal_browser_desc">Optimized for web browsing</string>
+    <string name="thermal_camera_desc">Optimized for camera use</string>
+    <string name="thermal_dialer_desc">Optimized for calls</string>
+    <string name="thermal_gaming_desc">Sustained performance for gaming</string>
+    <string name="thermal_navigation_desc">Optimized for navigation apps</string>
+    <string name="thermal_streaming_desc">Optimized for video calls and streaming</string>
+    <string name="thermal_video_desc">Optimized for video playback</string>
     <string name="thermal_search_hint">Search apps</string>
     <string name="thermal_search_hint_short">Search\u2026</string>
     <string name="thermal_profile_footer">The selected profile is applied automatically while the app is in use.</string>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:settings="http://schemas.android.com/apk/res-auto"
+    android:title="@string/game_thermal_title">
+
+    <com.android.settingslib.widget.LayoutPreference
+        android:key="thermal_hero_banner"
+        android:layout="@layout/thermal_hero_banner"
+        android:selectable="false" />
+
+    <PreferenceCategory
+        android:key="thermal_status_card"
+        settings:allowDividerAbove="true"
+        settings:allowDividerBelow="true">
+
+        <Preference
+            android:key="game_thermal_status"
+            android:title="@string/game_thermal_status_title"
+            android:selectable="false" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="thermal_per_app_card"
+        settings:allowDividerAbove="true"
+        settings:allowDividerBelow="true">
+
+        <Preference
+            android:key="game_thermal_per_app"
+            android:title="@string/game_thermal_per_app_title"
+            android:summary="@string/game_thermal_per_app_summary">
+            <intent
+                android:targetPackage="org.lineageos.settings"
+                android:targetClass="org.lineageos.settings.thermal.PerAppThermalActivity" />
+        </Preference>
+
+    </PreferenceCategory>
+
+</PreferenceScreen>

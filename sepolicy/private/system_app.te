@@ -1,3 +1,6 @@
 
 # Smart Charging
 set_prop(system_app, garnet_charging_prop)
+
+# Thermal Engine v2
+set_prop(system_app, system_thermal_gaming_prop)

@@ -1,3 +1,4 @@
 
 # Smart Charging
 system_public_prop(garnet_charging_prop)
+system_public_prop(system_thermal_gaming_prop)

@@ -13,3 +13,6 @@ persist.vendor.low.cutoff          u:object_r:vendor_persist_camera_prop:s0
 
 # Smart Charging
 persist.sys.garnet.charging.       u:object_r:garnet_charging_prop:s0
+
+# Thermal Engine v2
+sys.thermal.gaming    u:object_r:system_thermal_gaming_prop:s0
