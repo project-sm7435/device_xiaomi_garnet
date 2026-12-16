@@ -474,7 +474,15 @@ PRODUCT_PACKAGES += \
     android.hardware.thermal-service.qti
 
 PRODUCT_COPY_FILES += \
-    $(LOCAL_PATH)/configs/thermal-engine.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal-engine.conf
+    $(LOCAL_PATH)/configs/thermal/thermal-engine.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal-engine.conf \
+    $(LOCAL_PATH)/configs/thermal/thermal-engine-performance.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal-engine-performance.conf \
+    $(LOCAL_PATH)/configs/thermal/thermal-engine-browser.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal-engine-browser.conf \
+    $(LOCAL_PATH)/configs/thermal/thermal-engine-camera.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal-engine-camera.conf \
+    $(LOCAL_PATH)/configs/thermal/thermal-engine-dialer.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal-engine-dialer.conf \
+    $(LOCAL_PATH)/configs/thermal/thermal-engine-gaming.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal-engine-gaming.conf \
+    $(LOCAL_PATH)/configs/thermal/thermal-engine-navigation.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal-engine-navigation.conf \
+    $(LOCAL_PATH)/configs/thermal/thermal-engine-streaming.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal-engine-streaming.conf \
+    $(LOCAL_PATH)/configs/thermal/thermal-engine-video.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal-engine-video.conf
 
 # Touchscreen
 PRODUCT_COPY_FILES += \

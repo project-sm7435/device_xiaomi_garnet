@@ -131,4 +131,28 @@
         <item>3</item>
     </string-array>
 
+
+    <!-- Thermal Engine v2 -->
+    <string-array name="game_thermal_app_profile_entries">
+        <item>@string/thermal_default</item>
+        <item>@string/thermal_benchmark</item>
+        <item>@string/thermal_browser</item>
+        <item>@string/thermal_camera</item>
+        <item>@string/thermal_dialer</item>
+        <item>@string/thermal_gaming</item>
+        <item>@string/thermal_navigation</item>
+        <item>@string/thermal_streaming</item>
+        <item>@string/thermal_video</item>
+    </string-array>
+    <string-array name="game_thermal_app_profile_values" translatable="false">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+        <item>6</item>
+        <item>7</item>
+        <item>8</item>
+    </string-array>
 </resources>

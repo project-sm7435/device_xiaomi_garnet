@@ -1,3 +1,4 @@
 # FocalTech / Xiaomi touch controls
 allow vendor_init proc_touchpanel:file setattr;
 allow vendor_init sysfs_touch_rate:file setattr;
+get_prop(vendor_init, system_thermal_gaming_prop)
