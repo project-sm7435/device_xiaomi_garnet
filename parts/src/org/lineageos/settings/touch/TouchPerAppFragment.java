@@ -7,16 +7,16 @@ import android.content.pm.PackageManager;
 import android.os.Bundle;
 import android.text.Editable;
 import android.text.TextWatcher;
-import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
 import android.widget.EditText;
-import android.widget.LinearLayout;
 
 import androidx.preference.PreferenceCategory;
 import androidx.preference.PreferenceManager;
+import androidx.preference.PreferenceScreen;
 import androidx.preference.SwitchPreferenceCompat;
 
+import com.android.settingslib.widget.LayoutPreference;
 import com.android.settingslib.widget.SettingsBasePreferenceFragment;
 
 import org.lineageos.settings.R;
@@ -30,56 +30,37 @@ import java.util.Set;
 
 public class TouchPerAppFragment extends SettingsBasePreferenceFragment {
 
-    private EditText mSearchBar;
     private PreferenceCategory mCategory;
     private List<ApplicationInfo> mUserApps = new ArrayList<>();
     private PackageManager mPm;
     private SharedPreferences mPrefs;
 
     @Override
-    public View onCreateView(LayoutInflater inflater, ViewGroup container, Bundle savedInstanceState) {
-        View root = super.onCreateView(inflater, container, savedInstanceState);
-        Context context = requireContext();
-        LinearLayout layout = new LinearLayout(context);
-        layout.setOrientation(LinearLayout.VERTICAL);
-
-        mSearchBar = new EditText(context);
-        mSearchBar.setId(View.generateViewId());
-        mSearchBar.setHint(R.string.touch_search_apps_hint);
-        mSearchBar.setInputType(android.text.InputType.TYPE_CLASS_TEXT);
-        mSearchBar.setBackgroundResource(R.drawable.bg_search_rounded);
-        int pad = (int) (context.getResources().getDisplayMetrics().density * 12);
-        mSearchBar.setPadding(pad, pad, pad, pad);
-        mSearchBar.setTextColor(context.getColor(R.color.app_name_text_selector));
-        mSearchBar.setHintTextColor(context.getColor(R.color.app_package_text_selector));
-
-        LinearLayout.LayoutParams params = new LinearLayout.LayoutParams(
-                ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
-        int margin = (int) (context.getResources().getDisplayMetrics().density * 16);
-        params.setMargins(margin, pad, margin, pad / 2);
-        layout.addView(mSearchBar, params);
-
-        if (root != null) {
-            layout.addView(root);
-        }
-
-        mSearchBar.addTextChangedListener(new TextWatcher() {
-            @Override public void beforeTextChanged(CharSequence s, int start, int count, int after) {}
-            @Override public void onTextChanged(CharSequence s, int start, int before, int count) {
-                populateAppList(s.toString().toLowerCase().trim());
-            }
-            @Override public void afterTextChanged(Editable s) {}
-        });
-        return layout;
-    }
-
-    @Override
     public void onCreatePreferences(Bundle savedInstanceState, String rootKey) {
         Context context = requireContext();
-        setPreferenceScreen(getPreferenceManager().createPreferenceScreen(context));
+        PreferenceScreen screen = getPreferenceManager().createPreferenceScreen(context);
+        setPreferenceScreen(screen);
+
+        LayoutPreference searchPref = new LayoutPreference(context, R.layout.touch_per_app_search);
+        searchPref.setKey("touch_per_app_search");
+        searchPref.setOrder(0);
+        searchPref.setSelectable(false);
+        screen.addPreference(searchPref);
+
+        EditText searchBar = searchPref.findViewById(R.id.touch_search_apps);
+        if (searchBar != null) {
+            searchBar.addTextChangedListener(new TextWatcher() {
+                @Override public void beforeTextChanged(CharSequence s, int start, int count, int after) {}
+                @Override public void onTextChanged(CharSequence s, int start, int before, int count) {
+                    populateAppList(s.toString().toLowerCase().trim());
+                }
+                @Override public void afterTextChanged(Editable s) {}
+            });
+        }
+
         mCategory = new PreferenceCategory(context);
-        mCategory.setTitle(R.string.touch_per_app_title);
-        getPreferenceScreen().addPreference(mCategory);
+        mCategory.setOrder(1);
+        screen.addPreference(mCategory);
 
         mPm = context.getPackageManager();
         mPrefs = PreferenceManager.getDefaultSharedPreferences(context);
@@ -93,6 +74,19 @@ public class TouchPerAppFragment extends SettingsBasePreferenceFragment {
         }
         Collections.sort(mUserApps, Comparator.comparing(a -> a.loadLabel(mPm).toString().toLowerCase()));
         populateAppList("");
+    }
+
+    @Override
+    public void onViewCreated(View view, Bundle savedInstanceState) {
+        super.onViewCreated(view, savedInstanceState);
+        if (getListView() != null) {
+            getListView().setDescendantFocusability(ViewGroup.FOCUS_AFTER_DESCENDANTS);
+            getListView().post(() -> {
+                if (getListView() != null) {
+                    getListView().scrollToPosition(0);
+                }
+            });
+        }
     }
 
     private void populateAppList(String filter) {
