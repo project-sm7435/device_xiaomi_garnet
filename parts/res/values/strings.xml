@@ -206,4 +206,27 @@
     <string name="thermal_navigation_desc">Optimized for navigation apps</string>
     <string name="thermal_streaming_desc">Optimized for video calls and streaming</string>
     <string name="thermal_video_desc">Optimized for video playback</string>
+
+    <!-- Smart Resolution -->
+    <string name="smart_resolution_title">Smart Resolution</string>
+    <string name="smart_resolution_summary">Adjust per-app rendering resolution to balance visual clarity and power efficiency</string>
+    <string name="smart_resolution_per_app_title">Per-app resolution</string>
+    <string name="smart_resolution_per_app_summary">Choose custom rendering resolution for games and apps</string>
+    <string name="smart_resolution_footer">Apps run at native 1.5K resolution by default. Lowering resolution for individual apps reduces GPU load, heat, and power consumption. Apps restart automatically when changed.</string>
+    <string name="smart_resolution_preview_native">1.5K · Native</string>
+    <string name="smart_resolution_preview_low">Default Resolution</string>
+    <string name="smart_resolution_games_group">Games</string>
+    <string name="smart_resolution_others_group">Others</string>
+    <string name="smart_resolution_scale_100_title">Native (100%)</string>
+    <string name="smart_resolution_scale_100_desc">1220 × 2712 · Default sharpness</string>
+    <string name="smart_resolution_scale_90_title">High (90%)</string>
+    <string name="smart_resolution_scale_90_desc">1098 × 2441 · Subtle power savings</string>
+    <string name="smart_resolution_scale_80_title">Balanced (80%)</string>
+    <string name="smart_resolution_scale_80_desc">976 × 2170 · Smoother frame rates</string>
+    <string name="smart_resolution_scale_70_title">Performance (70%)</string>
+    <string name="smart_resolution_scale_70_desc">854 × 1898 · Lower GPU load &amp; heat</string>
+    <string name="smart_resolution_scale_60_title">Low (60%)</string>
+    <string name="smart_resolution_scale_60_desc">732 × 1627 · High FPS &amp; battery saving</string>
+    <string name="smart_resolution_scale_50_title">Ultra Low (50%)</string>
+    <string name="smart_resolution_scale_50_desc">610 × 1356 · Maximum GPU efficiency</string>
 </resources>
