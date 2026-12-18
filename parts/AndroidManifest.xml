@@ -34,6 +34,10 @@
         android:minSdkVersion="24"
         android:targetSdkVersion="30"/>
 
+    <uses-permission android:name="android.permission.OVERRIDE_COMPAT_CHANGE_CONFIG_ON_RELEASE_BUILD" />
+    <uses-permission android:name="android.permission.READ_COMPAT_CHANGE_CONFIG" />
+    <uses-permission android:name="android.permission.FORCE_STOP_PACKAGES" />
+
     <application
         android:label="@string/device_settings_app_name"
         android:persistent="true"
@@ -284,5 +288,33 @@
                 android:name="com.android.settings.summary"
                 android:resource="@string/charging_summary" />
         </activity>
+        <activity
+            android:name=".resolution.SmartResolutionActivity"
+            android:label="@string/smart_resolution_title"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.android.settings.action.IA_SETTINGS" />
+            </intent-filter>
+            <meta-data
+                android:name="com.android.settings.category"
+                android:value="com.android.settings.category.ia.display" />
+            <meta-data
+                android:name="com.android.settings.summary"
+                android:resource="@string/smart_resolution_summary" />
+            <meta-data
+                android:name="com.android.settings.group_key"
+                android:value="parts_display_group" />
+        </activity>
+
+        <activity
+            android:name=".resolution.PerAppResolutionActivity"
+            android:label="@string/smart_resolution_per_app_title"
+            android:exported="false" />
+
+        <activity
+            android:name=".resolution.AppResolutionActivity"
+            android:label="@string/smart_resolution_per_app_title"
+            android:exported="false" />
+
     </application>
 </manifest>
