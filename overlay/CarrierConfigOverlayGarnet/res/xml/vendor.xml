@@ -59,7 +59,6 @@
         <boolean name="carrier_wfc_ims_available_bool" value="true" />
         <boolean name="carrier_wfc_ims_enabled_bool" value="true" />
         <boolean name="carrier_volte_available_bool" value="true" />
-        <boolean name="show_4g_for_lte_data_icon_bool" value="true" />
         <!-- PA: Enable LTE+ icon by default -->
         <boolean name="hide_lte_plus_data_icon_bool" value="false"/>
         <!-- PA: Set LTE+ threshold bandwidth to 0 by default -->
