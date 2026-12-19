@@ -25,19 +25,6 @@
     <string name="tile_on">ئوچۇق</string>
     <string name="tile_off">ئېتىلگەن</string>
 
-    <!-- Thermal profiles -->
-    <string name="thermal_title">ئىسسىقلىق ئارخىپلىرى</string>
-    <string name="thermal_summary">ئەڭ ياخشى ئىقتىدار ئۈچۈن ھەر بىر ئەپنىڭ ئىسسىقلىق ئارخىپىنى تەڭشەڭ</string>
-    <string name="thermal_default">ئەلالاشتۇرۇش يوق</string>
-    <string name="thermal_benchmark">ئىقتىدار</string>
-    <string name="thermal_browser">تور كۆرگۈچ</string>
-    <string name="thermal_camera">كامېرا</string>
-    <string name="thermal_dialer">تېلېفون</string>
-    <string name="thermal_gaming">ئويۇن</string>
-    <string name="thermal_navigation">يول باشلاش</string>
-    <string name="thermal_streaming">ئېقىم</string>
-    <string name="thermal_video">ۋىدېئو</string>
-
     <!-- Clear Speaker -->
    <string name="clear_speaker_title">ياڭراتقۇنى تازىلاش</string>
    <string name="clear_speaker_summary">ياڭراتقۇنى تازىلاش ئۈچۈن 30 سېكۇنتلۇق ئاۋازنى قويۇڭ</string>
@@ -164,7 +151,52 @@
     <string name="parts_group_title">ئۆزەكلەر</string>
     <string name="others_group_title">باشقىلار</string>
 
-    <!-- Thermal profile descriptions -->
+    <!-- Touch & Game Control Settings -->
+    <string name="touch_settings_title">سېزىم ۋە ئويۇن كونترولى</string>
+    <string name="touch_settings_summary">سېزىم تېزلىتىش، 16x يۇقىرى ئېنىقلىق ۋە خاتا سېزىمدىن ساقلىنىشنى تەڭشەش</string>
+    <string name="touch_hero_title">2160Hz دەرھال سېزىم ئېلىش نىسبىتى\n16x يۇقىرى ئېنىقلىق سېزىم كونترولى</string>
+    <string name="touch_hero_summary">ئادەتتىكى ئېكران كونترولىدىن 16 ھەسسە ئېنىق بولغاچقا، تېخىمۇ تېز ۋە مۇقىم ئويۇن كونترولى بىلەن تەمىنلەيدۇ.</string>
+    <string name="touch_game_mode_title">سېزىم تېزلىتىش ۋە ئويۇن ھالىتى</string>
+    <string name="touch_super_res_title">16x يۇقىرى ئېنىقلىق سېزىم</string>
+    <string name="touch_super_res_summary">تېخىمۇ راۋان نىشانلاش ۋە سىيرىش ئۈچۈن 16x تارماق پىكسېل ئېنىقلىقىنى ئىشلىتىش</string>
+    <string name="touch_edge_mode_title">گىرۋەك خاتا سېزىمدىن ساقلىنىش</string>
+    <string name="touch_pocket_mode_title">يانچۇق خاتا سېزىمدىن ساقلىنىش</string>
+    <string name="touch_pocket_mode_summary">ئۈسكۈنە يانچۇقتا تۇرغاندا تاسادىپىي بېسىلىپ كېتىشنى توسىدۇ</string>
+    <string name="touch_auto_boost_title">ئويۇن ۋە تاللانغان ئەپلەردە ئاپتوماتىك قوزغىتىش</string>
+    <string name="touch_auto_boost_summary">ئويۇن ياكى تاللانغان ئەپلەر ئېچىلغاندا سېزىم تېزلىتىشنى ئاپتوماتىك قوزغىتىش</string>
+    <string name="touch_per_app_title">ئەپ بويىچە سېزىم تېزلىتىش</string>
+    <string name="touch_per_app_summary">سېزىم تېزلىتىشنى ئاپتوماتىك قوزغىتىدىغان ئەپلەرنى تاللاڭ</string>
+    <string name="touch_search_apps_hint">ئەپ ئىزدەش</string>
+
+    <!-- Smart Charging -->
+    <string name="charging_title">ئەقلىي توكلاش</string>
+    <string name="charging_summary">ئىسسىقلىقتىن قوغداش، جىددىي تېز توكلاش ۋە ئېغىر يۈك كونترولى</string>
+    <string name="charging_smart_title">ئەقلىي توكلاشنى ئىشلىتىش</string>
+    <string name="charging_emergency_title">جىددىي توكلاش</string>
+    <string name="charging_emergency_summary" formatted="false">توك 15% ياكى ئۇنىڭدىن تۆۋەن بولغاندا 25% كە يەتكۈچە 41.5°C غىچە تولۇق 67W توكلاشنى ساقلاش</string>
+    <string name="charging_heavy_load_title">ئېغىر يۈكتە ئەقلىي توكلاش</string>
+    <string name="charging_heavy_load_summary">ئېكران يورۇق ھالەتتە ئويۇن ئويناش، سىناق قىلىش ياكى كامېرا ئىشلەتكەندە توكلاش قىزىشىنى قاتتىق چەكلەش</string>
+    <string name="charging_footer_info">ئەقلىي توكلاش تاقالغان تەقدىردىمۇ باتارېيە ساغلاملىقىنى قوغداش ئۈچۈن ئىسسىقلىق قوغداش (43.0°C) ئاپتوماتىك قوزغىلىدۇ.</string>
+    <string name="charging_night_title">كېچىلىك ئەقلىي توكلاش</string>
+    <string name="charging_night_summary" formatted="false">كېچىدە (22:00–05:30) توكلاشنى 80% تە ۋاقىتلىق توختىتىپ، ئەتىگەندىن بۇرۇن 100% كە تولدۇرۇش</string>
+
+    <!-- Thermal Engine v2 -->
+    <string name="game_thermal_title">تېرمال ماتور v2</string>
+    <string name="game_thermal_summary">باتارېيە ۋە ئىقتىدارغا ئەلالاشتۇرۇلغان ئەپ بويىچە تېرمال سەپلىمىسى</string>
+    <string name="game_thermal_status_title">ئاكتىپ سەپلىمە</string>
+    <string name="game_thermal_status_with_temp">%1$s · باتارېيە %2$.1f°C</string>
+    <string name="game_thermal_per_app_title">ئەپ بويىچە تېرمال سەپلىمىلىرى</string>
+    <string name="game_thermal_per_app_summary">ھەر بىر ئەپ ئۈچۈن 9 تېرمال سەپلىمىنىڭ خالىغىنىنى تەڭشەڭ</string>
+    <string name="game_thermal_search_hint">ئەپ ئىزدەش</string>
+    <string name="thermal_default">ئەلالاشتۇرۇش يوق</string>
+    <string name="thermal_benchmark">ئىقتىدار</string>
+    <string name="thermal_browser">تور كۆرگۈچ</string>
+    <string name="thermal_camera">كامېرا</string>
+    <string name="thermal_dialer">تېلېفون</string>
+    <string name="thermal_gaming">ئويۇن</string>
+    <string name="thermal_navigation">يول باشلاش</string>
+    <string name="thermal_streaming">ئېقىم</string>
+    <string name="thermal_video">ۋىدېئو</string>
     <string name="thermal_default_desc">ھەر ئەپ ئۈچۈن ئىسسىقلىق تەڭشىكى يوق، سىستېمىنىڭ كۆڭۈلدىكى ھەرىكىتى.</string>
     <string name="thermal_benchmark_desc">بوشىتىلغان ئىسسىقلىق چېكى بىلەن ئەڭ يۇقىرى ئىقتىدار. ئۈسكۈنە قىزىپ كېتىشى مۇمكىن.</string>
     <string name="thermal_browser_desc">تور كۆرۈش ۋە ئوقۇش ئۈچۈن تەڭپۇڭ تەڭشەك.</string>
@@ -174,8 +206,27 @@
     <string name="thermal_navigation_desc">ئېكران ئۇزۇن ۋاقىت ئوچۇق تۇرغان ھالەتتىمۇ خەرىتە ۋە قەدەممۇ-قەدەم يول باشلاش ئۈچۈن مۇقىم تەڭشەش.</string>
     <string name="thermal_streaming_desc">ئۇزۇن سىن ۋە مۇزىكا ئېقىمى ئۈچۈن تەڭپۇڭ تەڭشەك.</string>
     <string name="thermal_video_desc">تۆۋەن ئىسسىقلىق ۋە تۆۋەن توك سەرپىياتى بىلەن يەرلىك ۋىدېئو قويۇش ئۈچۈن ئۈنۈملۈك تەڭشەش.</string>
-    <string name="thermal_search_hint">ئەپلەرنى ئىزدەش</string>
-    <string name="thermal_search_hint_short">ئىزدەش\u2026</string>
-    <string name="thermal_profile_footer">تاللانغان ئارخىپ ئەپ ئىشلىتىلىۋاتقاندا ئاپتوماتىك قوللىنىلىدۇ.</string>
 
+    <!-- Smart Resolution -->
+    <string name="smart_resolution_title">ئەقلىي ئېنىقلىق</string>
+    <string name="smart_resolution_summary">سۈزۈكلۈك بىلەن توك تېجەشنى تەڭپۇڭلاشتۇرۇش ئۈچۈن ئەپ بويىچە ئېنىقلىقنى تەڭشەڭ</string>
+    <string name="smart_resolution_per_app_title">ئەپ بويىچە ئېنىقلىق</string>
+    <string name="smart_resolution_per_app_summary">ئويۇن ۋە ئەپلەر ئۈچۈن خاس ئېنىقلىق تاللاڭ</string>
+    <string name="smart_resolution_footer">ئەپلەر سۈكۈتتە ئەسلى 1.5K ئېنىقلىقتا ئىجرا بولىدۇ. ئېنىقلىقنى تۆۋەنلىتىش GPU يۈكى، قىزىش ۋە توك سەرپىياتىنى ئازايتىدۇ. ئۆزگەرتىلگەندە ئەپلەر ئاپتوماتىك قايتا قوزغىلىدۇ.</string>
+    <string name="smart_resolution_preview_native">1.5K · ئەسلى</string>
+    <string name="smart_resolution_preview_low">سۈكۈتتىكى ئېنىقلىق</string>
+    <string name="smart_resolution_games_group">ئويۇنلار</string>
+    <string name="smart_resolution_others_group">باشقىلار</string>
+    <string name="smart_resolution_scale_100_title">ئەسلى (100%)</string>
+    <string name="smart_resolution_scale_100_desc">1220 × 2712 · سۈكۈتتىكى سۈزۈكلۈك</string>
+    <string name="smart_resolution_scale_90_title">يۇقىرى (90%)</string>
+    <string name="smart_resolution_scale_90_desc">1098 × 2441 · ئازراق توك تېجەش</string>
+    <string name="smart_resolution_scale_80_title">تەڭپۇڭ (80%)</string>
+    <string name="smart_resolution_scale_80_desc">976 × 2170 · تېخىمۇ راۋان كادىر نىسبىتى</string>
+    <string name="smart_resolution_scale_70_title">ئىقتىدار (70%)</string>
+    <string name="smart_resolution_scale_70_desc">854 × 1898 · تۆۋەن GPU يۈكى ۋە قىزىش</string>
+    <string name="smart_resolution_scale_60_title">تۆۋەن (60%)</string>
+    <string name="smart_resolution_scale_60_desc">732 × 1627 · يۇقىرى FPS ۋە باتارېيە تېجەش</string>
+    <string name="smart_resolution_scale_50_title">ناھايىتى تۆۋەن (50%)</string>
+    <string name="smart_resolution_scale_50_desc">610 × 1356 · ئەڭ يۇقىرى GPU ئۈنۈمى</string>
 </resources>

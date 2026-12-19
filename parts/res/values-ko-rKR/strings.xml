@@ -25,19 +25,6 @@
     <string name="tile_on">켜짐</string>
     <string name="tile_off">꺼짐</string>
 
-    <!-- Thermal profiles -->
-    <string name="thermal_title">열 프로필</string>
-    <string name="thermal_summary">최적의 성능을 위해 앱별 열 프로필 조정</string>
-    <string name="thermal_default">최적화 없음</string>
-    <string name="thermal_benchmark">성능</string>
-    <string name="thermal_browser">브라우저</string>
-    <string name="thermal_camera">카메라</string>
-    <string name="thermal_dialer">전화</string>
-    <string name="thermal_gaming">게임</string>
-    <string name="thermal_navigation">내비게이션</string>
-    <string name="thermal_streaming">스트리밍</string>
-    <string name="thermal_video">동영상</string>
-
     <!-- Clear Speaker -->
    <string name="clear_speaker_title">스피커 청소</string>
    <string name="clear_speaker_summary">30초 오디오를 재생하여 스피커 청소</string>
@@ -164,7 +151,52 @@
     <string name="parts_group_title">부품</string>
     <string name="others_group_title">기타</string>
 
-    <!-- Thermal profile descriptions -->
+    <!-- Touch & Game Control Settings -->
+    <string name="touch_settings_title">터치 및 게임 제어</string>
+    <string name="touch_settings_summary">터치 샘플링 부스트, 16배 초고해상도 및 오작동 방지 설정</string>
+    <string name="touch_hero_title">2160Hz 순간 터치 샘플링 속도\n16배 초고해상도 터치 제어</string>
+    <string name="touch_hero_summary">일반 화면 제어보다 16배 정밀하여 더 빠르고 안정적인 게임 조작을 제공합니다.</string>
+    <string name="touch_game_mode_title">터치 부스트 및 게임 모드</string>
+    <string name="touch_super_res_title">16배 초고해상도 터치</string>
+    <string name="touch_super_res_summary">더 부드러운 조준과 스크롤을 위해 16배 서브픽셀 터치 정밀도 사용</string>
+    <string name="touch_edge_mode_title">가장자리 오터치 방지</string>
+    <string name="touch_pocket_mode_title">주머니 오터치 방지</string>
+    <string name="touch_pocket_mode_summary">기기가 주머니에 있을 때 실수로 터치되는 것을 차단</string>
+    <string name="touch_auto_boost_title">게임 및 선택한 앱 자동 활성화</string>
+    <string name="touch_auto_boost_summary">감지된 게임 또는 선택한 앱을 열 때 터치 부스트 자동 활성화</string>
+    <string name="touch_per_app_title">앱별 터치 부스트</string>
+    <string name="touch_per_app_summary">터치 샘플링 부스트를 자동으로 켤 앱 선택</string>
+    <string name="touch_search_apps_hint">앱 검색</string>
+
+    <!-- Smart Charging -->
+    <string name="charging_title">스마트 충전</string>
+    <string name="charging_summary">발열 보호, 긴급 터보 충전 및 고부하 제어</string>
+    <string name="charging_smart_title">스마트 충전 사용</string>
+    <string name="charging_emergency_title">긴급 충전</string>
+    <string name="charging_emergency_summary" formatted="false">배터리가 15% 이하일 때 25%에 도달할 때까지 최대 41.5°C에서 67W 고속 충전 유지</string>
+    <string name="charging_heavy_load_title">고부하 스마트 충전</string>
+    <string name="charging_heavy_load_summary">화면이 켜진 상태에서 게임, 벤치마크 또는 카메라 사용 시 충전 발열을 강력히 제한</string>
+    <string name="charging_footer_info">스마트 충전이 꺼져 있어도 배터리 수명 보호를 위해 온도 보호(43.0°C)는 자동으로 유지됩니다.</string>
+    <string name="charging_night_title">야간 스마트 충전</string>
+    <string name="charging_night_summary" formatted="false">야간(22:00–05:30)에 80%에서 충전을 일시 중지하고 아침 전에 100% 완료</string>
+
+    <!-- Thermal Engine v2 -->
+    <string name="game_thermal_title">발열 제어 엔진 v2</string>
+    <string name="game_thermal_summary">배터리와 성능에 최적화된 앱별 발열 프로필</string>
+    <string name="game_thermal_status_title">활성 프로필</string>
+    <string name="game_thermal_status_with_temp">%1$s · 배터리 %2$.1f°C</string>
+    <string name="game_thermal_per_app_title">앱별 발열 프로필</string>
+    <string name="game_thermal_per_app_summary">앱별로 9가지 발열 프로필 중 하나를 설정</string>
+    <string name="game_thermal_search_hint">앱 검색</string>
+    <string name="thermal_default">최적화 없음</string>
+    <string name="thermal_benchmark">성능</string>
+    <string name="thermal_browser">브라우저</string>
+    <string name="thermal_camera">카메라</string>
+    <string name="thermal_dialer">전화</string>
+    <string name="thermal_gaming">게임</string>
+    <string name="thermal_navigation">내비게이션</string>
+    <string name="thermal_streaming">스트리밍</string>
+    <string name="thermal_video">동영상</string>
     <string name="thermal_default_desc">앱별 발열 조정 없이 시스템 기본 동작을 사용합니다.</string>
     <string name="thermal_benchmark_desc">발열 제한을 완화한 최대 성능. 기기가 뜨거워질 수 있습니다.</string>
     <string name="thermal_browser_desc">웹 탐색과 읽기에 균형 잡힌 조정.</string>
@@ -174,8 +206,27 @@
     <string name="thermal_navigation_desc">화면을 오랫동안 켜 두어도 지도와 턴바이턴 내비게이션에 안정적으로 최적화합니다.</string>
     <string name="thermal_streaming_desc">긴 동영상 및 음악 스트리밍 세션에 균형 잡힌 조정.</string>
     <string name="thermal_video_desc">발열과 전력 사용을 낮추어 로컬 동영상 재생에 효율적으로 최적화합니다.</string>
-    <string name="thermal_search_hint">앱 검색</string>
-    <string name="thermal_search_hint_short">검색\u2026</string>
-    <string name="thermal_profile_footer">선택한 프로필은 앱을 사용하는 동안 자동으로 적용됩니다.</string>
 
+    <!-- Smart Resolution -->
+    <string name="smart_resolution_title">스마트 해상도</string>
+    <string name="smart_resolution_summary">선명도와 전력 효율의 균형을 위해 앱별 렌더링 해상도 조정</string>
+    <string name="smart_resolution_per_app_title">앱별 해상도</string>
+    <string name="smart_resolution_per_app_summary">게임 및 앱의 사용자 지정 렌더링 해상도 선택</string>
+    <string name="smart_resolution_footer">앱은 기본적으로 네이티브 1.5K 해상도로 실행됩니다. 개별 앱의 해상도를 낮추면 GPU 부하, 발열 및 전력 소모가 줄어듭니다. 변경 시 앱이 자동으로 재시작됩니다.</string>
+    <string name="smart_resolution_preview_native">1.5K · 네이티브</string>
+    <string name="smart_resolution_preview_low">기본 해상도</string>
+    <string name="smart_resolution_games_group">게임</string>
+    <string name="smart_resolution_others_group">기타</string>
+    <string name="smart_resolution_scale_100_title">네이티브 (100%)</string>
+    <string name="smart_resolution_scale_100_desc">1220 × 2712 · 기본 선명도</string>
+    <string name="smart_resolution_scale_90_title">높음 (90%)</string>
+    <string name="smart_resolution_scale_90_desc">1098 × 2441 · 약간의 전력 절약</string>
+    <string name="smart_resolution_scale_80_title">균형 (80%)</string>
+    <string name="smart_resolution_scale_80_desc">976 × 2170 · 더 부드러운 프레임률</string>
+    <string name="smart_resolution_scale_70_title">성능 (70%)</string>
+    <string name="smart_resolution_scale_70_desc">854 × 1898 · 낮은 GPU 부하 및 발열</string>
+    <string name="smart_resolution_scale_60_title">낮음 (60%)</string>
+    <string name="smart_resolution_scale_60_desc">732 × 1627 · 높은 FPS 및 배터리 절약</string>
+    <string name="smart_resolution_scale_50_title">매우 낮음 (50%)</string>
+    <string name="smart_resolution_scale_50_desc">610 × 1356 · 최대 GPU 효율</string>
 </resources>

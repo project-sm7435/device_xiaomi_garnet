@@ -25,19 +25,6 @@
     <string name="tile_on">روشن</string>
     <string name="tile_off">خاموش</string>
 
-    <!-- Thermal profiles -->
-    <string name="thermal_title">پروفایل‌های حرارتی</string>
-    <string name="thermal_summary">پروفایل‌های حرارتی هر برنامه را برای عملکرد بهینه تنظیم کنید</string>
-    <string name="thermal_default">بدون بهینه‌سازی</string>
-    <string name="thermal_benchmark">عملکرد</string>
-    <string name="thermal_browser">مرورگر</string>
-    <string name="thermal_camera">دوربین</string>
-    <string name="thermal_dialer">تلفن</string>
-    <string name="thermal_gaming">بازی</string>
-    <string name="thermal_navigation">مسیریابی</string>
-    <string name="thermal_streaming">پخش جریانی</string>
-    <string name="thermal_video">ویدیو</string>
-
     <!-- Clear Speaker -->
    <string name="clear_speaker_title">تمیز کردن بلندگو</string>
    <string name="clear_speaker_summary">پخش یک صدای 30 ثانیه‌ای برای تمیز کردن بلندگو</string>
@@ -164,7 +151,52 @@
     <string name="parts_group_title">قطعات</string>
     <string name="others_group_title">سایر موارد</string>
 
-    <!-- Thermal profile descriptions -->
+    <!-- Touch & Game Control Settings -->
+    <string name="touch_settings_title">کنترل لمس و بازی</string>
+    <string name="touch_settings_summary">تنظیم تقویت نرخ نمونه‌برداری لمس، وضوح فوق‌العاده 16x و جلوگیری از لمس تصادفی</string>
+    <string name="touch_hero_title">نرخ نمونه‌برداری لمس آنی 2160 هرتز\nکنترل لمس با وضوح فوق‌العاده 16x</string>
+    <string name="touch_hero_summary">به لطف دقت ۱۶ برابری نسبت به کنترل عادی صفحه، صفحه‌نمایش کنترل سریع‌تر و پایدارتری در بازی‌ها ارائه می‌دهد.</string>
+    <string name="touch_game_mode_title">تقویت لمس و حالت بازی</string>
+    <string name="touch_super_res_title">لمس با وضوح فوق‌العاده 16x</string>
+    <string name="touch_super_res_summary">استفاده از دقت لمس زیرپیکسلی 16x برای نشانه‌گیری و پیمایش روان‌تر</string>
+    <string name="touch_edge_mode_title">جلوگیری از لمس تصادفی لبه‌ها</string>
+    <string name="touch_pocket_mode_title">جلوگیری از لمس تصادفی در جیب</string>
+    <string name="touch_pocket_mode_summary">مسدود کردن لمس‌های تصادفی هنگامی که دستگاه در جیب است</string>
+    <string name="touch_auto_boost_title">فعال‌سازی خودکار برای بازی‌ها و برنامه‌های انتخابی</string>
+    <string name="touch_auto_boost_summary">فعال‌سازی خودکار تقویت لمس هنگام باز کردن بازی‌های شناسایی‌شده یا برنامه‌های انتخابی</string>
+    <string name="touch_per_app_title">تقویت لمس برای هر برنامه</string>
+    <string name="touch_per_app_summary">انتخاب برنامه‌هایی که تقویت نرخ لمس را به‌صورت خودکار فعال کنند</string>
+    <string name="touch_search_apps_hint">جستجوی برنامه‌ها</string>
+
+    <!-- Smart Charging -->
+    <string name="charging_title">شارژ هوشمند</string>
+    <string name="charging_summary">محافظت حرارتی، توربوی اضطراری و کنترل بار سنگین</string>
+    <string name="charging_smart_title">استفاده از شارژ هوشمند</string>
+    <string name="charging_emergency_title">شارژ اضطراری</string>
+    <string name="charging_emergency_summary" formatted="false">حفظ شارژ کامل 67 وات تا 41.5°C وقتی باتری 15% یا کمتر است تا زمانی که به 25% برسد</string>
+    <string name="charging_heavy_load_title">شارژ هوشمند در بار سنگین</string>
+    <string name="charging_heavy_load_summary">محدود کردن شدید گرمای شارژ هنگام بازی، بنچمارک یا استفاده از دوربین با صفحه روشن</string>
+    <string name="charging_footer_info">محافظ حرارتی (43.0°C) حتی در صورت خاموش بودن شارژ هوشمند، برای حفظ سلامت باتری به‌طور خودکار فعال می‌ماند.</string>
+    <string name="charging_night_title">شارژ هوشمند شبانه</string>
+    <string name="charging_night_summary" formatted="false">توقف موقت شارژ در 80% در طول شب (22:00–05:30) و تکمیل آن تا 100% پیش از صبح</string>
+
+    <!-- Thermal Engine v2 -->
+    <string name="game_thermal_title">موتور حرارتی v2</string>
+    <string name="game_thermal_summary">پروفایل‌های حرارتی هر برنامه بهینه‌شده برای باتری و عملکرد</string>
+    <string name="game_thermal_status_title">پروفایل فعال</string>
+    <string name="game_thermal_status_with_temp">%1$s · باتری %2$.1f°C</string>
+    <string name="game_thermal_per_app_title">پروفایل‌های حرارتی هر برنامه</string>
+    <string name="game_thermal_per_app_summary">پیکربندی هر یک از ۹ پروفایل حرارتی برای هر برنامه</string>
+    <string name="game_thermal_search_hint">جستجوی برنامه‌ها</string>
+    <string name="thermal_default">بدون بهینه‌سازی</string>
+    <string name="thermal_benchmark">عملکرد</string>
+    <string name="thermal_browser">مرورگر</string>
+    <string name="thermal_camera">دوربین</string>
+    <string name="thermal_dialer">تلفن</string>
+    <string name="thermal_gaming">بازی</string>
+    <string name="thermal_navigation">مسیریابی</string>
+    <string name="thermal_streaming">پخش جریانی</string>
+    <string name="thermal_video">ویدیو</string>
     <string name="thermal_default_desc">رفتار پیش‌فرض سیستم، بدون تنظیم حرارتی برای هر برنامه.</string>
     <string name="thermal_benchmark_desc">حداکثر کارایی با محدودیت‌های حرارتی کمتر. ممکن است دستگاه داغ شود.</string>
     <string name="thermal_browser_desc">تنظیم متعادل برای مرور وب و مطالعه.</string>
@@ -174,8 +206,27 @@
     <string name="thermal_navigation_desc">تنظیم پایدار برای نقشه‌ها و مسیریابی گام‌به‌گام، حتی با روشن بودن صفحه‌نمایش برای مدت طولانی.</string>
     <string name="thermal_streaming_desc">تنظیم متعادل برای جلسات طولانی پخش ویدیو و موسیقی.</string>
     <string name="thermal_video_desc">تنظیم بهینه برای پخش ویدیوی محلی، با گرمای کم و مصرف انرژی پایین.</string>
-    <string name="thermal_search_hint">جستجوی برنامه‌ها</string>
-    <string name="thermal_search_hint_short">جستجو\u2026</string>
-    <string name="thermal_profile_footer">نمایه انتخاب‌شده هنگام استفاده از برنامه به‌طور خودکار اعمال می‌شود.</string>
 
+    <!-- Smart Resolution -->
+    <string name="smart_resolution_title">وضوح هوشمند</string>
+    <string name="smart_resolution_summary">تنظیم وضوح رندر هر برنامه برای تعادل بین شفافیت تصویر و بهره‌وری انرژی</string>
+    <string name="smart_resolution_per_app_title">وضوح هر برنامه</string>
+    <string name="smart_resolution_per_app_summary">انتخاب وضوح رندر سفارشی برای بازی‌ها و برنامه‌ها</string>
+    <string name="smart_resolution_footer">برنامه‌ها به‌طور پیش‌فرض با وضوح بومی 1.5K اجرا می‌شوند. کاهش وضوح برای هر برنامه باعث کاهش بار GPU، گرما و مصرف انرژی می‌شود. برنامه‌ها پس از تغییر خودکار راه‌اندازی مجدد می‌شوند.</string>
+    <string name="smart_resolution_preview_native">1.5K · بومی</string>
+    <string name="smart_resolution_preview_low">وضوح پیش‌فرض</string>
+    <string name="smart_resolution_games_group">بازی‌ها</string>
+    <string name="smart_resolution_others_group">سایر</string>
+    <string name="smart_resolution_scale_100_title">بومی (100%)</string>
+    <string name="smart_resolution_scale_100_desc">1220 × 2712 · وضوح پیش‌فرض</string>
+    <string name="smart_resolution_scale_90_title">بالا (90%)</string>
+    <string name="smart_resolution_scale_90_desc">1098 × 2441 · صرفه‌جویی جزئی در مصرف انرژی</string>
+    <string name="smart_resolution_scale_80_title">متعادل (80%)</string>
+    <string name="smart_resolution_scale_80_desc">976 × 2170 · نرخ فریم روان‌تر</string>
+    <string name="smart_resolution_scale_70_title">عملکرد (70%)</string>
+    <string name="smart_resolution_scale_70_desc">854 × 1898 · بار و گرمای کمتر GPU</string>
+    <string name="smart_resolution_scale_60_title">پایین (60%)</string>
+    <string name="smart_resolution_scale_60_desc">732 × 1627 · فریم‌ریت بالا و صرفه‌جویی در باتری</string>
+    <string name="smart_resolution_scale_50_title">خیلی پایین (50%)</string>
+    <string name="smart_resolution_scale_50_desc">610 × 1356 · بیشترین بهره‌وری GPU</string>
 </resources>

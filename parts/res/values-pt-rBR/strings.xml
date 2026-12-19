@@ -25,19 +25,6 @@
     <string name="tile_on">Ativado</string>
     <string name="tile_off">Desativado</string>
 
-    <!-- Thermal profiles -->
-    <string name="thermal_title">Perfis térmicos</string>
-    <string name="thermal_summary">Ajuste os perfis térmicos por app para um desempenho ideal</string>
-    <string name="thermal_default">Sem otimização</string>
-    <string name="thermal_benchmark">Desempenho</string>
-    <string name="thermal_browser">Navegador</string>
-    <string name="thermal_camera">Câmera</string>
-    <string name="thermal_dialer">Telefone</string>
-    <string name="thermal_gaming">Jogos</string>
-    <string name="thermal_navigation">Navegação</string>
-    <string name="thermal_streaming">Streaming</string>
-    <string name="thermal_video">Vídeo</string>
-
     <!-- Clear Speaker -->
    <string name="clear_speaker_title">Limpar alto-falante</string>
    <string name="clear_speaker_summary">Reproduzir um áudio de 30 segundos para limpar o alto-falante</string>
@@ -164,7 +151,52 @@
     <string name="parts_group_title">Componentes</string>
     <string name="others_group_title">Outros</string>
 
-    <!-- Thermal profile descriptions -->
+    <!-- Touch & Game Control Settings -->
+    <string name="touch_settings_title">Controle de toque e jogos</string>
+    <string name="touch_settings_summary">Configure o boost de amostragem de toque, super resolução 16x e prevenção de toques acidentais</string>
+    <string name="touch_hero_title">Taxa de amostragem de toque instantânea de 2160 Hz\nControle de toque super resolução 16x</string>
+    <string name="touch_hero_summary">Com precisão 16 vezes maior que o controle normal da tela, oferece comandos mais rápidos e estáveis em jogos.</string>
+    <string name="touch_game_mode_title">Boost de toque e modo jogo</string>
+    <string name="touch_super_res_title">Toque super resolução 16x</string>
+    <string name="touch_super_res_summary">Use precisão de toque subpixel 16x para mira e rolagem mais suaves</string>
+    <string name="touch_edge_mode_title">Prevenção de toque acidental nas bordas</string>
+    <string name="touch_pocket_mode_title">Prevenção de toque no bolso</string>
+    <string name="touch_pocket_mode_summary">Bloqueie toques acidentais quando o dispositivo estiver no bolso</string>
+    <string name="touch_auto_boost_title">Ativar automaticamente para jogos e apps selecionados</string>
+    <string name="touch_auto_boost_summary">Ative o boost de toque automaticamente ao abrir jogos detectados ou apps escolhidos</string>
+    <string name="touch_per_app_title">Boost de toque por app</string>
+    <string name="touch_per_app_summary">Escolha quais apps ativam automaticamente o boost de amostragem de toque</string>
+    <string name="touch_search_apps_hint">Pesquisar apps</string>
+
+    <!-- Smart Charging -->
+    <string name="charging_title">Carregamento inteligente</string>
+    <string name="charging_summary">Proteção térmica, turbo de emergência e controle sob carga pesada</string>
+    <string name="charging_smart_title">Usar carregamento inteligente</string>
+    <string name="charging_emergency_title">Carregamento de emergência</string>
+    <string name="charging_emergency_summary" formatted="false">Manter carregamento total de 67W até 41,5°C quando a bateria estiver em 15% ou menos até atingir 25%</string>
+    <string name="charging_heavy_load_title">Carregamento inteligente sob carga pesada</string>
+    <string name="charging_heavy_load_summary">Limitar fortemente o calor de carregamento ao jogar, fazer benchmarks ou usar a câmera com a tela ligada</string>
+    <string name="charging_footer_info">A Proteção Térmica (43,0°C) permanece ativa automaticamente para proteger a bateria mesmo com o carregamento inteligente desativado.</string>
+    <string name="charging_night_title">Carregamento inteligente noturno</string>
+    <string name="charging_night_summary" formatted="false">Pausar o carregamento em 80% durante a noite (22:00–05:30) e concluir até 100% antes da manhã</string>
+
+    <!-- Thermal Engine v2 -->
+    <string name="game_thermal_title">Motor Térmico v2</string>
+    <string name="game_thermal_summary">Perfis térmicos por app otimizados para bateria e desempenho</string>
+    <string name="game_thermal_status_title">Perfil ativo</string>
+    <string name="game_thermal_status_with_temp">%1$s · Bateria %2$.1f°C</string>
+    <string name="game_thermal_per_app_title">Perfis térmicos por app</string>
+    <string name="game_thermal_per_app_summary">Configure qualquer um dos 9 perfis térmicos por app</string>
+    <string name="game_thermal_search_hint">Pesquisar apps</string>
+    <string name="thermal_default">Sem otimização</string>
+    <string name="thermal_benchmark">Desempenho</string>
+    <string name="thermal_browser">Navegador</string>
+    <string name="thermal_camera">Câmera</string>
+    <string name="thermal_dialer">Telefone</string>
+    <string name="thermal_gaming">Jogos</string>
+    <string name="thermal_navigation">Navegação</string>
+    <string name="thermal_streaming">Streaming</string>
+    <string name="thermal_video">Vídeo</string>
     <string name="thermal_default_desc">Comportamento padrão do sistema, sem ajuste térmico por app.</string>
     <string name="thermal_benchmark_desc">Desempenho máximo com limites térmicos relaxados. O aparelho pode esquentar.</string>
     <string name="thermal_browser_desc">Ajuste equilibrado para navegar na web e ler.</string>
@@ -174,8 +206,27 @@
     <string name="thermal_navigation_desc">Ajuste estável para mapas e navegação passo a passo, mesmo com a tela ligada por longos períodos.</string>
     <string name="thermal_streaming_desc">Ajuste equilibrado para sessões longas de streaming de vídeo e música.</string>
     <string name="thermal_video_desc">Ajuste eficiente para reprodução de vídeo local, com pouco calor e baixo consumo de energia.</string>
-    <string name="thermal_search_hint">Pesquisar apps</string>
-    <string name="thermal_search_hint_short">Pesquisar\u2026</string>
-    <string name="thermal_profile_footer">O perfil selecionado é aplicado automaticamente enquanto o app está em uso.</string>
 
+    <!-- Smart Resolution -->
+    <string name="smart_resolution_title">Resolução inteligente</string>
+    <string name="smart_resolution_summary">Ajuste a resolução de renderização por app para equilibrar nitidez e economia de energia</string>
+    <string name="smart_resolution_per_app_title">Resolução por app</string>
+    <string name="smart_resolution_per_app_summary">Escolha a resolução personalizada para jogos e apps</string>
+    <string name="smart_resolution_footer">Os apps rodam na resolução nativa 1.5K por padrão. Reduzir a resolução por app diminui carga da GPU, calor e consumo. Os apps reiniciam automaticamente ao alterar.</string>
+    <string name="smart_resolution_preview_native">1.5K · Nativa</string>
+    <string name="smart_resolution_preview_low">Resolução padrão</string>
+    <string name="smart_resolution_games_group">Jogos</string>
+    <string name="smart_resolution_others_group">Outros</string>
+    <string name="smart_resolution_scale_100_title">Nativa (100%)</string>
+    <string name="smart_resolution_scale_100_desc">1220 × 2712 · Nitidez padrão</string>
+    <string name="smart_resolution_scale_90_title">Alta (90%)</string>
+    <string name="smart_resolution_scale_90_desc">1098 × 2441 · Leve economia de energia</string>
+    <string name="smart_resolution_scale_80_title">Equilibrada (80%)</string>
+    <string name="smart_resolution_scale_80_desc">976 × 2170 · Taxas de quadros mais suaves</string>
+    <string name="smart_resolution_scale_70_title">Desempenho (70%)</string>
+    <string name="smart_resolution_scale_70_desc">854 × 1898 · Menor carga e calor da GPU</string>
+    <string name="smart_resolution_scale_60_title">Baixa (60%)</string>
+    <string name="smart_resolution_scale_60_desc">732 × 1627 · FPS alto e economia de bateria</string>
+    <string name="smart_resolution_scale_50_title">Muito baixa (50%)</string>
+    <string name="smart_resolution_scale_50_desc">610 × 1356 · Máxima eficiência da GPU</string>
 </resources>

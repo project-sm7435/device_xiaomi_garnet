@@ -25,19 +25,6 @@
     <string name="tile_on">Vklopljeno</string>
     <string name="tile_off">Izklopljeno</string>
 
-    <!-- Thermal profiles -->
-    <string name="thermal_title">Toplotni profili</string>
-    <string name="thermal_summary">Prilagodite toplotne profile za posamezne aplikacije za optimalno delovanje</string>
-    <string name="thermal_default">Brez optimizacije</string>
-    <string name="thermal_benchmark">Zmogljivost</string>
-    <string name="thermal_browser">Brskalnik</string>
-    <string name="thermal_camera">Kamera</string>
-    <string name="thermal_dialer">Klicalnik</string>
-    <string name="thermal_gaming">Igre</string>
-    <string name="thermal_navigation">Navigacija</string>
-    <string name="thermal_streaming">Pretakanje</string>
-    <string name="thermal_video">Video</string>
-
     <!-- Clear Speaker -->
    <string name="clear_speaker_title">Počisti zvočnik</string>
    <string name="clear_speaker_summary">Predvajajte 30-sekundni zvok za čiščenje zvočnika</string>
@@ -164,7 +151,52 @@
     <string name="parts_group_title">Komponente</string>
     <string name="others_group_title">Drugo</string>
 
-    <!-- Thermal profile descriptions -->
+    <!-- Touch & Game Control Settings -->
+    <string name="touch_settings_title">Nadzor dotika in iger</string>
+    <string name="touch_settings_summary">Nastavite pospešitev vzorčenja dotika, superločljivost 16x in preprečevanje nenamernih dotikov</string>
+    <string name="touch_hero_title">Trenutna frekvenca vzorčenja dotika 2160 Hz\nNadzor dotika superločljivosti 16x</string>
+    <string name="touch_hero_summary">Zaradi 16-krat večje natančnosti od običajnega upravljanja zaslon omogoča hitrejši in stabilnejši nadzor v igrah.</string>
+    <string name="touch_game_mode_title">Pospešitev dotika in igralni način</string>
+    <string name="touch_super_res_title">Dotik superločljivosti 16x</string>
+    <string name="touch_super_res_summary">Uporabite 16x podpikselsko natančnost dotika za bolj gladko merjenje in drsenje</string>
+    <string name="touch_edge_mode_title">Preprečevanje nenamernih dotikov ob robovih</string>
+    <string name="touch_pocket_mode_title">Preprečevanje dotikov v žepu</string>
+    <string name="touch_pocket_mode_summary">Blokiraj nenamerne dotike, ko je naprava v žepu</string>
+    <string name="touch_auto_boost_title">Samodejni vklop za igre in izbrane aplikacije</string>
+    <string name="touch_auto_boost_summary">Samodejno omogoči pospešitev dotika ob odpiranju zaznanih iger ali izbranih aplikacij</string>
+    <string name="touch_per_app_title">Pospešitev dotika po aplikacijah</string>
+    <string name="touch_per_app_summary">Izberite aplikacije, ki samodejno omogočijo pospešitev vzorčenja dotika</string>
+    <string name="touch_search_apps_hint">Iskanje aplikacij</string>
+
+    <!-- Smart Charging -->
+    <string name="charging_title">Pametno polnjenje</string>
+    <string name="charging_summary">Toplotna zaščita, nujni turbo in nadzor pri veliki obremenitvi</string>
+    <string name="charging_smart_title">Uporabi pametno polnjenje</string>
+    <string name="charging_emergency_title">Nujno polnjenje</string>
+    <string name="charging_emergency_summary" formatted="false">Ohrani polno 67W polnjenje do 41,5°C pri 15% baterije ali manj, dokler ne doseže 25%</string>
+    <string name="charging_heavy_load_title">Pametno polnjenje pri veliki obremenitvi</string>
+    <string name="charging_heavy_load_summary">Močno omeji toploto polnjenja med igranjem, testi ali uporabo kamere pri vklopljenem zaslonu</string>
+    <string name="charging_footer_info">Toplotna zaščita (43,0°C) ostane samodejno aktivna za zaščito baterije tudi, ko je pametno polnjenje izklopljeno.</string>
+    <string name="charging_night_title">Pametno nočno polnjenje</string>
+    <string name="charging_night_summary" formatted="false">Začasno ustavi polnjenje pri 80% čez noč (22:00–05:30) in dokončaj do 100% pred jutrom</string>
+
+    <!-- Thermal Engine v2 -->
+    <string name="game_thermal_title">Toplotni pogon v2</string>
+    <string name="game_thermal_summary">Toplotni profili po aplikacijah, optimizirani za baterijo in zmogljivost</string>
+    <string name="game_thermal_status_title">Aktivni profil</string>
+    <string name="game_thermal_status_with_temp">%1$s · Baterija %2$.1f°C</string>
+    <string name="game_thermal_per_app_title">Toplotni profili po aplikacijah</string>
+    <string name="game_thermal_per_app_summary">Nastavite katerega koli od 9 toplotnih profilov za posamezno aplikacijo</string>
+    <string name="game_thermal_search_hint">Iskanje aplikacij</string>
+    <string name="thermal_default">Brez optimizacije</string>
+    <string name="thermal_benchmark">Zmogljivost</string>
+    <string name="thermal_browser">Brskalnik</string>
+    <string name="thermal_camera">Kamera</string>
+    <string name="thermal_dialer">Klicalnik</string>
+    <string name="thermal_gaming">Igre</string>
+    <string name="thermal_navigation">Navigacija</string>
+    <string name="thermal_streaming">Pretakanje</string>
+    <string name="thermal_video">Video</string>
     <string name="thermal_default_desc">Privzeto vedenje sistema, brez toplotnega prilagajanja za vsako aplikacijo.</string>
     <string name="thermal_benchmark_desc">Največja zmogljivost s sproščenimi toplotnimi omejitvami. Naprava se lahko segreje.</string>
     <string name="thermal_browser_desc">Uravnoteženo prilagajanje za brskanje po spletu in branje.</string>
@@ -174,8 +206,27 @@
     <string name="thermal_navigation_desc">Stabilna prilagoditev za zemljevide in navigacijo po korakih, tudi ko je zaslon dolgo vklopljen.</string>
     <string name="thermal_streaming_desc">Uravnoteženo prilagajanje za dolge seje pretakanja videa in glasbe.</string>
     <string name="thermal_video_desc">Učinkovita prilagoditev za predvajanje lokalnih videoposnetkov z nizko toploto in porabo energije.</string>
-    <string name="thermal_search_hint">Iskanje aplikacij</string>
-    <string name="thermal_search_hint_short">Iskanje\u2026</string>
-    <string name="thermal_profile_footer">Izbrani profil se samodejno uporabi, ko je aplikacija v uporabi.</string>
 
+    <!-- Smart Resolution -->
+    <string name="smart_resolution_title">Pametna ločljivost</string>
+    <string name="smart_resolution_summary">Prilagodite ločljivost upodabljanja po aplikacijah za ravnovesje med ostrino in porabo</string>
+    <string name="smart_resolution_per_app_title">Ločljivost po aplikacijah</string>
+    <string name="smart_resolution_per_app_summary">Izberite prilagojeno ločljivost za igre in aplikacije</string>
+    <string name="smart_resolution_footer">Aplikacije privzeto delujejo v izvorni ločljivosti 1.5K. Znižanje ločljivosti zmanjša obremenitev GPU, toploto in porabo energije. Aplikacije se samodejno znova zaženejo.</string>
+    <string name="smart_resolution_preview_native">1.5K · Izvorna</string>
+    <string name="smart_resolution_preview_low">Privzeta ločljivost</string>
+    <string name="smart_resolution_games_group">Igre</string>
+    <string name="smart_resolution_others_group">Drugo</string>
+    <string name="smart_resolution_scale_100_title">Izvorna (100%)</string>
+    <string name="smart_resolution_scale_100_desc">1220 × 2712 · Privzeta ostrina</string>
+    <string name="smart_resolution_scale_90_title">Visoka (90%)</string>
+    <string name="smart_resolution_scale_90_desc">1098 × 2441 · Rahlo varčevanje z energijo</string>
+    <string name="smart_resolution_scale_80_title">Uravnotežena (80%)</string>
+    <string name="smart_resolution_scale_80_desc">976 × 2170 · Bolj gladka hitrost sličic</string>
+    <string name="smart_resolution_scale_70_title">Zmogljivost (70%)</string>
+    <string name="smart_resolution_scale_70_desc">854 × 1898 · Manjša obremenitev in toplota GPU</string>
+    <string name="smart_resolution_scale_60_title">Nizka (60%)</string>
+    <string name="smart_resolution_scale_60_desc">732 × 1627 · Visok FPS in varčevanje z baterijo</string>
+    <string name="smart_resolution_scale_50_title">Zelo nizka (50%)</string>
+    <string name="smart_resolution_scale_50_desc">610 × 1356 · Največja učinkovitost GPU</string>
 </resources>
