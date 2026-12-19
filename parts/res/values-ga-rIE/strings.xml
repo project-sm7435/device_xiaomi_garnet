@@ -25,19 +25,6 @@
     <string name="tile_on">Ar siúl</string>
     <string name="tile_off">As</string>
 
-    <!-- Thermal profiles -->
-    <string name="thermal_title">Próifílí teirmeacha</string>
-    <string name="thermal_summary">Coigeartaigh próifílí teirmeacha in aghaidh an aip le haghaidh feidhmíochta is fearr</string>
-    <string name="thermal_default">Gan aon optamú</string>
-    <string name="thermal_benchmark">Feidhmíocht</string>
-    <string name="thermal_browser">Brabhsálaí</string>
-    <string name="thermal_camera">Ceamara</string>
-    <string name="thermal_dialer">Dialaí</string>
-    <string name="thermal_gaming">Cluichí</string>
-    <string name="thermal_navigation">Nascleanúint</string>
-    <string name="thermal_streaming">Sruthú</string>
-    <string name="thermal_video">Físeán</string>
-
     <!-- Clear Speaker -->
    <string name="clear_speaker_title">Glan an callaire</string>
    <string name="clear_speaker_summary">Seinn fuaim 30 soicind chun an callaire a ghlanadh</string>
@@ -164,7 +151,52 @@
     <string name="parts_group_title">Páirteanna</string>
     <string name="others_group_title">Eile</string>
 
-    <!-- Thermal profile descriptions -->
+    <!-- Touch & Game Control Settings -->
+    <string name="touch_settings_title">Rialú Tadhaill &amp; Cluiche</string>
+    <string name="touch_settings_summary">Cumraigh borradh samplála tadhaill, sár-thaifeach 16x, agus cosc ar thadhall thaismeach</string>
+    <string name="touch_hero_title">Ráta samplála tadhaill láithreach 2160Hz\nRialú tadhaill sár-thaifigh 16x</string>
+    <string name="touch_hero_summary">Le cruinneas 16 uair níos airde ná gnáthrialú scáileáin, tugann an scáileán rialú cluiche níos tapúla agus níos cobhsaí.</string>
+    <string name="touch_game_mode_title">Borradh tadhaill &amp; mód cluiche</string>
+    <string name="touch_super_res_title">Tadhall sár-thaifigh 16x</string>
+    <string name="touch_super_res_summary">Úsáid cruinneas tadhaill fo-phicteilín 16x le haghaidh díriú agus scrollú níos míne</string>
+    <string name="touch_edge_mode_title">Cosc ar thadhall imill thaismeach</string>
+    <string name="touch_pocket_mode_title">Cosc ar thadhall i bpóca</string>
+    <string name="touch_pocket_mode_summary">Cuir bac ar thadhaill thaismeacha nuair a bhíonn an gléas i bpóca</string>
+    <string name="touch_auto_boost_title">Uath-chumasaigh do chluichí &amp; aipeanna roghnaithe</string>
+    <string name="touch_auto_boost_summary">Cumasaigh borradh tadhaill go huathoibríoch agus cluichí braite nó aipeanna roghnaithe á n-oscailt</string>
+    <string name="touch_per_app_title">Borradh tadhaill in aghaidh na haipe</string>
+    <string name="touch_per_app_summary">Roghnaigh cé na haipeanna a uath-chumasóidh borradh samplála tadhaill</string>
+    <string name="touch_search_apps_hint">Cuardaigh aipeanna</string>
+
+    <!-- Smart Charging -->
+    <string name="charging_title">Muirearú cliste</string>
+    <string name="charging_summary">Cosaint theirmeach, turba éigeandála, agus rialú lóid throma</string>
+    <string name="charging_smart_title">Úsáid muirearú cliste</string>
+    <string name="charging_emergency_title">Muirearú éigeandála</string>
+    <string name="charging_emergency_summary" formatted="false">Coinnigh muirearú iomlán 67W suas go 41.5°C nuair a bhíonn an ceallraí ag 15% nó níos lú go dtí go sroicheann sé 25%</string>
+    <string name="charging_heavy_load_title">Muirearú cliste faoi lód trom</string>
+    <string name="charging_heavy_load_summary">Cuir srian dian ar theas muirir le linn cluichíochta, tagarmharcála, nó úsáid ceamara leis an scáileán ar siúl</string>
+    <string name="charging_footer_info">Fanann an Garda Teirmeach (43.0°C) gníomhach go huathoibríoch chun sláinte na ceallraí a chosaint fiú nuair a bhíonn muirearú cliste múchta.</string>
+    <string name="charging_night_title">Muirearú cliste san oíche</string>
+    <string name="charging_night_summary" formatted="false">Cuir muirearú ar sos ag 80% thar oíche (22:00–05:30) agus críochnaigh go 100% roimh maidin</string>
+
+    <!-- Thermal Engine v2 -->
+    <string name="game_thermal_title">Inneall Teirmeach v2</string>
+    <string name="game_thermal_summary">Próifílí teirmeacha in aghaidh na haipe optamaithe do cheallraí agus feidhmíocht</string>
+    <string name="game_thermal_status_title">Próifíl ghníomhach</string>
+    <string name="game_thermal_status_with_temp">%1$s · Ceallraí %2$.1f°C</string>
+    <string name="game_thermal_per_app_title">Próifílí teirmeacha in aghaidh na haipe</string>
+    <string name="game_thermal_per_app_summary">Cumraigh aon cheann de na 9 bpróifíl theirmeacha in aghaidh na haipe</string>
+    <string name="game_thermal_search_hint">Cuardaigh aipeanna</string>
+    <string name="thermal_default">Gan aon optamú</string>
+    <string name="thermal_benchmark">Feidhmíocht</string>
+    <string name="thermal_browser">Brabhsálaí</string>
+    <string name="thermal_camera">Ceamara</string>
+    <string name="thermal_dialer">Dialaí</string>
+    <string name="thermal_gaming">Cluichí</string>
+    <string name="thermal_navigation">Nascleanúint</string>
+    <string name="thermal_streaming">Sruthú</string>
+    <string name="thermal_video">Físeán</string>
     <string name="thermal_default_desc">Iompar réamhshocraithe an chórais, gan aon tiúnáil theirmeach in aghaidh an aip.</string>
     <string name="thermal_benchmark_desc">Feidhmíocht uasta le teorainneacha teirmeacha scaoilte. D\'fhéadfadh an gléas éirí te.</string>
     <string name="thermal_browser_desc">Tiúnáil chothromaithe chun an gréasán a bhrabhsáil agus a léamh.</string>
@@ -174,8 +206,27 @@
     <string name="thermal_navigation_desc">Tiúnadh seasmhach do mhapaí agus do nascleanúint céim ar chéim, fiú agus an scáileán ar siúl ar feadh tréimhsí fada.</string>
     <string name="thermal_streaming_desc">Tiúnáil chothromaithe do sheisiúin fhada sruthaithe físe agus ceoil.</string>
     <string name="thermal_video_desc">Tiúnadh éifeachtach d\'athsheinm físeán áitiúil, le teas íseal agus úsáid íseal cumhachta.</string>
-    <string name="thermal_search_hint">Cuardaigh aipeanna</string>
-    <string name="thermal_search_hint_short">Cuardaigh\u2026</string>
-    <string name="thermal_profile_footer">Cuirtear an phróifíl roghnaithe i bhfeidhm go huathoibríoch fad atá an aip in úsáid.</string>
 
+    <!-- Smart Resolution -->
+    <string name="smart_resolution_title">Taifeach Cliste</string>
+    <string name="smart_resolution_summary">Coigeartaigh taifeach rindreála in aghaidh na haipe chun soiléireacht agus éifeachtúlacht chumhachta a chothromú</string>
+    <string name="smart_resolution_per_app_title">Taifeach in aghaidh na haipe</string>
+    <string name="smart_resolution_per_app_summary">Roghnaigh taifeach rindreála saincheaptha do chluichí agus aipeanna</string>
+    <string name="smart_resolution_footer">Ritheann aipeanna ag taifeach dúchais 1.5K de réir réamhshocraithe. Laghdaíonn ísliú taifigh d\'aipeanna aonair ualach GPU, teas agus ídiú cumhachta. Atosaíonn aipeanna go huathoibríoch nuair a athraítear iad.</string>
+    <string name="smart_resolution_preview_native">1.5K · Dúchais</string>
+    <string name="smart_resolution_preview_low">Taifeach Réamhshocraithe</string>
+    <string name="smart_resolution_games_group">Cluichí</string>
+    <string name="smart_resolution_others_group">Eile</string>
+    <string name="smart_resolution_scale_100_title">Dúchais (100%)</string>
+    <string name="smart_resolution_scale_100_desc">1220 × 2712 · Géire réamhshocraithe</string>
+    <string name="smart_resolution_scale_90_title">Ard (90%)</string>
+    <string name="smart_resolution_scale_90_desc">1098 × 2441 · Coigilt bheag chumhachta</string>
+    <string name="smart_resolution_scale_80_title">Cothromaithe (80%)</string>
+    <string name="smart_resolution_scale_80_desc">976 × 2170 · Rátaí fráma níos míne</string>
+    <string name="smart_resolution_scale_70_title">Feidhmíocht (70%)</string>
+    <string name="smart_resolution_scale_70_desc">854 × 1898 · Ualach &amp; teas GPU níos ísle</string>
+    <string name="smart_resolution_scale_60_title">Íseal (60%)</string>
+    <string name="smart_resolution_scale_60_desc">732 × 1627 · FPS ard &amp; coigilt ceallraí</string>
+    <string name="smart_resolution_scale_50_title">An-íseal (50%)</string>
+    <string name="smart_resolution_scale_50_desc">610 × 1356 · Éifeachtúlacht uasta GPU</string>
 </resources>

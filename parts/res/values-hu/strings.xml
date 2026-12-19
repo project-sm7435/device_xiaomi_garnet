@@ -25,19 +25,6 @@
     <string name="tile_on">Be</string>
     <string name="tile_off">Ki</string>
 
-    <!-- Thermal profiles -->
-    <string name="thermal_title">Hőprofil</string>
-    <string name="thermal_summary">Állítsa be az alkalmazásonkénti hőprofilokat az optimális teljesítmény érdekében</string>
-    <string name="thermal_default">Nincs optimalizálás</string>
-    <string name="thermal_benchmark">Teljesítmény</string>
-    <string name="thermal_browser">Böngésző</string>
-    <string name="thermal_camera">Kamera</string>
-    <string name="thermal_dialer">Tárcsázó</string>
-    <string name="thermal_gaming">Játék</string>
-    <string name="thermal_navigation">Navigáció</string>
-    <string name="thermal_streaming">Streaming</string>
-    <string name="thermal_video">Videó</string>
-
     <!-- Clear Speaker -->
    <string name="clear_speaker_title">Hangszóró tisztítása</string>
    <string name="clear_speaker_summary">30 másodperces hang lejátszása a hangszóró tisztításához</string>
@@ -164,7 +151,52 @@
     <string name="parts_group_title">Alkatrészek</string>
     <string name="others_group_title">Egyéb</string>
 
-    <!-- Thermal profile descriptions -->
+    <!-- Touch & Game Control Settings -->
+    <string name="touch_settings_title">Érintés- és játékvezérlés</string>
+    <string name="touch_settings_summary">Érintési mintavételezés gyorsítása, 16x szuperfelbontás és véletlen érintés elleni védelem</string>
+    <string name="touch_hero_title">2160 Hz azonnali érintési mintavételezés\n16x szuperfelbontású érintésvezérlés</string>
+    <string name="touch_hero_summary">A normál képernyővezérlésnél 16-szor pontosabb működés gyorsabb és stabilabb játékirányítást nyújt.</string>
+    <string name="touch_game_mode_title">Érintésgyorsítás és játékmód</string>
+    <string name="touch_super_res_title">16x szuperfelbontású érintés</string>
+    <string name="touch_super_res_summary">16x alpixel érintési pontosság a simább célzásért és görgetésért</string>
+    <string name="touch_edge_mode_title">Szélső véletlen érintés megelőzése</string>
+    <string name="touch_pocket_mode_title">Zseb mód véletlen érintés ellen</string>
+    <string name="touch_pocket_mode_summary">Véletlen érintések blokkolása, amikor a készülék a zsebben van</string>
+    <string name="touch_auto_boost_title">Automatikus bekapcsolás játékokhoz és kiválasztott alkalmazásokhoz</string>
+    <string name="touch_auto_boost_summary">Érintésgyorsítás automatikus bekapcsolása észlelt játékok vagy kiválasztott alkalmazások megnyitásakor</string>
+    <string name="touch_per_app_title">Alkalmazásonkénti érintésgyorsítás</string>
+    <string name="touch_per_app_summary">Válassza ki, mely alkalmazások kapcsolják be automatikusan az érintésgyorsítást</string>
+    <string name="touch_search_apps_hint">Alkalmazások keresése</string>
+
+    <!-- Smart Charging -->
+    <string name="charging_title">Intelligens töltés</string>
+    <string name="charging_summary">Hővédelem, vészhelyzeti turbó és nagy terhelésű szabályozás</string>
+    <string name="charging_smart_title">Intelligens töltés használata</string>
+    <string name="charging_emergency_title">Vészhelyzeti töltés</string>
+    <string name="charging_emergency_summary" formatted="false">Teljes 67W töltés fenntartása 41,5°C-ig 15% vagy alacsonyabb töltöttségnél, amíg el nem éri a 25%-ot</string>
+    <string name="charging_heavy_load_title">Intelligens töltés nagy terhelésnél</string>
+    <string name="charging_heavy_load_summary">Töltési hőerősség erős korlátozása játék, benchmark vagy kamerahasználat közben bekapcsolt kijelzőnél</string>
+    <string name="charging_footer_info">A Hővédelem (43,0°C) az akkumulátor védelme érdekében akkor is automatikusan aktív marad, ha az intelligens töltés ki van kapcsolva.</string>
+    <string name="charging_night_title">Éjszakai intelligens töltés</string>
+    <string name="charging_night_summary" formatted="false">Töltés szüneteltetése 80%-on éjszaka (22:00–05:30), majd 100%-ra töltés reggel előtt</string>
+
+    <!-- Thermal Engine v2 -->
+    <string name="game_thermal_title">Hőkezelő motor v2</string>
+    <string name="game_thermal_summary">Akkumulátorra és teljesítményre optimalizált alkalmazásonkénti hőprofilok</string>
+    <string name="game_thermal_status_title">Aktív profil</string>
+    <string name="game_thermal_status_with_temp">%1$s · Akkumulátor %2$.1f°C</string>
+    <string name="game_thermal_per_app_title">Alkalmazásonkénti hőprofilok</string>
+    <string name="game_thermal_per_app_summary">A 9 hőprofil bármelyikének beállítása alkalmazásonként</string>
+    <string name="game_thermal_search_hint">Alkalmazások keresése</string>
+    <string name="thermal_default">Nincs optimalizálás</string>
+    <string name="thermal_benchmark">Teljesítmény</string>
+    <string name="thermal_browser">Böngésző</string>
+    <string name="thermal_camera">Kamera</string>
+    <string name="thermal_dialer">Tárcsázó</string>
+    <string name="thermal_gaming">Játék</string>
+    <string name="thermal_navigation">Navigáció</string>
+    <string name="thermal_streaming">Streaming</string>
+    <string name="thermal_video">Videó</string>
     <string name="thermal_default_desc">A rendszer alapértelmezett viselkedése, alkalmazásonkénti hőhangolás nélkül.</string>
     <string name="thermal_benchmark_desc">Maximális teljesítmény lazított hőkorlátokkal. A készülék felmelegedhet.</string>
     <string name="thermal_browser_desc">Kiegyensúlyozott hangolás webböngészéshez és olvasáshoz.</string>
@@ -174,8 +206,27 @@
     <string name="thermal_navigation_desc">Egyenletes hangolás térképekhez és részletes navigációhoz, akár hosszú ideig bekapcsolt képernyő mellett is.</string>
     <string name="thermal_streaming_desc">Kiegyensúlyozott hangolás hosszú videó- és zenelejátszási munkamenetekhez.</string>
     <string name="thermal_video_desc">Hatékony hangolás helyi videólejátszáshoz, alacsony hőtermeléssel és energiafelhasználással.</string>
-    <string name="thermal_search_hint">Alkalmazások keresése</string>
-    <string name="thermal_search_hint_short">Keresés\u2026</string>
-    <string name="thermal_profile_footer">A kiválasztott profil automatikusan érvénybe lép, amíg az alkalmazás használatban van.</string>
 
+    <!-- Smart Resolution -->
+    <string name="smart_resolution_title">Intelligens felbontás</string>
+    <string name="smart_resolution_summary">Alkalmazásonkénti renderelési felbontás beállítása a képélesség és az energiahatékonyság egyensúlyáért</string>
+    <string name="smart_resolution_per_app_title">Alkalmazásonkénti felbontás</string>
+    <string name="smart_resolution_per_app_summary">Egyéni renderelési felbontás választása játékokhoz és alkalmazásokhoz</string>
+    <string name="smart_resolution_footer">Az alkalmazások alapértelmezetten natív 1,5K felbontáson futnak. A felbontás csökkentése mérsékli a GPU-terhelést, a hőt és a fogyasztást. Módosításkor az alkalmazások automatikusan újraindulnak.</string>
+    <string name="smart_resolution_preview_native">1.5K · Natív</string>
+    <string name="smart_resolution_preview_low">Alapértelmezett felbontás</string>
+    <string name="smart_resolution_games_group">Játékok</string>
+    <string name="smart_resolution_others_group">Egyéb</string>
+    <string name="smart_resolution_scale_100_title">Natív (100%)</string>
+    <string name="smart_resolution_scale_100_desc">1220 × 2712 · Alapértelmezett élesség</string>
+    <string name="smart_resolution_scale_90_title">Magas (90%)</string>
+    <string name="smart_resolution_scale_90_desc">1098 × 2441 · Enyhe energiamegtakarítás</string>
+    <string name="smart_resolution_scale_80_title">Kiegyensúlyozott (80%)</string>
+    <string name="smart_resolution_scale_80_desc">976 × 2170 · Simább képfrissítés</string>
+    <string name="smart_resolution_scale_70_title">Teljesítmény (70%)</string>
+    <string name="smart_resolution_scale_70_desc">854 × 1898 · Alacsonyabb GPU-terhelés és hő</string>
+    <string name="smart_resolution_scale_60_title">Alacsony (60%)</string>
+    <string name="smart_resolution_scale_60_desc">732 × 1627 · Magas FPS és akkukímélés</string>
+    <string name="smart_resolution_scale_50_title">Nagyon alacsony (50%)</string>
+    <string name="smart_resolution_scale_50_desc">610 × 1356 · Maximális GPU-hatékonyság</string>
 </resources>

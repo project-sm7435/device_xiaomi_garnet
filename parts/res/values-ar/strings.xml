@@ -25,19 +25,6 @@
     <string name="tile_on">مفعّل</string>
     <string name="tile_off">معطّل</string>
 
-    <!-- Thermal profiles -->
-    <string name="thermal_title">ملفات الحرارة</string>
-    <string name="thermal_summary">اضبط ملفات الحرارة لكل تطبيق للحصول على أداء مثالي</string>
-    <string name="thermal_default">بدون تحسين</string>
-    <string name="thermal_benchmark">الأداء</string>
-    <string name="thermal_browser">المتصفح</string>
-    <string name="thermal_camera">الكاميرا</string>
-    <string name="thermal_dialer">الهاتف</string>
-    <string name="thermal_gaming">الألعاب</string>
-    <string name="thermal_navigation">التنقل</string>
-    <string name="thermal_streaming">البث</string>
-    <string name="thermal_video">فيديو</string>
-
     <!-- Clear Speaker -->
    <string name="clear_speaker_title">تنظيف مكبر الصوت</string>
    <string name="clear_speaker_summary">تشغيل صوت لمدة 30 ثانية لتنظيف مكبر الصوت</string>
@@ -164,7 +151,52 @@
     <string name="parts_group_title">الأجزاء</string>
     <string name="others_group_title">أخرى</string>
 
-    <!-- Thermal profile descriptions -->
+    <!-- Touch & Game Control Settings -->
+    <string name="touch_settings_title">التحكم باللمس والألعاب</string>
+    <string name="touch_settings_summary">ضبط تعزيز معدل استجابة اللمس والدقة الفائقة 16x ومنع اللمس الخاطئ</string>
+    <string name="touch_hero_title">معدل استجابة لمس فوري 2160 هرتز\nتحكم باللمس بدقة فائقة 16x</string>
+    <string name="touch_hero_summary">بفضل دقة تفوق التحكم العادي بالشاشة بـ 16 مرة، توفر الشاشة تحكماً أسرع وأكثر ثباتاً في الألعاب.</string>
+    <string name="touch_game_mode_title">تعزيز اللمس ووضع الألعاب</string>
+    <string name="touch_super_res_title">لمس بدقة فائقة 16x</string>
+    <string name="touch_super_res_summary">استخدام دقة لمس فرعية 16x لتصويب وتمرير أكثر سلاسة</string>
+    <string name="touch_edge_mode_title">منع اللمس الخاطئ على الحواف</string>
+    <string name="touch_pocket_mode_title">منع اللمس الخاطئ في الجيب</string>
+    <string name="touch_pocket_mode_summary">حظر اللمسات العرضية عندما يكون الجهاز في الجيب</string>
+    <string name="touch_auto_boost_title">التفعيل التلقائي للألعاب والتطبيقات المحددة</string>
+    <string name="touch_auto_boost_summary">تفعيل تعزيز اللمس تلقائياً عند فتح الألعاب المكتشفة أو التطبيقات المختارة</string>
+    <string name="touch_per_app_title">تعزيز اللمس لكل تطبيق</string>
+    <string name="touch_per_app_summary">اختر التطبيقات التي تفعّل تعزيز معدل استجابة اللمس تلقائياً</string>
+    <string name="touch_search_apps_hint">البحث في التطبيقات</string>
+
+    <!-- Smart Charging -->
+    <string name="charging_title">الشحن الذكي</string>
+    <string name="charging_summary">الحماية الحرارية والشحن الطارئ والتحكم أثناء الأحمال الثقيلة</string>
+    <string name="charging_smart_title">استخدام الشحن الذكي</string>
+    <string name="charging_emergency_title">الشحن الطارئ</string>
+    <string name="charging_emergency_summary" formatted="false">الحفاظ على الشحن الكامل بقدرة 67 واط حتى 41.5°C عندما تكون البطارية 15% أو أقل حتى تصل إلى 25%</string>
+    <string name="charging_heavy_load_title">الشحن الذكي تحت الأحمال الثقيلة</string>
+    <string name="charging_heavy_load_summary">الحد من حرارة الشحن بشدة أثناء اللعب أو الاختبارات أو استخدام الكاميرا مع تشغيل الشاشة</string>
+    <string name="charging_footer_info">تظل الحماية الحرارية (43.0°C) نشطة تلقائياً لحماية صحة البطارية حتى عند إيقاف الشحن الذكي.</string>
+    <string name="charging_night_title">الشحن الذكي ليلاً</string>
+    <string name="charging_night_summary" formatted="false">إيقاف الشحن مؤقتاً عند 80% طوال الليل (22:00–05:30) وإكماله إلى 100% قبل الصباح</string>
+
+    <!-- Thermal Engine v2 -->
+    <string name="game_thermal_title">محرك الحرارة v2</string>
+    <string name="game_thermal_summary">ملفات حرارية لكل تطبيق محسّنة للبطارية والأداء</string>
+    <string name="game_thermal_status_title">الملف النشط</string>
+    <string name="game_thermal_status_with_temp">%1$s · البطارية %2$.1f°C</string>
+    <string name="game_thermal_per_app_title">الملفات الحرارية لكل تطبيق</string>
+    <string name="game_thermal_per_app_summary">ضبط أي من الملفات الحرارية التسعة لكل تطبيق</string>
+    <string name="game_thermal_search_hint">البحث في التطبيقات</string>
+    <string name="thermal_default">بدون تحسين</string>
+    <string name="thermal_benchmark">الأداء</string>
+    <string name="thermal_browser">المتصفح</string>
+    <string name="thermal_camera">الكاميرا</string>
+    <string name="thermal_dialer">الهاتف</string>
+    <string name="thermal_gaming">الألعاب</string>
+    <string name="thermal_navigation">التنقل</string>
+    <string name="thermal_streaming">البث</string>
+    <string name="thermal_video">فيديو</string>
     <string name="thermal_default_desc">سلوك النظام الافتراضي، دون ضبط حراري لكل تطبيق.</string>
     <string name="thermal_benchmark_desc">أقصى أداء مع حدود حرارية مخففة. قد يسخن الجهاز.</string>
     <string name="thermal_browser_desc">ضبط متوازن لتصفح الويب والقراءة.</string>
@@ -174,8 +206,27 @@
     <string name="thermal_navigation_desc">ضبط مستقر للخرائط والملاحة خطوة بخطوة، حتى مع بقاء الشاشة قيد التشغيل لفترات طويلة.</string>
     <string name="thermal_streaming_desc">ضبط متوازن لجلسات بث الفيديو والموسيقى الطويلة.</string>
     <string name="thermal_video_desc">ضبط فعّال لتشغيل الفيديو المحلي مع حرارة واستهلاك طاقة منخفضين.</string>
-    <string name="thermal_search_hint">البحث في التطبيقات</string>
-    <string name="thermal_search_hint_short">بحث\u2026</string>
-    <string name="thermal_profile_footer">يتم تطبيق الملف المحدد تلقائيًا أثناء استخدام التطبيق.</string>
 
+    <!-- Smart Resolution -->
+    <string name="smart_resolution_title">الدقة الذكية</string>
+    <string name="smart_resolution_summary">ضبط دقة العرض لكل تطبيق للموازنة بين الوضوح وكفاءة الطاقة</string>
+    <string name="smart_resolution_per_app_title">الدقة لكل تطبيق</string>
+    <string name="smart_resolution_per_app_summary">اختر دقة عرض مخصصة للألعاب والتطبيقات</string>
+    <string name="smart_resolution_footer">تعمل التطبيقات بدقة 1.5K الأصلية افتراضياً. يقلل خفض الدقة لتطبيقات محددة من حمل وحدة معالجة الرسوميات والحرارة واستهلاك الطاقة. يُعاد تشغيل التطبيقات تلقائياً عند التغيير.</string>
+    <string name="smart_resolution_preview_native">1.5K · أصلية</string>
+    <string name="smart_resolution_preview_low">الدقة الافتراضية</string>
+    <string name="smart_resolution_games_group">الألعاب</string>
+    <string name="smart_resolution_others_group">أخرى</string>
+    <string name="smart_resolution_scale_100_title">أصلية (100%)</string>
+    <string name="smart_resolution_scale_100_desc">1220 × 2712 · الحدة الافتراضية</string>
+    <string name="smart_resolution_scale_90_title">عالية (90%)</string>
+    <string name="smart_resolution_scale_90_desc">1098 × 2441 · توفير طفيف للطاقة</string>
+    <string name="smart_resolution_scale_80_title">متوازنة (80%)</string>
+    <string name="smart_resolution_scale_80_desc">976 × 2170 · معدل إطارات أكثر سلاسة</string>
+    <string name="smart_resolution_scale_70_title">الأداء (70%)</string>
+    <string name="smart_resolution_scale_70_desc">854 × 1898 · حمل وحرارة أقل لوحدة الرسوميات</string>
+    <string name="smart_resolution_scale_60_title">منخفضة (60%)</string>
+    <string name="smart_resolution_scale_60_desc">732 × 1627 · إطارات عالية وتوفير للبطارية</string>
+    <string name="smart_resolution_scale_50_title">منخفضة جداً (50%)</string>
+    <string name="smart_resolution_scale_50_desc">610 × 1356 · أقصى كفاءة لوحدة الرسوميات</string>
 </resources>

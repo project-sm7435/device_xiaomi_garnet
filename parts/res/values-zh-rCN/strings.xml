@@ -25,19 +25,6 @@
     <string name="tile_on">开</string>
     <string name="tile_off">关</string>
 
-    <!-- Thermal profiles -->
-    <string name="thermal_title">温度配置文件</string>
-    <string name="thermal_summary">调整应用温度配置文件以获得最佳性能</string>
-    <string name="thermal_default">无优化</string>
-    <string name="thermal_benchmark">性能模式</string>
-    <string name="thermal_browser">浏览器</string>
-    <string name="thermal_camera">相机</string>
-    <string name="thermal_dialer">拨号</string>
-    <string name="thermal_gaming">游戏</string>
-    <string name="thermal_navigation">导航</string>
-    <string name="thermal_streaming">流媒体</string>
-    <string name="thermal_video">视频</string>
-
     <!-- Clear Speaker -->
    <string name="clear_speaker_title">扬声器清理</string>
    <string name="clear_speaker_summary">播放30秒音频以清理扬声器</string>
@@ -164,7 +151,52 @@
     <string name="parts_group_title">部件</string>
     <string name="others_group_title">其他</string>
 
-    <!-- Thermal profile descriptions -->
+    <!-- Touch & Game Control Settings -->
+    <string name="touch_settings_title">触控与游戏控制</string>
+    <string name="touch_settings_summary">配置触控采样率增强、16倍超分辨率及防误触功能</string>
+    <string name="touch_hero_title">2160Hz 瞬时触控采样率\n16倍超分辨率触控</string>
+    <string name="touch_hero_summary">相比普通屏幕控制精准度提升 16 倍，带来更迅速、更稳定的游戏操控体验。</string>
+    <string name="touch_game_mode_title">触控增强与游戏模式</string>
+    <string name="touch_super_res_title">16倍超分辨率触控</string>
+    <string name="touch_super_res_summary">使用 16 倍子像素触控精度，使瞄准和滑动更加顺滑</string>
+    <string name="touch_edge_mode_title">边缘防误触</string>
+    <string name="touch_pocket_mode_title">口袋防误触</string>
+    <string name="touch_pocket_mode_summary">设备放在口袋中时拦截误触操作</string>
+    <string name="touch_auto_boost_title">为游戏及选定应用自动开启</string>
+    <string name="touch_auto_boost_summary">打开检测到的游戏或选定应用时自动启用触控增强</string>
+    <string name="touch_per_app_title">分应用触控增强</string>
+    <string name="touch_per_app_summary">选择自动启用触控采样率增强的应用</string>
+    <string name="touch_search_apps_hint">搜索应用</string>
+
+    <!-- Smart Charging -->
+    <string name="charging_title">智能充电</string>
+    <string name="charging_summary">温控保护、紧急快充与高负载温控</string>
+    <string name="charging_smart_title">使用智能充电</string>
+    <string name="charging_emergency_title">紧急充电</string>
+    <string name="charging_emergency_summary" formatted="false">电量低于或等于 15% 时，在 41.5°C 内保持 67W 满速充电直至达到 25%</string>
+    <string name="charging_heavy_load_title">高负载智能充电</string>
+    <string name="charging_heavy_load_summary">亮屏玩游戏、跑分或使用相机时严格限制充电发热</string>
+    <string name="charging_footer_info">即使关闭智能充电，高温保护（43.0°C）仍会自动保持开启以保护电池健康。</string>
+    <string name="charging_night_title">夜间智能充电</string>
+    <string name="charging_night_summary" formatted="false">夜间（22:00–05:30）充至 80% 暂停，并在清晨前充至 100%</string>
+
+    <!-- Thermal Engine v2 -->
+    <string name="game_thermal_title">温控引擎 v2</string>
+    <string name="game_thermal_summary">针对续航与性能优化的分应用温控配置</string>
+    <string name="game_thermal_status_title">当前配置</string>
+    <string name="game_thermal_status_with_temp">%1$s · 电池 %2$.1f°C</string>
+    <string name="game_thermal_per_app_title">分应用温控配置</string>
+    <string name="game_thermal_per_app_summary">为每个应用配置 9 种温控方案中的任意一种</string>
+    <string name="game_thermal_search_hint">搜索应用</string>
+    <string name="thermal_default">无优化</string>
+    <string name="thermal_benchmark">性能模式</string>
+    <string name="thermal_browser">浏览器</string>
+    <string name="thermal_camera">相机</string>
+    <string name="thermal_dialer">拨号</string>
+    <string name="thermal_gaming">游戏</string>
+    <string name="thermal_navigation">导航</string>
+    <string name="thermal_streaming">流媒体</string>
+    <string name="thermal_video">视频</string>
     <string name="thermal_default_desc">系统默认行为，不对每个应用进行散热调节。</string>
     <string name="thermal_benchmark_desc">最高性能，散热限制更宽松。设备可能会发热。</string>
     <string name="thermal_browser_desc">为网页浏览和阅读优化的均衡调节。</string>
@@ -174,31 +206,27 @@
     <string name="thermal_navigation_desc">为地图和逐向导航提供稳定调校，即使屏幕长时间保持亮起。</string>
     <string name="thermal_streaming_desc">为长时间视频和音乐流媒体优化的均衡调节。</string>
     <string name="thermal_video_desc">为本地视频播放提供高效调校，发热和耗电较低。</string>
-    <string name="thermal_search_hint">搜索应用</string>
-    <string name="thermal_search_hint_short">搜索\u2026</string>
-    <string name="thermal_profile_footer">所选配置会在应用使用期间自动应用。</string>
 
-    <!-- Additional strings (not in main strings.xml) -->
-    <string name="refresh_title">应用刷新率</string>
-    <string name="refresh_summary">为特定应用设置最大刷新率</string>
-    <string name="refresh_default">默认</string>
-    <string name="refresh_standard">60 Hz</string>
-    <string name="refresh_high">90 Hz</string>
-    <string name="refresh_extreme">120 Hz</string>
-    <string name="charge_bypass_title">旁路充电</string>
-    <string name="charge_bypass_summary">启用直接充电，绕过电池</string>
-    <string name="charge_bypass_warning">警告：旁路充电可能导致设备温度升高或电池损坏。请谨慎使用。</string>
-    <string name="charge_bypass_unavailable">此设备不支持旁路充电</string>
-    <string name="core_control_title">核心控制</string>
-    <string name="core_control_summary">手动启用或禁用单个 CPU 核心</string>
-    <string name="core_control_description">高级 CPU 控制。关闭核心可能节省电量或减轻热负载，但可能影响性能和稳定性。\n\n至少需要保持两个小核心始终在线。</string>
-    <string name="core_0">核心 0 (小核)</string>
-    <string name="core_1">核心 1 (小核)</string>
-    <string name="core_2">核心 2 (小核)</string>
-    <string name="core_3">核心 3 (小核)</string>
-    <string name="core_4">核心 4 (大核)</string>
-    <string name="core_5">核心 5 (大核)</string>
-    <string name="core_6">核心 6 (大核)</string>
-    <string name="core_7">核心 7 (大核)</string>
-
+    <!-- Smart Resolution -->
+    <string name="smart_resolution_title">智能分辨率</string>
+    <string name="smart_resolution_summary">按应用调整渲染分辨率，平衡画面清晰度与功耗</string>
+    <string name="smart_resolution_per_app_title">分应用分辨率</string>
+    <string name="smart_resolution_per_app_summary">为游戏和应用选择自定义渲染分辨率</string>
+    <string name="smart_resolution_footer">应用默认以原生 1.5K 分辨率运行。降低单个应用的分辨率可减少 GPU 负载、发热和功耗。更改后应用将自动重启。</string>
+    <string name="smart_resolution_preview_native">1.5K · 原生</string>
+    <string name="smart_resolution_preview_low">默认分辨率</string>
+    <string name="smart_resolution_games_group">游戏</string>
+    <string name="smart_resolution_others_group">其他</string>
+    <string name="smart_resolution_scale_100_title">原生 (100%)</string>
+    <string name="smart_resolution_scale_100_desc">1220 × 2712 · 默认清晰度</string>
+    <string name="smart_resolution_scale_90_title">高 (90%)</string>
+    <string name="smart_resolution_scale_90_desc">1098 × 2441 · 轻度省电</string>
+    <string name="smart_resolution_scale_80_title">均衡 (80%)</string>
+    <string name="smart_resolution_scale_80_desc">976 × 2170 · 更流畅的帧率</string>
+    <string name="smart_resolution_scale_70_title">性能 (70%)</string>
+    <string name="smart_resolution_scale_70_desc">854 × 1898 · 降低 GPU 负载与发热</string>
+    <string name="smart_resolution_scale_60_title">低 (60%)</string>
+    <string name="smart_resolution_scale_60_desc">732 × 1627 · 高帧率与省电</string>
+    <string name="smart_resolution_scale_50_title">极低 (50%)</string>
+    <string name="smart_resolution_scale_50_desc">610 × 1356 · 极致 GPU 能效</string>
 </resources>

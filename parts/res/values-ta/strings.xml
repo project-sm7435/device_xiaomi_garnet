@@ -25,19 +25,6 @@
     <string name="tile_on">இயக்கம்</string>
     <string name="tile_off">முடக்கம்</string>
 
-    <!-- Thermal profiles -->
-    <string name="thermal_title">வெப்ப சுயவிவரங்கள்</string>
-    <string name="thermal_summary">சிறந்த செயல்திறனுக்காக ஒவ்வொரு பயன்பாட்டிற்கும் வெப்ப சுயவிவரங்களை சரிசெய்யவும்</string>
-    <string name="thermal_default">உகந்ததாக்கம் இல்லை</string>
-    <string name="thermal_benchmark">செயல்திறன்</string>
-    <string name="thermal_browser">உலாவி</string>
-    <string name="thermal_camera">கேமரா</string>
-    <string name="thermal_dialer">டயலர்</string>
-    <string name="thermal_gaming">விளையாட்டு</string>
-    <string name="thermal_navigation">வழிசெலுத்தல்</string>
-    <string name="thermal_streaming">ஸ்ட்ரீமிங்</string>
-    <string name="thermal_video">வீடியோ</string>
-
     <!-- Clear Speaker -->
    <string name="clear_speaker_title">ஒலிப்பெருக்கியை சுத்தம் செய்</string>
    <string name="clear_speaker_summary">ஒலிப்பெருக்கியை சுத்தம் செய்ய 30 வினாடி ஆடியோவை இயக்கவும்</string>
@@ -164,7 +151,52 @@
     <string name="parts_group_title">பாகங்கள்</string>
     <string name="others_group_title">மற்றவை</string>
 
-    <!-- Thermal profile descriptions -->
+    <!-- Touch & Game Control Settings -->
+    <string name="touch_settings_title">தொடுதல் &amp; கேம் கட்டுப்பாடு</string>
+    <string name="touch_settings_summary">தொடுதல் மாதிரி வேக உயர்வு, 16x சூப்பர் தெளிவு மற்றும் தவறான தொடுதல் தடுப்பை அமைக்கவும்</string>
+    <string name="touch_hero_title">2160Hz உடனடி தொடுதல் மாதிரி வீதம்\n16x சூப்பர் தெளிவு தொடுதல் கட்டுப்பாடு</string>
+    <string name="touch_hero_summary">சாதாரண திரை கட்டுப்பாட்டை விட 16 மடங்கு துல்லியமானதால், திரை வேகமான மற்றும் நிலையான கேம் கட்டுப்பாட்டை வழங்குகிறது.</string>
+    <string name="touch_game_mode_title">தொடுதல் உயர்வு &amp; கேம் பயன்முறை</string>
+    <string name="touch_super_res_title">16x சூப்பர் தெளிவு தொடுதல்</string>
+    <string name="touch_super_res_summary">மென்மையான குறிவைத்தல் மற்றும் ஸ்க்ரோலிங்கிற்கு 16x துணை-பிக்சல் துல்லியத்தைப் பயன்படுத்தவும்</string>
+    <string name="touch_edge_mode_title">விளிம்பு தவறான தொடுதல் தடுப்பு</string>
+    <string name="touch_pocket_mode_title">பாக்கெட் தவறான தொடுதல் தடுப்பு</string>
+    <string name="touch_pocket_mode_summary">சாதனம் பாக்கெட்டில் இருக்கும்போது தற்செயலான தொடுதல்களைத் தடுக்கவும்</string>
+    <string name="touch_auto_boost_title">கேம்கள் &amp; தேர்ந்தெடுத்த செயலிகளுக்கு தானியங்கி இயக்கம்</string>
+    <string name="touch_auto_boost_summary">கண்டறியப்பட்ட கேம்கள் அல்லது தேர்ந்தெடுத்த செயலிகளைத் திறக்கும்போது தொடுதல் உயர்வை தானாக இயக்கவும்</string>
+    <string name="touch_per_app_title">செயலி வாரியான தொடுதல் உயர்வு</string>
+    <string name="touch_per_app_summary">தொடுதல் மாதிரி உயர்வை தானாக இயக்கும் செயலிகளைத் தேர்ந்தெடுக்கவும்</string>
+    <string name="touch_search_apps_hint">செயலிகளைத் தேடு</string>
+
+    <!-- Smart Charging -->
+    <string name="charging_title">ஸ்மார்ட் சார்ஜிங்</string>
+    <string name="charging_summary">வெப்ப பாதுகாப்பு, அவசர டர்போ மற்றும் அதிக சுமை கட்டுப்பாடு</string>
+    <string name="charging_smart_title">ஸ்மார்ட் சார்ஜிங் பயன்படுத்து</string>
+    <string name="charging_emergency_title">அவசர சார்ஜிங்</string>
+    <string name="charging_emergency_summary" formatted="false">பேட்டரி 15% அல்லது அதற்கு கீழ் இருக்கும்போது 25% எட்டும் வரை 41.5°C வரை முழு 67W சார்ஜிங்கைத் தொடரவும்</string>
+    <string name="charging_heavy_load_title">அதிக சுமை ஸ்மார்ட் சார்ஜிங்</string>
+    <string name="charging_heavy_load_summary">திரை இயக்கத்தில் கேம், பெஞ்ச்மார்க் அல்லது கேமரா பயன்படுத்தும்போது சார்ஜிங் வெப்பத்தைக் கடுமையாகக் கட்டுப்படுத்தவும்</string>
+    <string name="charging_footer_info">ஸ்மார்ட் சார்ஜிங் முடக்கப்பட்டிருந்தாலும் பேட்டரி நலனைக் காக்க வெப்ப பாதுகாப்பு (43.0°C) தானாக இயங்கும்.</string>
+    <string name="charging_night_title">இரவு ஸ்மார்ட் சார்ஜிங்</string>
+    <string name="charging_night_summary" formatted="false">இரவில் (22:00–05:30) 80% இல் சார்ஜிங்கை நிறுத்தி காலைக்கு முன் 100% நிறைவு செய்க</string>
+
+    <!-- Thermal Engine v2 -->
+    <string name="game_thermal_title">வெப்ப இயந்திரம் v2</string>
+    <string name="game_thermal_summary">பேட்டரி மற்றும் செயல்திறனுக்கு ஏற்ப செயலி வாரியான வெப்ப சுயவிவரங்கள்</string>
+    <string name="game_thermal_status_title">செயலில் உள்ள சுயவிவரம்</string>
+    <string name="game_thermal_status_with_temp">%1$s · பேட்டரி %2$.1f°C</string>
+    <string name="game_thermal_per_app_title">செயலி வாரியான வெப்ப சுயவிவரங்கள்</string>
+    <string name="game_thermal_per_app_summary">ஒவ்வொரு செயலிக்கும் 9 வெப்ப சுயவிவரங்களில் ஒன்றை அமைக்கவும்</string>
+    <string name="game_thermal_search_hint">செயலிகளைத் தேடு</string>
+    <string name="thermal_default">உகந்ததாக்கம் இல்லை</string>
+    <string name="thermal_benchmark">செயல்திறன்</string>
+    <string name="thermal_browser">உலாவி</string>
+    <string name="thermal_camera">கேமரா</string>
+    <string name="thermal_dialer">டயலர்</string>
+    <string name="thermal_gaming">விளையாட்டு</string>
+    <string name="thermal_navigation">வழிசெலுத்தல்</string>
+    <string name="thermal_streaming">ஸ்ட்ரீமிங்</string>
+    <string name="thermal_video">வீடியோ</string>
     <string name="thermal_default_desc">ஒவ்வொரு பயன்பாட்டிற்கும் வெப்பச் சரிசெய்தல் இல்லாத, அமைப்பின் இயல்புநிலை நடத்தை.</string>
     <string name="thermal_benchmark_desc">தளர்வான வெப்ப வரம்புகளுடன் அதிகபட்ச செயல்திறன். சாதனம் சூடாகலாம்.</string>
     <string name="thermal_browser_desc">வலை உலாவல் மற்றும் வாசிப்பிற்கான சமநிலையான சரிசெய்தல்.</string>
@@ -174,8 +206,27 @@
     <string name="thermal_navigation_desc">திரை நீண்ட நேரம் இயங்கியிருந்தாலும், வரைபடங்கள் மற்றும் படிப்படியான வழிசெலுத்தலுக்கான நிலையான மேம்படுத்தல்.</string>
     <string name="thermal_streaming_desc">நீண்ட வீடியோ மற்றும் இசை ஸ்ட்ரீமிங் அமர்வுகளுக்கான சமநிலையான சரிசெய்தல்.</string>
     <string name="thermal_video_desc">குறைந்த வெப்பம் மற்றும் குறைந்த மின் பயன்பாட்டுடன், உள்ளூர் வீடியோ இயக்கத்திற்கான திறமையான மேம்படுத்தல்.</string>
-    <string name="thermal_search_hint">பயன்பாடுகளைத் தேடு</string>
-    <string name="thermal_search_hint_short">தேடு\u2026</string>
-    <string name="thermal_profile_footer">தேர்ந்தெடுக்கப்பட்ட சுயவிவரம் பயன்பாடு பயன்பாட்டில் இருக்கும்போது தானாகவே பயன்படுத்தப்படும்.</string>
 
+    <!-- Smart Resolution -->
+    <string name="smart_resolution_title">ஸ்மார்ட் தெளிவுத்திறன்</string>
+    <string name="smart_resolution_summary">காட்சித் தெளிவு மற்றும் மின் சேமிப்பை சமநிலைப்படுத்த செயலி வாரியான தெளிவுத்திறனை சரிசெய்யவும்</string>
+    <string name="smart_resolution_per_app_title">செயலி வாரியான தெளிவுத்திறன்</string>
+    <string name="smart_resolution_per_app_summary">கேம்கள் மற்றும் செயலிகளுக்கு தனிப்பயன் தெளிவுத்திறனைத் தேர்ந்தெடுக்கவும்</string>
+    <string name="smart_resolution_footer">செயலிகள் இயல்பாக 1.5K தெளிவுத்திறனில் இயங்கும். தெளிவுத்திறனைக் குறைப்பதால் GPU சுமை, வெப்பம் மற்றும் மின் நுகர்வு குறையும். மாற்றும்போது செயலிகள் தானாக மறுதொடக்கம் ஆகும்.</string>
+    <string name="smart_resolution_preview_native">1.5K · இயல்பு</string>
+    <string name="smart_resolution_preview_low">இயல்புநிலை தெளிவுத்திறன்</string>
+    <string name="smart_resolution_games_group">கேம்கள்</string>
+    <string name="smart_resolution_others_group">மற்றவை</string>
+    <string name="smart_resolution_scale_100_title">இயல்பு (100%)</string>
+    <string name="smart_resolution_scale_100_desc">1220 × 2712 · இயல்புநிலை கூர்மை</string>
+    <string name="smart_resolution_scale_90_title">உயர் (90%)</string>
+    <string name="smart_resolution_scale_90_desc">1098 × 2441 · லேசான மின் சேமிப்பு</string>
+    <string name="smart_resolution_scale_80_title">சமநிலை (80%)</string>
+    <string name="smart_resolution_scale_80_desc">976 × 2170 · மென்மையான பிரேம் வீதம்</string>
+    <string name="smart_resolution_scale_70_title">செயல்திறன் (70%)</string>
+    <string name="smart_resolution_scale_70_desc">854 × 1898 · குறைந்த GPU சுமை &amp; வெப்பம்</string>
+    <string name="smart_resolution_scale_60_title">குறைவு (60%)</string>
+    <string name="smart_resolution_scale_60_desc">732 × 1627 · அதிக FPS &amp; பேட்டரி சேமிப்பு</string>
+    <string name="smart_resolution_scale_50_title">மிகக் குறைவு (50%)</string>
+    <string name="smart_resolution_scale_50_desc">610 × 1356 · அதிகபட்ச GPU திறன்</string>
 </resources>

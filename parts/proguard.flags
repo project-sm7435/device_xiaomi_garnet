@@ -1,0 +1,27 @@
+# R8 / ProGuard rules for XiaomiParts
+
+# Allow aggressive class merging, inlining, and package repackaging
+-allowaccessmodification
+-repackageclasses 'org.lineageos.settings.o'
+
+# Preserve stack trace line numbers for crash diagnostics
+-keepattributes SourceFile,LineNumberTable
+
+# Keep custom Preference inflated from XML (res/xml/auto_hbm.xml)
+-keep class org.lineageos.settings.CustomSeekBarPreference {
+    public <init>(android.content.Context);
+    public <init>(android.content.Context, android.util.AttributeSet);
+    public <init>(android.content.Context, android.util.AttributeSet, int);
+    public <init>(android.content.Context, android.util.AttributeSet, int, int);
+}
+
+# Keep Fragment default constructors for Android state restoration and XML inflation
+-keep public class * extends androidx.fragment.app.Fragment {
+    public <init>();
+}
+
+# Strip verbose and debug logging at compile time
+-assumenosideeffects class android.util.Log {
+    public static int v(...);
+    public static int d(...);
+}

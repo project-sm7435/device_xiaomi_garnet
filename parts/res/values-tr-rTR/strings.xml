@@ -25,19 +25,6 @@
     <string name="tile_on">Açık</string>
     <string name="tile_off">Kapalı</string>
 
-    <!-- Thermal profiles -->
-    <string name="thermal_title">Termal profiller</string>
-    <string name="thermal_summary">Optimum performans için uygulamaya özel termal profilleri ayarla</string>
-    <string name="thermal_default">Optimizasyon yok</string>
-    <string name="thermal_benchmark">Performans</string>
-    <string name="thermal_browser">Tarayıcı</string>
-    <string name="thermal_camera">Kamera</string>
-    <string name="thermal_dialer">Çevirici</string>
-    <string name="thermal_gaming">Oyun</string>
-    <string name="thermal_navigation">Navigasyon</string>
-    <string name="thermal_streaming">Yayın Akışı</string>
-    <string name="thermal_video">Video</string>
-
     <!-- Clear Speaker -->
    <string name="clear_speaker_title">Hoparlör Temizleyici</string>
    <string name="clear_speaker_summary">Hoparlörü temizlemek için 30 saniyelik bir ses çal</string>
@@ -164,7 +151,52 @@
     <string name="parts_group_title">Parçalar</string>
     <string name="others_group_title">Diğer</string>
 
-    <!-- Thermal profile descriptions -->
+    <!-- Touch & Game Control Settings -->
+    <string name="touch_settings_title">Dokunma ve Oyun Kontrolü</string>
+    <string name="touch_settings_summary">Dokunma örnekleme hızlandırması, 16x süper çözünürlük ve yanlış dokunma önlemeyi yapılandırın</string>
+    <string name="touch_hero_title">2160Hz anlık dokunma örnekleme hızı\n16x süper çözünürlüklü dokunma kontrolü</string>
+    <string name="touch_hero_summary">Normal ekran kontrolünden 16 kat daha hassas olması sayesinde daha hızlı ve kararlı oyun kontrolü sağlar.</string>
+    <string name="touch_game_mode_title">Dokunma hızlandırma ve oyun modu</string>
+    <string name="touch_super_res_title">16x süper çözünürlüklü dokunma</string>
+    <string name="touch_super_res_summary">Daha akıcı nişan alma ve kaydırma için 16x alt piksel dokunma hassasiyeti kullanın</string>
+    <string name="touch_edge_mode_title">Kenar yanlış dokunma önleme</string>
+    <string name="touch_pocket_mode_title">Cep yanlış dokunma önleme</string>
+    <string name="touch_pocket_mode_summary">Cihaz cepteyken yanlışlıkla dokunmaları engelle</string>
+    <string name="touch_auto_boost_title">Oyunlar ve seçili uygulamalar için otomatik etkinleştir</string>
+    <string name="touch_auto_boost_summary">Algılanan oyunlar veya seçili uygulamalar açıldığında dokunma hızlandırmayı otomatik etkinleştir</string>
+    <string name="touch_per_app_title">Uygulama bazlı dokunma hızlandırma</string>
+    <string name="touch_per_app_summary">Dokunma örnekleme hızlandırmasını otomatik açacak uygulamaları seçin</string>
+    <string name="touch_search_apps_hint">Uygulama ara</string>
+
+    <!-- Smart Charging -->
+    <string name="charging_title">Akıllı şarj</string>
+    <string name="charging_summary">Termal koruma, acil turbo ve ağır yük kontrolü</string>
+    <string name="charging_smart_title">Akıllı şarjı kullan</string>
+    <string name="charging_emergency_title">Acil durum şarjı</string>
+    <string name="charging_emergency_summary" formatted="false">Pil %15 veya altındayken %25\'e ulaşana kadar 41,5°C\'ye kadar tam 67W şarjı koru</string>
+    <string name="charging_heavy_load_title">Ağır yükte akıllı şarj</string>
+    <string name="charging_heavy_load_summary">Ekran açıkken oyun, benchmark veya kamera kullanımında şarj ısısını güçlü biçimde sınırla</string>
+    <string name="charging_footer_info">Akıllı şarj kapalı olsa bile pil sağlığını korumak için Termal Koruma (43,0°C) otomatik olarak aktif kalır.</string>
+    <string name="charging_night_title">Gece akıllı şarj</string>
+    <string name="charging_night_summary" formatted="false">Gece boyunca (22:00–05:30) şarjı %80\'de duraklat ve sabahtan önce %100\'e tamamla</string>
+
+    <!-- Thermal Engine v2 -->
+    <string name="game_thermal_title">Termal Motor v2</string>
+    <string name="game_thermal_summary">Pil ve performans için optimize edilmiş uygulama bazlı termal profiller</string>
+    <string name="game_thermal_status_title">Aktif profil</string>
+    <string name="game_thermal_status_with_temp">%1$s · Pil %2$.1f°C</string>
+    <string name="game_thermal_per_app_title">Uygulama bazlı termal profiller</string>
+    <string name="game_thermal_per_app_summary">Her uygulama için 9 termal profilden birini yapılandırın</string>
+    <string name="game_thermal_search_hint">Uygulama ara</string>
+    <string name="thermal_default">Optimizasyon yok</string>
+    <string name="thermal_benchmark">Performans</string>
+    <string name="thermal_browser">Tarayıcı</string>
+    <string name="thermal_camera">Kamera</string>
+    <string name="thermal_dialer">Çevirici</string>
+    <string name="thermal_gaming">Oyun</string>
+    <string name="thermal_navigation">Navigasyon</string>
+    <string name="thermal_streaming">Yayın Akışı</string>
+    <string name="thermal_video">Video</string>
     <string name="thermal_default_desc">Uygulama başına termal ayarı olmayan sistem varsayılan davranışı.</string>
     <string name="thermal_benchmark_desc">Gevşetilmiş termal sınırlarla maksimum performans. Cihaz ısınabilir.</string>
     <string name="thermal_browser_desc">Web\'de gezinme ve okuma için dengeli ayar.</string>
@@ -174,8 +206,27 @@
     <string name="thermal_navigation_desc">Haritalar ve adım adım navigasyon için, ekran uzun süre açık kalsa bile kararlı ayarlama.</string>
     <string name="thermal_streaming_desc">Uzun video ve müzik akışı oturumları için dengeli ayar.</string>
     <string name="thermal_video_desc">Yerel video oynatma için düşük ısı ve düşük güç kullanımıyla verimli ayarlama.</string>
-    <string name="thermal_search_hint">Uygulamalarda ara</string>
-    <string name="thermal_search_hint_short">Ara\u2026</string>
-    <string name="thermal_profile_footer">Seçilen profil, uygulama kullanılırken otomatik olarak uygulanır.</string>
 
+    <!-- Smart Resolution -->
+    <string name="smart_resolution_title">Akıllı Çözünürlük</string>
+    <string name="smart_resolution_summary">Görüntü netliği ve güç verimliliğini dengelemek için uygulama bazlı çözünürlüğü ayarlayın</string>
+    <string name="smart_resolution_per_app_title">Uygulama bazlı çözünürlük</string>
+    <string name="smart_resolution_per_app_summary">Oyunlar ve uygulamalar için özel işleme çözünürlüğü seçin</string>
+    <string name="smart_resolution_footer">Uygulamalar varsayılan olarak yerel 1.5K çözünürlükte çalışır. Çözünürlüğü düşürmek GPU yükünü, ısıyı ve güç tüketimini azaltır. Değiştirildiğinde uygulamalar otomatik yeniden başlar.</string>
+    <string name="smart_resolution_preview_native">1.5K · Yerel</string>
+    <string name="smart_resolution_preview_low">Varsayılan Çözünürlük</string>
+    <string name="smart_resolution_games_group">Oyunlar</string>
+    <string name="smart_resolution_others_group">Diğerleri</string>
+    <string name="smart_resolution_scale_100_title">Yerel (100%)</string>
+    <string name="smart_resolution_scale_100_desc">1220 × 2712 · Varsayılan keskinlik</string>
+    <string name="smart_resolution_scale_90_title">Yüksek (90%)</string>
+    <string name="smart_resolution_scale_90_desc">1098 × 2441 · Hafif güç tasarrufu</string>
+    <string name="smart_resolution_scale_80_title">Dengeli (80%)</string>
+    <string name="smart_resolution_scale_80_desc">976 × 2170 · Daha akıcı kare hızı</string>
+    <string name="smart_resolution_scale_70_title">Performans (70%)</string>
+    <string name="smart_resolution_scale_70_desc">854 × 1898 · Daha düşük GPU yükü ve ısı</string>
+    <string name="smart_resolution_scale_60_title">Düşük (60%)</string>
+    <string name="smart_resolution_scale_60_desc">732 × 1627 · Yüksek FPS ve pil tasarrufu</string>
+    <string name="smart_resolution_scale_50_title">Çok Düşük (50%)</string>
+    <string name="smart_resolution_scale_50_desc">610 × 1356 · Maksimum GPU verimliliği</string>
 </resources>

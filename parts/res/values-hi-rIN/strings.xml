@@ -25,19 +25,6 @@
     <string name="tile_on">चालू</string>
     <string name="tile_off">बंद</string>
 
-    <!-- Thermal profiles -->
-    <string name="thermal_title">थर्मल प्रोफ़ाइल</string>
-    <string name="thermal_summary">बेहतरीन प्रदर्शन के लिए प्रति-ऐप थर्मल प्रोफ़ाइल समायोजित करें</string>
-    <string name="thermal_default">कोई अनुकूलन नहीं</string>
-    <string name="thermal_benchmark">प्रदर्शन</string>
-    <string name="thermal_browser">ब्राउज़र</string>
-    <string name="thermal_camera">कैमरा</string>
-    <string name="thermal_dialer">फ़ोन</string>
-    <string name="thermal_gaming">गेमिंग</string>
-    <string name="thermal_navigation">नेविगेशन</string>
-    <string name="thermal_streaming">स्ट्रीमिंग</string>
-    <string name="thermal_video">वीडियो</string>
-
     <!-- Clear Speaker -->
    <string name="clear_speaker_title">स्पीकर साफ़ करें</string>
    <string name="clear_speaker_summary">स्पीकर साफ़ करने के लिए 30 सेकंड का ऑडियो चलाएँ</string>
@@ -164,7 +151,52 @@
     <string name="parts_group_title">पार्ट्स</string>
     <string name="others_group_title">अन्य</string>
 
-    <!-- Thermal profile descriptions -->
+    <!-- Touch & Game Control Settings -->
+    <string name="touch_settings_title">टच और गेम नियंत्रण</string>
+    <string name="touch_settings_summary">टच सैंपलिंग बूस्ट, 16x सुपर रिज़ॉल्यूशन और गलत स्पर्श सुरक्षा कॉन्फ़िगर करें</string>
+    <string name="touch_hero_title">2160Hz त्वरित टच सैंपलिंग दर\n16x सुपर रिज़ॉल्यूशन टच नियंत्रण</string>
+    <string name="touch_hero_summary">सामान्य स्क्रीन नियंत्रण की तुलना में 16 गुना अधिक सटीक होने से स्क्रीन तेज़ और अधिक स्थिर गेम नियंत्रण देती है।</string>
+    <string name="touch_game_mode_title">टच बूस्ट और गेम मोड</string>
+    <string name="touch_super_res_title">16x सुपर रिज़ॉल्यूशन टच</string>
+    <string name="touch_super_res_summary">स्मूथ निशाना लगाने और स्क्रॉलिंग के लिए 16x सब-पिक्सेल टच सटीकता का उपयोग करें</string>
+    <string name="touch_edge_mode_title">किनारों पर गलत स्पर्श रोकथाम</string>
+    <string name="touch_pocket_mode_title">पॉकेट में गलत स्पर्श रोकथाम</string>
+    <string name="touch_pocket_mode_summary">डिवाइस जेब में होने पर अनचाहे स्पर्श को रोकें</string>
+    <string name="touch_auto_boost_title">गेम और चुने गए ऐप्स के लिए ऑटो-सक्षम</string>
+    <string name="touch_auto_boost_summary">पहचाने गए गेम या चुने गए ऐप्स खोलने पर टच बूस्ट स्वतः सक्षम करें</string>
+    <string name="touch_per_app_title">प्रति-ऐप टच बूस्ट</string>
+    <string name="touch_per_app_summary">चुनें कि किन ऐप्स में टच सैंपलिंग बूस्ट स्वतः सक्षम होगा</string>
+    <string name="touch_search_apps_hint">ऐप्स खोजें</string>
+
+    <!-- Smart Charging -->
+    <string name="charging_title">स्मार्ट चार्जिंग</string>
+    <string name="charging_summary">थर्मल सुरक्षा, आपातकालीन टर्बो और हैवी-लोड नियंत्रण</string>
+    <string name="charging_smart_title">स्मार्ट चार्जिंग का उपयोग करें</string>
+    <string name="charging_emergency_title">आपातकालीन चार्जिंग</string>
+    <string name="charging_emergency_summary" formatted="false">बैटरी 15% या उससे कम होने पर 25% तक पहुँचने तक 41.5°C तक पूर्ण 67W चार्जिंग बनाए रखें</string>
+    <string name="charging_heavy_load_title">हैवी लोड स्मार्ट चार्जिंग</string>
+    <string name="charging_heavy_load_summary">स्क्रीन चालू रखकर गेमिंग, बेंचमार्किंग या कैमरा उपयोग के दौरान चार्जिंग ताप को सख्ती से सीमित करें</string>
+    <string name="charging_footer_info">स्मार्ट चार्जिंग बंद होने पर भी बैटरी स्वास्थ्य की सुरक्षा के लिए थर्मल गार्ड (43.0°C) स्वतः सक्रिय रहता है।</string>
+    <string name="charging_night_title">रात में स्मार्ट चार्जिंग</string>
+    <string name="charging_night_summary" formatted="false">रात भर (22:00–05:30) 80% पर चार्जिंग रोकें और सुबह से पहले 100% पूरा करें</string>
+
+    <!-- Thermal Engine v2 -->
+    <string name="game_thermal_title">थर्मल इंजन v2</string>
+    <string name="game_thermal_summary">बैटरी और प्रदर्शन के लिए अनुकूलित प्रति-ऐप थर्मल प्रोफ़ाइल</string>
+    <string name="game_thermal_status_title">सक्रिय प्रोफ़ाइल</string>
+    <string name="game_thermal_status_with_temp">%1$s · बैटरी %2$.1f°C</string>
+    <string name="game_thermal_per_app_title">प्रति-ऐप थर्मल प्रोफ़ाइल</string>
+    <string name="game_thermal_per_app_summary">प्रत्येक ऐप के लिए 9 थर्मल प्रोफ़ाइलों में से कोई भी चुनें</string>
+    <string name="game_thermal_search_hint">ऐप्स खोजें</string>
+    <string name="thermal_default">कोई अनुकूलन नहीं</string>
+    <string name="thermal_benchmark">प्रदर्शन</string>
+    <string name="thermal_browser">ब्राउज़र</string>
+    <string name="thermal_camera">कैमरा</string>
+    <string name="thermal_dialer">फ़ोन</string>
+    <string name="thermal_gaming">गेमिंग</string>
+    <string name="thermal_navigation">नेविगेशन</string>
+    <string name="thermal_streaming">स्ट्रीमिंग</string>
+    <string name="thermal_video">वीडियो</string>
     <string name="thermal_default_desc">सिस्टम का डिफ़ॉल्ट व्यवहार, प्रति-ऐप थर्मल ट्यूनिंग के बिना।</string>
     <string name="thermal_benchmark_desc">शिथिल थर्मल सीमाओं के साथ अधिकतम प्रदर्शन। डिवाइस गर्म हो सकता है।</string>
     <string name="thermal_browser_desc">वेब ब्राउज़िंग और पढ़ने के लिए संतुलित ट्यूनिंग।</string>
@@ -174,8 +206,27 @@
     <string name="thermal_navigation_desc">मैप और टर्न-बाय-टर्न नेविगेशन के लिए स्थिर ट्यूनिंग, स्क्रीन लंबे समय तक चालू रहने पर भी।</string>
     <string name="thermal_streaming_desc">लंबे वीडियो और संगीत स्ट्रीमिंग सत्रों के लिए संतुलित ट्यूनिंग।</string>
     <string name="thermal_video_desc">लोकल वीडियो प्लेबैक के लिए कुशल ट्यूनिंग, कम गर्मी और कम बिजली खपत के साथ।</string>
-    <string name="thermal_search_hint">ऐप खोजें</string>
-    <string name="thermal_search_hint_short">खोजें\u2026</string>
-    <string name="thermal_profile_footer">चुनी गई प्रोफ़ाइल ऐप के उपयोग के दौरान स्वचालित रूप से लागू होती है।</string>
 
+    <!-- Smart Resolution -->
+    <string name="smart_resolution_title">स्मार्ट रिज़ॉल्यूशन</string>
+    <string name="smart_resolution_summary">स्पष्टता और ऊर्जा दक्षता में संतुलन के लिए प्रति-ऐप रेंडरिंग रिज़ॉल्यूशन समायोजित करें</string>
+    <string name="smart_resolution_per_app_title">प्रति-ऐप रिज़ॉल्यूशन</string>
+    <string name="smart_resolution_per_app_summary">गेम और ऐप्स के लिए कस्टम रेंडरिंग रिज़ॉल्यूशन चुनें</string>
+    <string name="smart_resolution_footer">ऐप्स डिफ़ॉल्ट रूप से नेटिव 1.5K रिज़ॉल्यूशन पर चलते हैं। अलग-अलग ऐप्स के लिए रिज़ॉल्यूशन कम करने से GPU लोड, गर्मी और बिजली की खपत घटती है। बदलने पर ऐप्स स्वतः पुनरारंभ होते हैं।</string>
+    <string name="smart_resolution_preview_native">1.5K · नेटिव</string>
+    <string name="smart_resolution_preview_low">डिफ़ॉल्ट रिज़ॉल्यूशन</string>
+    <string name="smart_resolution_games_group">गेम्स</string>
+    <string name="smart_resolution_others_group">अन्य</string>
+    <string name="smart_resolution_scale_100_title">नेटिव (100%)</string>
+    <string name="smart_resolution_scale_100_desc">1220 × 2712 · डिफ़ॉल्ट स्पष्टता</string>
+    <string name="smart_resolution_scale_90_title">उच्च (90%)</string>
+    <string name="smart_resolution_scale_90_desc">1098 × 2441 · हल्की ऊर्जा बचत</string>
+    <string name="smart_resolution_scale_80_title">संतुलित (80%)</string>
+    <string name="smart_resolution_scale_80_desc">976 × 2170 · स्मूथ फ़्रेम दर</string>
+    <string name="smart_resolution_scale_70_title">प्रदर्शन (70%)</string>
+    <string name="smart_resolution_scale_70_desc">854 × 1898 · कम GPU लोड और गर्मी</string>
+    <string name="smart_resolution_scale_60_title">कम (60%)</string>
+    <string name="smart_resolution_scale_60_desc">732 × 1627 · उच्च FPS और बैटरी बचत</string>
+    <string name="smart_resolution_scale_50_title">अति कम (50%)</string>
+    <string name="smart_resolution_scale_50_desc">610 × 1356 · अधिकतम GPU दक्षता</string>
 </resources>
