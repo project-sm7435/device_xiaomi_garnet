@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Keep resources dynamically looked up via Resources.getIdentifier() in
+     CustomSeekBarPreference and ThermalActivity while allowing strict resource
+     shrinking for all other unused resources.
+-->
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:shrinkMode="strict"
+    tools:keep="@style/SettingslibSliderStyle.Expressive,@dimen/settingslib_expressive_slider_*,@color/settingslib_materialColorOnSurface,@color/settingslib_materialColorOnSurfaceVariant,@color/settingslib_materialColorPrimary" />

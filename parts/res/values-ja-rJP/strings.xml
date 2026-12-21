@@ -25,19 +25,6 @@
     <string name="tile_on">オン</string>
     <string name="tile_off">オフ</string>
 
-    <!-- Thermal profiles -->
-    <string name="thermal_title">サーマルプロファイル</string>
-    <string name="thermal_summary">アプリごとにサーマルプロファイルを調整して最適なパフォーマンスを実現</string>
-    <string name="thermal_default">最適化なし</string>
-    <string name="thermal_benchmark">パフォーマンス</string>
-    <string name="thermal_browser">ブラウザ</string>
-    <string name="thermal_camera">カメラ</string>
-    <string name="thermal_dialer">電話</string>
-    <string name="thermal_gaming">ゲーム</string>
-    <string name="thermal_navigation">ナビゲーション</string>
-    <string name="thermal_streaming">ストリーミング</string>
-    <string name="thermal_video">動画</string>
-
     <!-- Clear Speaker -->
    <string name="clear_speaker_title">スピーカーを清掃</string>
    <string name="clear_speaker_summary">30秒の音声を再生してスピーカーを清掃</string>
@@ -163,19 +150,84 @@
     <!-- Dashboard group headers -->
     <string name="parts_group_title">パーツ</string>
     <string name="others_group_title">その他</string>
-
+    
+    <!-- Thermal profiles -->
+    <string name="thermal_title">サーマルプロファイル</string>
+    <string name="thermal_summary">バッテリーとパフォーマンス向けに最適化されたアプリ別熱プロファイル</string>
+    <string name="thermal_default">最適化なし</string>
+    <string name="thermal_benchmark">パフォーマンス</string>
+    <string name="thermal_browser">ブラウザ</string>
+    <string name="thermal_camera">カメラ</string>
+    <string name="thermal_dialer">電話</string>
+    <string name="thermal_gaming">ゲーム</string>
+    <string name="thermal_navigation">ナビゲーション</string>
+    <string name="thermal_streaming">ストリーミング</string>
+    <string name="thermal_video">動画</string>
     <!-- Thermal profile descriptions -->
-    <string name="thermal_default_desc">システムのデフォルト動作で、アプリごとの温度調整は行いません。</string>
-    <string name="thermal_benchmark_desc">温度制限を緩和した最大パフォーマンス。端末が熱くなる場合があります。</string>
-    <string name="thermal_browser_desc">ウェブ閲覧や読書にバランスの取れた調整。</string>
-    <string name="thermal_camera_desc">写真撮影や動画録画に調整されています。</string>
-    <string name="thermal_dialer_desc">発熱と消費電力を抑えた、音声通話向けの軽い調整。</string>
-    <string name="thermal_gaming_desc">より高い温度を許容し、ゲーム向けに持続的なパフォーマンスを発揮します。</string>
-    <string name="thermal_navigation_desc">画面を長時間点灯したままでも、地図やターンバイターン方式のナビゲーション向けに安定した調整を行います。</string>
-    <string name="thermal_streaming_desc">長時間の動画・音楽ストリーミングにバランスの取れた調整。</string>
-    <string name="thermal_video_desc">ローカル動画の再生向けに、発熱と消費電力を抑えた効率的な調整を行います。</string>
+    <string name="thermal_default_desc">パフォーマンスと温度のバランスを最適化</string>
+    <string name="thermal_benchmark_desc">ベンチマーク向けの最大パフォーマンス</string>
+    <string name="thermal_browser_desc">ウェブ閲覧向けに最適化</string>
+    <string name="thermal_camera_desc">カメラ使用向けに最適化</string>
+    <string name="thermal_dialer_desc">通話向けに最適化</string>
+    <string name="thermal_gaming_desc">ゲーム向けの安定したパフォーマンス</string>
+    <string name="thermal_navigation_desc">ナビアプリ向けに最適化</string>
+    <string name="thermal_streaming_desc">ビデオ通話やストリーミング向けに最適化</string>
+    <string name="thermal_video_desc">動画再生向けに最適化</string>
     <string name="thermal_search_hint">アプリを検索</string>
     <string name="thermal_search_hint_short">検索\u2026</string>
     <string name="thermal_profile_footer">選択したプロファイルは、アプリの使用中に自動的に適用されます。</string>
 
+
+    <!-- Touch & Game Control Settings -->
+    <string name="touch_settings_title">タッチとゲーム操作</string>
+    <string name="touch_settings_summary">タッチサンプリングブースト、16倍超解像、誤タッチ防止を設定します</string>
+    <string name="touch_hero_title">2160Hz 瞬間タッチサンプリングレート\n16倍超解像タッチ操作</string>
+    <string name="touch_hero_summary">通常の画面操作より16倍高精度なため、より高速で安定したゲーム操作を実現します。</string>
+    <string name="touch_game_mode_title">タッチブーストとゲームモード</string>
+    <string name="touch_super_res_title">16倍超解像タッチ</string>
+    <string name="touch_super_res_summary">16倍サブピクセル精度でより滑らかなエイムとスクロールを実現</string>
+    <string name="touch_edge_mode_title">エッジ誤タッチ防止</string>
+    <string name="touch_pocket_mode_title">ポケット誤タッチ防止</string>
+    <string name="touch_pocket_mode_summary">ポケット内での誤操作をブロックします</string>
+    <string name="touch_auto_boost_title">ゲームと選択したアプリで自動有効化</string>
+    <string name="touch_auto_boost_summary">検出されたゲームや選択したアプリを開く際にタッチブーストを自動で有効にします</string>
+    <string name="touch_per_app_title">アプリ別タッチブースト</string>
+    <string name="touch_per_app_summary">タッチサンプリングブーストを自動有効化するアプリを選択</string>
+    <string name="touch_search_apps_hint">アプリを検索</string>
+
+
+    <!-- Smart Charging -->
+    <string name="charging_title">スマート充電</string>
+    <string name="charging_summary">温度保護、緊急ターボ充電、高負荷制御</string>
+    <string name="charging_smart_title">スマート充電を使用</string>
+    <string name="charging_emergency_title">緊急充電</string>
+    <string name="charging_emergency_summary" formatted="false">バッテリー残量が15%以下の場合、25%に達するまで最大41.5°Cで67Wフル充電を維持</string>
+    <string name="charging_heavy_load_title">高負荷スマート充電</string>
+    <string name="charging_heavy_load_summary">画面オン時のゲーム、ベンチマーク、カメラ使用中の充電発熱を強力に抑制</string>
+    <string name="charging_footer_info">スマート充電がオフでも、バッテリー保護のためサーマルガード（43.0°C）は自動で有効になります。</string>
+    <string name="charging_night_title">夜間スマート充電</string>
+    <string name="charging_night_summary" formatted="false">夜間（22:00–05:30）は80%で充電を一時停止し、朝までに100%へ完了</string>
+    
+    <!-- Smart Resolution -->
+    <string name="smart_resolution_title">スマート解像度</string>
+    <string name="smart_resolution_summary">アプリ別に描画解像度を調整し、鮮明さと省電力のバランスを最適化</string>
+    <string name="smart_resolution_per_app_title">アプリ別解像度</string>
+    <string name="smart_resolution_per_app_summary">ゲームやアプリのカスタム描画解像度を選択</string>
+    <string name="smart_resolution_footer">アプリはデフォルトでネイティブ1.5K解像度で動作します。個別に解像度を下げるとGPU負荷・発熱・消費電力を削減できます。変更するとアプリは自動再起動します。</string>
+    <string name="smart_resolution_preview_native">1.5K · ネイティブ</string>
+    <string name="smart_resolution_preview_low">デフォルト解像度</string>
+    <string name="smart_resolution_games_group">ゲーム</string>
+    <string name="smart_resolution_others_group">その他</string>
+    <string name="smart_resolution_scale_100_title">ネイティブ (100%)</string>
+    <string name="smart_resolution_scale_100_desc">1220 × 2712 · 標準の鮮明さ</string>
+    <string name="smart_resolution_scale_90_title">高 (90%)</string>
+    <string name="smart_resolution_scale_90_desc">1098 × 2441 · わずかな省電力</string>
+    <string name="smart_resolution_scale_80_title">バランス (80%)</string>
+    <string name="smart_resolution_scale_80_desc">976 × 2170 · より滑らかなフレームレート</string>
+    <string name="smart_resolution_scale_70_title">パフォーマンス (70%)</string>
+    <string name="smart_resolution_scale_70_desc">854 × 1898 · GPU負荷と発熱を低減</string>
+    <string name="smart_resolution_scale_60_title">低 (60%)</string>
+    <string name="smart_resolution_scale_60_desc">732 × 1627 · 高FPSと省バッテリー</string>
+    <string name="smart_resolution_scale_50_title">超低 (50%)</string>
+    <string name="smart_resolution_scale_50_desc">610 × 1356 · 最大限のGPU効率</string>
 </resources>
