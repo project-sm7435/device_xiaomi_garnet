@@ -25,19 +25,6 @@
     <string name="tile_on">פעיל</string>
     <string name="tile_off">כבוי</string>
 
-    <!-- Thermal profiles -->
-    <string name="thermal_title">פרופילים תרמיים</string>
-    <string name="thermal_summary">התאם פרופילים תרמיים לפי אפליקציה לביצועים מיטביים</string>
-    <string name="thermal_default">ללא אופטימיזציה</string>
-    <string name="thermal_benchmark">ביצועים</string>
-    <string name="thermal_browser">דפדפן</string>
-    <string name="thermal_camera">מצלמה</string>
-    <string name="thermal_dialer">חייגן</string>
-    <string name="thermal_gaming">משחקים</string>
-    <string name="thermal_navigation">ניווט</string>
-    <string name="thermal_streaming">סטרימינג</string>
-    <string name="thermal_video">וידאו</string>
-
     <!-- Clear Speaker -->
    <string name="clear_speaker_title">ניקוי הרמקול</string>
    <string name="clear_speaker_summary">השמע שמע של 30 שניות כדי לנקות את הרמקול</string>
@@ -163,19 +150,84 @@
     <!-- Dashboard group headers -->
     <string name="parts_group_title">רכיבים</string>
     <string name="others_group_title">אחרים</string>
-
+    
+    <!-- Thermal profiles -->
+    <string name="thermal_title">פרופילים תרמיים</string>
+    <string name="thermal_summary">פרופילים תרמיים לכל אפליקציה המותאמים לסוללה ולביצועים</string>
+    <string name="thermal_default">ללא אופטימיזציה</string>
+    <string name="thermal_benchmark">ביצועים</string>
+    <string name="thermal_browser">דפדפן</string>
+    <string name="thermal_camera">מצלמה</string>
+    <string name="thermal_dialer">חייגן</string>
+    <string name="thermal_gaming">משחקים</string>
+    <string name="thermal_navigation">ניווט</string>
+    <string name="thermal_streaming">סטרימינג</string>
+    <string name="thermal_video">וידאו</string>
     <!-- Thermal profile descriptions -->
-    <string name="thermal_default_desc">התנהגות ברירת המחדל של המערכת, ללא כוונון תרמי לכל אפליקציה.</string>
-    <string name="thermal_benchmark_desc">ביצועים מרביים עם מגבלות תרמיות מרוככות. המכשיר עלול להתחמם.</string>
-    <string name="thermal_browser_desc">כוונון מאוזן לגלישה באינטרנט ולקריאה.</string>
-    <string name="thermal_camera_desc">מכוונן לצילום תמונות והקלטת סרטונים.</string>
-    <string name="thermal_dialer_desc">כוונון קל לשיחות קוליות, עם חום וצריכה נמוכים.</string>
-    <string name="thermal_gaming_desc">ביצועים מתמשכים למשחקים, המאפשרים טמפרטורות גבוהות יותר.</string>
-    <string name="thermal_navigation_desc">כוונון יציב למפות ולניווט צעד אחר צעד, גם כשהמסך דלוק לאורך זמן.</string>
-    <string name="thermal_streaming_desc">כוונון מאוזן להזרמת וידאו ומוזיקה ממושכת.</string>
-    <string name="thermal_video_desc">כוונון יעיל להפעלת וידאו מקומי, עם חום וצריכת חשמל נמוכים.</string>
+    <string name="thermal_default_desc">ביצועים וטמפרטורה מאוזנים</string>
+    <string name="thermal_benchmark_desc">ביצועים מרביים לבדיקות ביצועים</string>
+    <string name="thermal_browser_desc">מותאם לגלישה באינטרנט</string>
+    <string name="thermal_camera_desc">מותאם לשימוש במצלמה</string>
+    <string name="thermal_dialer_desc">מותאם לשיחות</string>
+    <string name="thermal_gaming_desc">ביצועים יציבים למשחקים</string>
+    <string name="thermal_navigation_desc">מותאם לאפליקציות ניווט</string>
+    <string name="thermal_streaming_desc">מותאם לשיחות וידאו והזרמה</string>
+    <string name="thermal_video_desc">מותאם להפעלת וידאו</string>
     <string name="thermal_search_hint">חיפוש אפליקציות</string>
     <string name="thermal_search_hint_short">חיפוש\u2026</string>
     <string name="thermal_profile_footer">הפרופיל שנבחר מוחל באופן אוטומטי בזמן שהאפליקציה בשימוש.</string>
 
+
+    <!-- Touch & Game Control Settings -->
+    <string name="touch_settings_title">שליטת מגע ומשחקים</string>
+    <string name="touch_settings_summary">הגדר האצת דגימת מגע, רזולוציית-על 16x ומניעת נגיעות שגויות</string>
+    <string name="touch_hero_title">קצב דגימת מגע מיידי 2160Hz\nשליטת מגע ברזולוציית-על 16x</string>
+    <string name="touch_hero_summary">בזכות דיוק גבוה פי 16 משליטת מסך רגילה, המסך מספק שליטה מהירה ויציבה יותר במשחקים.</string>
+    <string name="touch_game_mode_title">האצת מגע ומצב משחק</string>
+    <string name="touch_super_res_title">מגע ברזולוציית-על 16x</string>
+    <string name="touch_super_res_summary">שימוש בדיוק מגע תת-פיקסל 16x לכיוון וגלילה חלקים יותר</string>
+    <string name="touch_edge_mode_title">מניעת נגיעות שגויות בקצוות</string>
+    <string name="touch_pocket_mode_title">מניעת נגיעות שגויות בכיס</string>
+    <string name="touch_pocket_mode_summary">חסום נגיעות מקריות כאשר המכשיר נמצא בכיס</string>
+    <string name="touch_auto_boost_title">הפעלה אוטומטית למשחקים ואפליקציות נבחרות</string>
+    <string name="touch_auto_boost_summary">הפעל האצת מגע אוטומטית בעת פתיחת משחקים שזוהו או אפליקציות שנבחרו</string>
+    <string name="touch_per_app_title">האצת מגע לכל אפליקציה</string>
+    <string name="touch_per_app_summary">בחר אילו אפליקציות יפעילו אוטומטית האצת דגימת מגע</string>
+    <string name="touch_search_apps_hint">חיפוש אפליקציות</string>
+
+
+    <!-- Smart Charging -->
+    <string name="charging_title">טעינה חכמה</string>
+    <string name="charging_summary">הגנה תרמית, טורבו חירום ובקרת עומס כבד</string>
+    <string name="charging_smart_title">שימוש בטעינה חכמה</string>
+    <string name="charging_emergency_title">טעינת חירום</string>
+    <string name="charging_emergency_summary" formatted="false">שמור על טעינה מלאה של 67W עד 41.5°C כשהסוללה ב-15% או פחות עד שתגיע ל-25%</string>
+    <string name="charging_heavy_load_title">טעינה חכמה בעומס כבד</string>
+    <string name="charging_heavy_load_summary">הגבל בחומרה את חום הטעינה בזמן משחק, מבחני ביצועים או שימוש במצלמה עם מסך דולק</string>
+    <string name="charging_footer_info">הגנה תרמית (43.0°C) נשארת פעילה אוטומטית לשמירה על בריאות הסוללה גם כשטעינה חכמה כבויה.</string>
+    <string name="charging_night_title">טעינה חכמה בלילה</string>
+    <string name="charging_night_summary" formatted="false">השהה טעינה ב-80% במהלך הלילה (22:00–05:30) והשלם ל-100% לפני הבוקר</string>
+    
+    <!-- Smart Resolution -->
+    <string name="smart_resolution_title">רזולוציה חכמה</string>
+    <string name="smart_resolution_summary">התאם רזולוציית עיבוד לכל אפליקציה לאיזון בין חדות לחיסכון בחשמל</string>
+    <string name="smart_resolution_per_app_title">רזולוציה לכל אפליקציה</string>
+    <string name="smart_resolution_per_app_summary">בחר רזולוציית עיבוד מותאמת למשחקים ואפליקציות</string>
+    <string name="smart_resolution_footer">אפליקציות פועלות ברזולוציית 1.5K טבעית כברירת מחדל. הורדת הרזולוציה לאפליקציות מפחיתה עומס GPU, חום וצריכת חשמל. האפליקציות מופעלות מחדש אוטומטית.</string>
+    <string name="smart_resolution_preview_native">1.5K · טבעית</string>
+    <string name="smart_resolution_preview_low">רזולוציית ברירת מחדל</string>
+    <string name="smart_resolution_games_group">משחקים</string>
+    <string name="smart_resolution_others_group">אחרים</string>
+    <string name="smart_resolution_scale_100_title">טבעית (100%)</string>
+    <string name="smart_resolution_scale_100_desc">1220 × 2712 · חדות ברירת מחדל</string>
+    <string name="smart_resolution_scale_90_title">גבוהה (90%)</string>
+    <string name="smart_resolution_scale_90_desc">1098 × 2441 · חיסכון קל בחשמל</string>
+    <string name="smart_resolution_scale_80_title">מאוזנת (80%)</string>
+    <string name="smart_resolution_scale_80_desc">976 × 2170 · קצב פריימים חלק יותר</string>
+    <string name="smart_resolution_scale_70_title">ביצועים (70%)</string>
+    <string name="smart_resolution_scale_70_desc">854 × 1898 · עומס וחום GPU נמוכים יותר</string>
+    <string name="smart_resolution_scale_60_title">נמוכה (60%)</string>
+    <string name="smart_resolution_scale_60_desc">732 × 1627 · FPS גבוה וחיסכון בסוללה</string>
+    <string name="smart_resolution_scale_50_title">נמוכה מאוד (50%)</string>
+    <string name="smart_resolution_scale_50_desc">610 × 1356 · יעילות GPU מרבית</string>
 </resources>

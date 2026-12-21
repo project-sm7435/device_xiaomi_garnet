@@ -25,19 +25,6 @@
     <string name="tile_on">Вкл.</string>
     <string name="tile_off">Выкл.</string>
 
-    <!-- Thermal profiles -->
-    <string name="thermal_title">Профили производительности</string>
-    <string name="thermal_summary">Настройка профилей производительности для каждого приложения</string>
-    <string name="thermal_default">Без оптимизации</string>
-    <string name="thermal_benchmark">Производительность</string>
-    <string name="thermal_browser">Браузер</string>
-    <string name="thermal_camera">Камера</string>
-    <string name="thermal_dialer">Телефон</string>
-    <string name="thermal_gaming">Игры</string>
-    <string name="thermal_navigation">Навигация</string>
-    <string name="thermal_streaming">Стриминг</string>
-    <string name="thermal_video">Видео</string>
-
     <!-- Clear Speaker -->
    <string name="clear_speaker_title">Очистка динамика</string>
    <string name="clear_speaker_summary">Воспроизвести 30-секундный звук для очистки динамика</string>
@@ -163,19 +150,84 @@
     <!-- Dashboard group headers -->
     <string name="parts_group_title">Компоненты</string>
     <string name="others_group_title">Другое</string>
-
+    
+    <!-- Thermal profiles -->
+    <string name="thermal_title">Профили производительности</string>
+    <string name="thermal_summary">Термопрофили приложений, оптимизированные для батареи и производительности</string>
+    <string name="thermal_default">Без оптимизации</string>
+    <string name="thermal_benchmark">Производительность</string>
+    <string name="thermal_browser">Браузер</string>
+    <string name="thermal_camera">Камера</string>
+    <string name="thermal_dialer">Телефон</string>
+    <string name="thermal_gaming">Игры</string>
+    <string name="thermal_navigation">Навигация</string>
+    <string name="thermal_streaming">Стриминг</string>
+    <string name="thermal_video">Видео</string>
     <!-- Thermal profile descriptions -->
-    <string name="thermal_default_desc">Стандартное поведение системы, без термальной настройки для каждого приложения.</string>
-    <string name="thermal_benchmark_desc">Максимальная производительность с ослабленными температурными ограничениями. Устройство может нагреваться.</string>
-    <string name="thermal_browser_desc">Сбалансированная настройка для веб-сёрфинга и чтения.</string>
-    <string name="thermal_camera_desc">Настроено для фотосъёмки и записи видео.</string>
-    <string name="thermal_dialer_desc">Лёгкая настройка для голосовых вызовов, с низким нагревом и энергопотреблением.</string>
-    <string name="thermal_gaming_desc">Стабильная производительность для игр, допускаются более высокие температуры.</string>
-    <string name="thermal_navigation_desc">Стабильная настройка для карт и пошаговой навигации, даже при длительно включённом экране.</string>
-    <string name="thermal_streaming_desc">Сбалансированная настройка для длительных сессий потокового видео и музыки.</string>
-    <string name="thermal_video_desc">Эффективная настройка для воспроизведения локального видео с низким нагревом и энергопотреблением.</string>
+    <string name="thermal_default_desc">Сбалансированная производительность и температура</string>
+    <string name="thermal_benchmark_desc">Максимальная производительность для бенчмарков</string>
+    <string name="thermal_browser_desc">Оптимизировано для веб-сёрфинга</string>
+    <string name="thermal_camera_desc">Оптимизировано для работы с камерой</string>
+    <string name="thermal_dialer_desc">Оптимизировано для звонков</string>
+    <string name="thermal_gaming_desc">Стабильная производительность в играх</string>
+    <string name="thermal_navigation_desc">Оптимизировано для приложений навигации</string>
+    <string name="thermal_streaming_desc">Оптимизировано для видеозвонков и стриминга</string>
+    <string name="thermal_video_desc">Оптимизировано для воспроизведения видео</string>
     <string name="thermal_search_hint">Поиск приложений</string>
     <string name="thermal_search_hint_short">Поиск\u2026</string>
     <string name="thermal_profile_footer">Выбранный профиль применяется автоматически, пока приложение используется.</string>
 
+
+    <!-- Touch & Game Control Settings -->
+    <string name="touch_settings_title">Управление касанием и играми</string>
+    <string name="touch_settings_summary">Настройка ускорения отклика, суперразрешения 16x и защиты от случайных нажатий</string>
+    <string name="touch_hero_title">Мгновенная частота отклика 2160 Гц\nСенсорное управление суперразрешения 16x</string>
+    <string name="touch_hero_summary">Благодаря точности в 16 раз выше обычной экран обеспечивает более быстрое и стабильное управление в играх.</string>
+    <string name="touch_game_mode_title">Ускорение касаний и игровой режим</string>
+    <string name="touch_super_res_title">Сенсор суперразрешения 16x</string>
+    <string name="touch_super_res_summary">Субпиксельная точность 16x для более плавного прицеливания и прокрутки</string>
+    <string name="touch_edge_mode_title">Защита от случайных касаний по краям</string>
+    <string name="touch_pocket_mode_title">Защита от нажатий в кармане</string>
+    <string name="touch_pocket_mode_summary">Блокировать случайные нажатия, когда устройство находится в кармане</string>
+    <string name="touch_auto_boost_title">Автоактивация для игр и выбранных приложений</string>
+    <string name="touch_auto_boost_summary">Автоматически включать ускорение касаний при запуске игр или выбранных приложений</string>
+    <string name="touch_per_app_title">Ускорение касаний по приложениям</string>
+    <string name="touch_per_app_summary">Выберите приложения для автоматического ускорения отклика сенсора</string>
+    <string name="touch_search_apps_hint">Поиск приложений</string>
+
+
+    <!-- Smart Charging -->
+    <string name="charging_title">Умная зарядка</string>
+    <string name="charging_summary">Термозащита, экстренная турбозарядка и контроль под высокой нагрузкой</string>
+    <string name="charging_smart_title">Использовать умную зарядку</string>
+    <string name="charging_emergency_title">Экстренная зарядка</string>
+    <string name="charging_emergency_summary" formatted="false">Сохранять полную зарядку 67 Вт до 41,5°C при заряде 15% и ниже до достижения 25%</string>
+    <string name="charging_heavy_load_title">Умная зарядка под высокой нагрузкой</string>
+    <string name="charging_heavy_load_summary">Жёстко ограничивать нагрев при играх, бенчмарках или использовании камеры с включённым экраном</string>
+    <string name="charging_footer_info">Термозащита (43,0°C) автоматически остаётся активной для защиты аккумулятора, даже если умная зарядка отключена.</string>
+    <string name="charging_night_title">Умная ночная зарядка</string>
+    <string name="charging_night_summary" formatted="false">Приостанавливать зарядку на 80% ночью (22:00–05:30) и завершать до 100% перед утром</string>
+    
+    <!-- Smart Resolution -->
+    <string name="smart_resolution_title">Умное разрешение</string>
+    <string name="smart_resolution_summary">Настройка разрешения рендеринга для приложений ради баланса чёткости и автономности</string>
+    <string name="smart_resolution_per_app_title">Разрешение по приложениям</string>
+    <string name="smart_resolution_per_app_summary">Выберите разрешение рендеринга для игр и приложений</string>
+    <string name="smart_resolution_footer">По умолчанию приложения работают в родном разрешении 1.5K. Снижение разрешения уменьшает нагрузку на GPU, нагрев и расход энергии. Приложения перезапускаются автоматически.</string>
+    <string name="smart_resolution_preview_native">1.5K · Родное</string>
+    <string name="smart_resolution_preview_low">Разрешение по умолчанию</string>
+    <string name="smart_resolution_games_group">Игры</string>
+    <string name="smart_resolution_others_group">Другие</string>
+    <string name="smart_resolution_scale_100_title">Родное (100%)</string>
+    <string name="smart_resolution_scale_100_desc">1220 × 2712 · Стандартная чёткость</string>
+    <string name="smart_resolution_scale_90_title">Высокое (90%)</string>
+    <string name="smart_resolution_scale_90_desc">1098 × 2441 · Небольшая экономия энергии</string>
+    <string name="smart_resolution_scale_80_title">Сбалансированное (80%)</string>
+    <string name="smart_resolution_scale_80_desc">976 × 2170 · Более плавный FPS</string>
+    <string name="smart_resolution_scale_70_title">Производительность (70%)</string>
+    <string name="smart_resolution_scale_70_desc">854 × 1898 · Ниже нагрузка и нагрев GPU</string>
+    <string name="smart_resolution_scale_60_title">Низкое (60%)</string>
+    <string name="smart_resolution_scale_60_desc">732 × 1627 · Высокий FPS и экономия батареи</string>
+    <string name="smart_resolution_scale_50_title">Очень низкое (50%)</string>
+    <string name="smart_resolution_scale_50_desc">610 × 1356 · Максимальная эффективность GPU</string>
 </resources>

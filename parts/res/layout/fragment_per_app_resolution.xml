@@ -14,7 +14,7 @@
         android:background="@drawable/bg_search_rounded"
         android:drawableStart="@android:drawable/ic_menu_search"
         android:drawablePadding="12dp"
-        android:hint="@string/game_thermal_search_hint"
+        android:hint="@string/touch_search_apps_hint"
         android:imeOptions="actionSearch"
         android:inputType="text"
         android:maxLines="1"

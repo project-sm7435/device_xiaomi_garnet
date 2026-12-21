@@ -25,19 +25,6 @@
     <string name="tile_on">Ενεργό</string>
     <string name="tile_off">Ανενεργό</string>
 
-    <!-- Thermal profiles -->
-    <string name="thermal_title">Θερμικά προφίλ</string>
-    <string name="thermal_summary">Προσαρμόστε τα θερμικά προφίλ ανά εφαρμογή για βέλτιστη απόδοση</string>
-    <string name="thermal_default">Χωρίς βελτιστοποίηση</string>
-    <string name="thermal_benchmark">Απόδοση</string>
-    <string name="thermal_browser">Πρόγραμμα περιήγησης</string>
-    <string name="thermal_camera">Κάμερα</string>
-    <string name="thermal_dialer">Τηλέφωνο</string>
-    <string name="thermal_gaming">Παιχνίδια</string>
-    <string name="thermal_navigation">Πλοήγηση</string>
-    <string name="thermal_streaming">Ροή</string>
-    <string name="thermal_video">Βίντεο</string>
-
     <!-- Clear Speaker -->
    <string name="clear_speaker_title">Καθαρισμός ηχείου</string>
    <string name="clear_speaker_summary">Αναπαραγωγή ήχου 30 δευτερολέπτων για καθαρισμό του ηχείου</string>
@@ -163,19 +150,84 @@
     <!-- Dashboard group headers -->
     <string name="parts_group_title">Εξαρτήματα</string>
     <string name="others_group_title">Άλλα</string>
-
+    
+    <!-- Thermal profiles -->
+    <string name="thermal_title">Θερμικά προφίλ</string>
+    <string name="thermal_summary">Θερμικά προφίλ ανά εφαρμογή βελτιστοποιημένα για μπαταρία και απόδοση</string>
+    <string name="thermal_default">Χωρίς βελτιστοποίηση</string>
+    <string name="thermal_benchmark">Απόδοση</string>
+    <string name="thermal_browser">Πρόγραμμα περιήγησης</string>
+    <string name="thermal_camera">Κάμερα</string>
+    <string name="thermal_dialer">Τηλέφωνο</string>
+    <string name="thermal_gaming">Παιχνίδια</string>
+    <string name="thermal_navigation">Πλοήγηση</string>
+    <string name="thermal_streaming">Ροή</string>
+    <string name="thermal_video">Βίντεο</string>
     <!-- Thermal profile descriptions -->
-    <string name="thermal_default_desc">Προεπιλεγμένη συμπεριφορά συστήματος, χωρίς θερμική ρύθμιση ανά εφαρμογή.</string>
-    <string name="thermal_benchmark_desc">Μέγιστη απόδοση με χαλαρωμένα θερμικά όρια. Η συσκευή μπορεί να ζεσταθεί.</string>
-    <string name="thermal_browser_desc">Ισορροπημένη ρύθμιση για περιήγηση στον ιστό και ανάγνωση.</string>
-    <string name="thermal_camera_desc">Ρυθμισμένο για λήψη φωτογραφιών και εγγραφή βίντεο.</string>
-    <string name="thermal_dialer_desc">Ελαφριά ρύθμιση για φωνητικές κλήσεις, με χαμηλή θερμότητα και κατανάλωση.</string>
-    <string name="thermal_gaming_desc">Σταθερή απόδοση για παιχνίδια, επιτρέποντας υψηλότερες θερμοκρασίες.</string>
-    <string name="thermal_navigation_desc">Σταθερή βελτιστοποίηση για χάρτες και πλοήγηση βήμα προς βήμα, ακόμη και με την οθόνη ενεργή για μεγάλα διαστήματα.</string>
-    <string name="thermal_streaming_desc">Ισορροπημένη ρύθμιση για μεγάλες συνεδρίες ροής βίντεο και μουσικής.</string>
-    <string name="thermal_video_desc">Αποδοτική βελτιστοποίηση για τοπική αναπαραγωγή βίντεο, με χαμηλή θερμότητα και κατανάλωση ενέργειας.</string>
+    <string name="thermal_default_desc">Ισορροπημένη απόδοση και θερμοκρασία</string>
+    <string name="thermal_benchmark_desc">Μέγιστη απόδοση για δοκιμές επιδόσεων</string>
+    <string name="thermal_browser_desc">Βελτιστοποιημένο για περιήγηση στο διαδίκτυο</string>
+    <string name="thermal_camera_desc">Βελτιστοποιημένο για χρήση κάμερας</string>
+    <string name="thermal_dialer_desc">Βελτιστοποιημένο για κλήσεις</string>
+    <string name="thermal_gaming_desc">Σταθερή απόδοση για παιχνίδια</string>
+    <string name="thermal_navigation_desc">Βελτιστοποιημένο για εφαρμογές πλοήγησης</string>
+    <string name="thermal_streaming_desc">Βελτιστοποιημένο για βιντεοκλήσεις και ροή</string>
+    <string name="thermal_video_desc">Βελτιστοποιημένο για αναπαραγωγή βίντεο</string>
     <string name="thermal_search_hint">Αναζήτηση εφαρμογών</string>
     <string name="thermal_search_hint_short">Αναζήτηση\u2026</string>
     <string name="thermal_profile_footer">Το επιλεγμένο προφίλ εφαρμόζεται αυτόματα όσο η εφαρμογή χρησιμοποιείται.</string>
 
+
+    <!-- Touch & Game Control Settings -->
+    <string name="touch_settings_title">Έλεγχος αφής &amp; παιχνιδιών</string>
+    <string name="touch_settings_summary">Ρύθμιση ενίσχυσης δειγματοληψίας αφής, υπερανάλυσης 16x και αποτροπής τυχαίων αγγιγμάτων</string>
+    <string name="touch_hero_title">Άμεσος ρυθμός δειγματοληψίας αφής 2160Hz\nΈλεγχος αφής υπερανάλυσης 16x</string>
+    <string name="touch_hero_summary">Χάρη στην 16 φορές μεγαλύτερη ακρίβεια από τον κανονικό έλεγχο οθόνης, προσφέρει ταχύτερο και πιο σταθερό έλεγχο στα παιχνίδια.</string>
+    <string name="touch_game_mode_title">Ενίσχυση αφής &amp; λειτουργία παιχνιδιού</string>
+    <string name="touch_super_res_title">Αφή υπερανάλυσης 16x</string>
+    <string name="touch_super_res_summary">Χρήση ακρίβειας αφής υπο-πίξελ 16x για πιο ομαλή στόχευση και κύλιση</string>
+    <string name="touch_edge_mode_title">Αποτροπή τυχαίων αγγιγμάτων στις άκρες</string>
+    <string name="touch_pocket_mode_title">Αποτροπή τυχαίων αγγιγμάτων στην τσέπη</string>
+    <string name="touch_pocket_mode_summary">Αποκλεισμός τυχαίων αγγιγμάτων όταν η συσκευή βρίσκεται στην τσέπη</string>
+    <string name="touch_auto_boost_title">Αυτόματη ενεργοποίηση για παιχνίδια &amp; επιλεγμένες εφαρμογές</string>
+    <string name="touch_auto_boost_summary">Αυτόματη ενεργοποίηση ενίσχυσης αφής κατά το άνοιγμα παιχνιδιών ή επιλεγμένων εφαρμογών</string>
+    <string name="touch_per_app_title">Ενίσχυση αφής ανά εφαρμογή</string>
+    <string name="touch_per_app_summary">Επιλέξτε ποιες εφαρμογές θα ενεργοποιούν αυτόματα την ενίσχυση δειγματοληψίας αφής</string>
+    <string name="touch_search_apps_hint">Αναζήτηση εφαρμογών</string>
+
+
+    <!-- Smart Charging -->
+    <string name="charging_title">Έξυπνη φόρτιση</string>
+    <string name="charging_summary">Θερμική προστασία, έκτακτη γρήγορη φόρτιση και έλεγχος βαριάς χρήσης</string>
+    <string name="charging_smart_title">Χρήση έξυπνης φόρτισης</string>
+    <string name="charging_emergency_title">Φόρτιση έκτακτης ανάγκης</string>
+    <string name="charging_emergency_summary" formatted="false">Διατήρηση πλήρους φόρτισης 67W έως 41,5°C όταν η μπαταρία είναι στο 15% ή λιγότερο μέχρι να φτάσει το 25%</string>
+    <string name="charging_heavy_load_title">Έξυπνη φόρτιση υπό βαρύ φορτίο</string>
+    <string name="charging_heavy_load_summary">Έντονος περιορισμός θερμότητας φόρτισης σε παιχνίδια, benchmarks ή χρήση κάμερας με ανοιχτή οθόνη</string>
+    <string name="charging_footer_info">Η Θερμική Προστασία (43,0°C) παραμένει αυτόματα ενεργή για την υγεία της μπαταρίας ακόμα και όταν η έξυπνη φόρτιση είναι απενεργοποιημένη.</string>
+    <string name="charging_night_title">Έξυπνη νυχτερινή φόρτιση</string>
+    <string name="charging_night_summary" formatted="false">Παύση φόρτισης στο 80% κατά τη διάρκεια της νύχτας (22:00–05:30) και ολοκλήρωση στο 100% πριν το πρωί</string>
+    
+    <!-- Smart Resolution -->
+    <string name="smart_resolution_title">Έξυπνη ανάλυση</string>
+    <string name="smart_resolution_summary">Προσαρμογή ανάλυσης ανά εφαρμογή για ισορροπία ευκρίνειας και εξοικονόμησης ενέργειας</string>
+    <string name="smart_resolution_per_app_title">Ανάλυση ανά εφαρμογή</string>
+    <string name="smart_resolution_per_app_summary">Επιλέξτε προσαρμοσμένη ανάλυση για παιχνίδια και εφαρμογές</string>
+    <string name="smart_resolution_footer">Οι εφαρμογές εκτελούνται στην εγγενή ανάλυση 1.5K από προεπιλογή. Η μείωση της ανάλυσης ανά εφαρμογή μειώνει το φορτίο GPU, τη θερμότητα και την κατανάλωση. Οι εφαρμογές επανεκκινούνται αυτόματα.</string>
+    <string name="smart_resolution_preview_native">1.5K · Εγγενής</string>
+    <string name="smart_resolution_preview_low">Προεπιλεγμένη ανάλυση</string>
+    <string name="smart_resolution_games_group">Παιχνίδια</string>
+    <string name="smart_resolution_others_group">Άλλα</string>
+    <string name="smart_resolution_scale_100_title">Εγγενής (100%)</string>
+    <string name="smart_resolution_scale_100_desc">1220 × 2712 · Προεπιλεγμένη ευκρίνεια</string>
+    <string name="smart_resolution_scale_90_title">Υψηλή (90%)</string>
+    <string name="smart_resolution_scale_90_desc">1098 × 2441 · Ελαφριά εξοικονόμηση ενέργειας</string>
+    <string name="smart_resolution_scale_80_title">Ισορροπημένη (80%)</string>
+    <string name="smart_resolution_scale_80_desc">976 × 2170 · Πιο ομαλά καρέ</string>
+    <string name="smart_resolution_scale_70_title">Απόδοση (70%)</string>
+    <string name="smart_resolution_scale_70_desc">854 × 1898 · Χαμηλότερο φορτίο &amp; θερμότητα GPU</string>
+    <string name="smart_resolution_scale_60_title">Χαμηλή (60%)</string>
+    <string name="smart_resolution_scale_60_desc">732 × 1627 · Υψηλά FPS &amp; εξοικονόμηση μπαταρίας</string>
+    <string name="smart_resolution_scale_50_title">Πολύ χαμηλή (50%)</string>
+    <string name="smart_resolution_scale_50_desc">610 × 1356 · Μέγιστη αποδοτικότητα GPU</string>
 </resources>

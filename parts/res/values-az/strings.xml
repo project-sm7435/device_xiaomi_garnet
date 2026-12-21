@@ -25,19 +25,6 @@
     <string name="tile_on">Açıq</string>
     <string name="tile_off">Bağlı</string>
 
-    <!-- Thermal profiles -->
-    <string name="thermal_title">Termal profillər</string>
-    <string name="thermal_summary">Optimal performans üçün tətbiq üzrə termal profilləri tənzimləyin</string>
-    <string name="thermal_default">Optimallaşdırma yoxdur</string>
-    <string name="thermal_benchmark">Performans</string>
-    <string name="thermal_browser">Brauzer</string>
-    <string name="thermal_camera">Kamera</string>
-    <string name="thermal_dialer">Zənglər</string>
-    <string name="thermal_gaming">Oyun</string>
-    <string name="thermal_navigation">Naviqasiya</string>
-    <string name="thermal_streaming">Yayım</string>
-    <string name="thermal_video">Video</string>
-
     <!-- Clear Speaker -->
    <string name="clear_speaker_title">Dinamiki təmizlə</string>
    <string name="clear_speaker_summary">Dinamiki təmizləmək üçün 30 saniyəlik səs çalın</string>
@@ -163,19 +150,84 @@
     <!-- Dashboard group headers -->
     <string name="parts_group_title">Hissələr</string>
     <string name="others_group_title">Digərləri</string>
-
+    
+    <!-- Thermal profiles -->
+    <string name="thermal_title">Termal profillər</string>
+    <string name="thermal_summary">Batareya və performans üçün optimallaşdırılmış tətbiqə görə istilik profilləri</string>
+    <string name="thermal_default">Optimallaşdırma yoxdur</string>
+    <string name="thermal_benchmark">Performans</string>
+    <string name="thermal_browser">Brauzer</string>
+    <string name="thermal_camera">Kamera</string>
+    <string name="thermal_dialer">Zənglər</string>
+    <string name="thermal_gaming">Oyun</string>
+    <string name="thermal_navigation">Naviqasiya</string>
+    <string name="thermal_streaming">Yayım</string>
+    <string name="thermal_video">Video</string>
     <!-- Thermal profile descriptions -->
-    <string name="thermal_default_desc">Sistemin standart davranışı, hər tətbiq üçün istilik tənzimləməsi yoxdur.</string>
-    <string name="thermal_benchmark_desc">Zəiflədilmiş istilik limitləri ilə maksimum performans. Cihaz qıza bilər.</string>
-    <string name="thermal_browser_desc">Vebdə gəzmək və oxumaq üçün balanslaşdırılmış tənzimləmə.</string>
-    <string name="thermal_camera_desc">Foto çəkmək və video yazmaq üçün tənzimlənib.</string>
-    <string name="thermal_dialer_desc">Az istilik və enerji sərfi ilə səsli zənglər üçün yüngül tənzimləmə.</string>
-    <string name="thermal_gaming_desc">Daha yüksək temperatura icazə verən, oyunlar üçün davamlı performans.</string>
-    <string name="thermal_navigation_desc">Xəritələr və addım-addım naviqasiya üçün sabit tənzimləmə, ekran uzun müddət açıq qalsa belə.</string>
-    <string name="thermal_streaming_desc">Uzun video və musiqi yayımı sessiyaları üçün balanslaşdırılmış tənzimləmə.</string>
-    <string name="thermal_video_desc">Lokal video oxutma üçün səmərəli tənzimləmə, aşağı istilik və enerji istifadəsi ilə.</string>
+    <string name="thermal_default_desc">Balanslaşdırılmış performans və temperatur</string>
+    <string name="thermal_benchmark_desc">Testlər üçün maksimum performans</string>
+    <string name="thermal_browser_desc">Veb gəzinti üçün optimallaşdırılıb</string>
+    <string name="thermal_camera_desc">Kamera istifadəsi üçün optimallaşdırılıb</string>
+    <string name="thermal_dialer_desc">Zənglər üçün optimallaşdırılıb</string>
+    <string name="thermal_gaming_desc">Oyunlar üçün davamlı performans</string>
+    <string name="thermal_navigation_desc">Naviqasiya tətbiqləri üçün optimallaşdırılıb</string>
+    <string name="thermal_streaming_desc">Video zənglər və yayım üçün optimallaşdırılıb</string>
+    <string name="thermal_video_desc">Video oxutma üçün optimallaşdırılıb</string>
     <string name="thermal_search_hint">Tətbiqləri axtar</string>
     <string name="thermal_search_hint_short">Axtar\u2026</string>
     <string name="thermal_profile_footer">Seçilmiş profil tətbiq istifadə olunarkən avtomatik tətbiq edilir.</string>
 
+
+    <!-- Touch & Game Control Settings -->
+    <string name="touch_settings_title">Toxunma və Oyun Nəzarəti</string>
+    <string name="touch_settings_summary">Toxunma tezliyi gücləndirməsi, 16x super həllolma və təsadüfi toxunma qorunmasını tənzimləyin</string>
+    <string name="touch_hero_title">2160Hz ani toxunma tezliyi\n16x super həllolma toxunma nəzarəti</string>
+    <string name="touch_hero_summary">Adi ekran idarəsindən 16 dəfə daha dəqiq olması sayəsində ekran daha sürətli və sabit oyun nəzarəti təqdim edir.</string>
+    <string name="touch_game_mode_title">Toxunma gücləndirməsi və oyun rejimi</string>
+    <string name="touch_super_res_title">16x super həllolma toxunma</string>
+    <string name="touch_super_res_summary">Daha hamar nişanalma və sürüşdürmə üçün 16x alt-piksel toxunma dəqiqliyindən istifadə edin</string>
+    <string name="touch_edge_mode_title">Kənar təsadüfi toxunma qorunması</string>
+    <string name="touch_pocket_mode_title">Cibdə təsadüfi toxunma qorunması</string>
+    <string name="touch_pocket_mode_summary">Cihaz cibdə olarkən təsadüfi toxunmaları bloklayın</string>
+    <string name="touch_auto_boost_title">Oyunlar və seçilmiş tətbiqlər üçün avtomatik aktivləşdirmə</string>
+    <string name="touch_auto_boost_summary">Aşkar edilmiş oyunlar və ya seçilmiş tətbiqlər açıldıqda toxunma gücləndirməsini avtomatik aktiv edin</string>
+    <string name="touch_per_app_title">Tətbiq üzrə toxunma gücləndirməsi</string>
+    <string name="touch_per_app_summary">Toxunma tezliyi gücləndirməsini avtomatik aktivləşdirəcək tətbiqləri seçin</string>
+    <string name="touch_search_apps_hint">Tətbiqləri axtar</string>
+
+
+    <!-- Smart Charging -->
+    <string name="charging_title">Ağıllı enerji yığma</string>
+    <string name="charging_summary">İstilik qorunması, təcili turbo və yüksək yük nəzarəti</string>
+    <string name="charging_smart_title">Ağıllı enerji yığmadan istifadə et</string>
+    <string name="charging_emergency_title">Təcili enerji yığma</string>
+    <string name="charging_emergency_summary" formatted="false">Batareya 15% və ya daha az olduqda 25%-ə çatana qədər 41.5°C-yə kimi tam 67W enerji yığmanı saxlayın</string>
+    <string name="charging_heavy_load_title">Yüksək yükdə ağıllı enerji yığma</string>
+    <string name="charging_heavy_load_summary">Ekran açıq ikən oyun, bençmark və ya kamera istifadəsində enerji yığma istiliyini ciddi məhdudlaşdırın</string>
+    <string name="charging_footer_info">Ağıllı enerji yığma söndürülsə belə, batareya sağlamlığını qorumaq üçün İstilik Qorunması (43.0°C) avtomatik aktiv qalır.</string>
+    <string name="charging_night_title">Gecə ağıllı enerji yığma</string>
+    <string name="charging_night_summary" formatted="false">Gecə boyu (22:00–05:30) 80%-də dayandırın və səhərdən əvvəl 100%-ə tamamlayın</string>
+    
+    <!-- Smart Resolution -->
+    <string name="smart_resolution_title">Ağıllı Həllolma</string>
+    <string name="smart_resolution_summary">Görüntü aydınlığı və enerji səmərəliliyini tarazlaşdırmaq üçün tətbiq üzrə həllolmanı tənzimləyin</string>
+    <string name="smart_resolution_per_app_title">Tətbiq üzrə həllolma</string>
+    <string name="smart_resolution_per_app_summary">Oyunlar və tətbiqlər üçün fərdi həllolma seçin</string>
+    <string name="smart_resolution_footer">Tətbiqlər standart olaraq yerli 1.5K həllolmasında işləyir. Ayrı-ayrı tətbiqlər üçün həllolmanı azaltmaq GPU yükünü, istiliyi və enerji sərfiyyatını azaldır. Dəyişdirildikdə tətbiqlər avtomatik yenidən başladılır.</string>
+    <string name="smart_resolution_preview_native">1.5K · Yerli</string>
+    <string name="smart_resolution_preview_low">Standart Həllolma</string>
+    <string name="smart_resolution_games_group">Oyunlar</string>
+    <string name="smart_resolution_others_group">Digərləri</string>
+    <string name="smart_resolution_scale_100_title">Yerli (100%)</string>
+    <string name="smart_resolution_scale_100_desc">1220 × 2712 · Standart kəskinlik</string>
+    <string name="smart_resolution_scale_90_title">Yüksək (90%)</string>
+    <string name="smart_resolution_scale_90_desc">1098 × 2441 · Yüngül enerji qənaəti</string>
+    <string name="smart_resolution_scale_80_title">Balanslı (80%)</string>
+    <string name="smart_resolution_scale_80_desc">976 × 2170 · Daha hamar kadr tezliyi</string>
+    <string name="smart_resolution_scale_70_title">Performans (70%)</string>
+    <string name="smart_resolution_scale_70_desc">854 × 1898 · Daha az GPU yükü və istilik</string>
+    <string name="smart_resolution_scale_60_title">Aşağı (60%)</string>
+    <string name="smart_resolution_scale_60_desc">732 × 1627 · Yüksək FPS və batareya qənaəti</string>
+    <string name="smart_resolution_scale_50_title">Çox Aşağı (50%)</string>
+    <string name="smart_resolution_scale_50_desc">610 × 1356 · Maksimum GPU səmərəliliyi</string>
 </resources>

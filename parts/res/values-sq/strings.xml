@@ -25,19 +25,6 @@
     <string name="tile_on">Aktiv</string>
     <string name="tile_off">Joaktiv</string>
 
-    <!-- Thermal profiles -->
-    <string name="thermal_title">Profilet termike</string>
-    <string name="thermal_summary">Rregullo profilet termike për çdo aplikacion për performancë optimale</string>
-    <string name="thermal_default">Pa optimizim</string>
-    <string name="thermal_benchmark">Performanca</string>
-    <string name="thermal_browser">Shfletuesi</string>
-    <string name="thermal_camera">Kamera</string>
-    <string name="thermal_dialer">Telefoni</string>
-    <string name="thermal_gaming">Lojëra</string>
-    <string name="thermal_navigation">Navigimi</string>
-    <string name="thermal_streaming">Transmetim</string>
-    <string name="thermal_video">Video</string>
-
     <!-- Clear Speaker -->
    <string name="clear_speaker_title">Pastro altoparlantin</string>
    <string name="clear_speaker_summary">Luaj një audio 30-sekondëshe për të pastruar altoparlantin</string>
@@ -163,19 +150,84 @@
     <!-- Dashboard group headers -->
     <string name="parts_group_title">Pjesët</string>
     <string name="others_group_title">Të tjera</string>
-
+    
+    <!-- Thermal profiles -->
+    <string name="thermal_title">Profilet termike</string>
+    <string name="thermal_summary">Profile termike për çdo aplikacion të optimizuara për baterinë dhe performancën</string>
+    <string name="thermal_default">Pa optimizim</string>
+    <string name="thermal_benchmark">Performanca</string>
+    <string name="thermal_browser">Shfletuesi</string>
+    <string name="thermal_camera">Kamera</string>
+    <string name="thermal_dialer">Telefoni</string>
+    <string name="thermal_gaming">Lojëra</string>
+    <string name="thermal_navigation">Navigimi</string>
+    <string name="thermal_streaming">Transmetim</string>
+    <string name="thermal_video">Video</string>
     <!-- Thermal profile descriptions -->
-    <string name="thermal_default_desc">Sjellja e parazgjedhur e sistemit, pa rregullim termik për çdo aplikacion.</string>
-    <string name="thermal_benchmark_desc">Performancë maksimale me kufij termikë të relaksuar. Pajisja mund të nxehet.</string>
-    <string name="thermal_browser_desc">Rregullim i ekuilibruar për shfletim në ueb dhe lexim.</string>
-    <string name="thermal_camera_desc">Rregulluar për të bërë foto dhe për të regjistruar video.</string>
-    <string name="thermal_dialer_desc">Rregullim i lehtë për thirrjet zanore, me nxehtësi dhe konsum të ulët.</string>
-    <string name="thermal_gaming_desc">Performancë e qëndrueshme për lojëra, duke lejuar temperatura më të larta.</string>
-    <string name="thermal_navigation_desc">Rregullim i qëndrueshëm për hartat dhe navigimin hap pas hapi, edhe kur ekrani është i ndezur për periudha të gjata.</string>
-    <string name="thermal_streaming_desc">Rregullim i ekuilibruar për sesione të gjata transmetimi video dhe muzike.</string>
-    <string name="thermal_video_desc">Rregullim efikas për luajtjen e videove lokale, me ngrohje dhe konsum të ulët energjie.</string>
+    <string name="thermal_default_desc">Performancë dhe temperaturë e balancuar</string>
+    <string name="thermal_benchmark_desc">Performancë maksimale për testime</string>
+    <string name="thermal_browser_desc">Optimizuar për shfletim në ueb</string>
+    <string name="thermal_camera_desc">Optimizuar për përdorimin e kamerës</string>
+    <string name="thermal_dialer_desc">Optimizuar për thirrje</string>
+    <string name="thermal_gaming_desc">Performancë e qëndrueshme për lojëra</string>
+    <string name="thermal_navigation_desc">Optimizuar për aplikacionet e navigimit</string>
+    <string name="thermal_streaming_desc">Optimizuar për video-thirrje dhe transmetim</string>
+    <string name="thermal_video_desc">Optimizuar për luajtjen e videove</string>
     <string name="thermal_search_hint">Kërko aplikacione</string>
     <string name="thermal_search_hint_short">Kërko\u2026</string>
     <string name="thermal_profile_footer">Profili i zgjedhur zbatohet automatikisht ndërsa aplikacioni është në përdorim.</string>
 
+
+    <!-- Touch & Game Control Settings -->
+    <string name="touch_settings_title">Kontrolli i prekjes dhe lojërave</string>
+    <string name="touch_settings_summary">Konfiguro rritjen e marrjes së prekjes, super-rezolucionin 16x dhe parandalimin e prekjes aksidentale</string>
+    <string name="touch_hero_title">Shpejtësi e menjëhershme prekjeje 2160Hz\nKontroll prekjeje super-rezolucioni 16x</string>
+    <string name="touch_hero_summary">Falë saktësisë 16 herë më të lartë se kontrolli normal, ekrani ofron kontroll më të shpejtë dhe më të qëndrueshëm në lojëra.</string>
+    <string name="touch_game_mode_title">Përforcimi i prekjes dhe modaliteti i lojës</string>
+    <string name="touch_super_res_title">Prekje super-rezolucioni 16x</string>
+    <string name="touch_super_res_summary">Përdor saktësi prekjeje sub-piksel 16x për shënjestrim dhe lëvizje më të butë</string>
+    <string name="touch_edge_mode_title">Parandalimi i prekjes aksidentale në skaje</string>
+    <string name="touch_pocket_mode_title">Parandalimi i prekjes në xhep</string>
+    <string name="touch_pocket_mode_summary">Blloko prekjet aksidentale kur pajisja është në xhep</string>
+    <string name="touch_auto_boost_title">Aktivizim automatik për lojëra dhe aplikacione të zgjedhura</string>
+    <string name="touch_auto_boost_summary">Aktivizo automatikisht përforcimin e prekjes kur hapen lojërat ose aplikacionet e zgjedhura</string>
+    <string name="touch_per_app_title">Përforcimi i prekjes sipas aplikacionit</string>
+    <string name="touch_per_app_summary">Zgjidh cilat aplikacione aktivizojnë automatikisht përforcimin e prekjes</string>
+    <string name="touch_search_apps_hint">Kërko aplikacione</string>
+
+
+    <!-- Smart Charging -->
+    <string name="charging_title">Karikimi inteligjent</string>
+    <string name="charging_summary">Mbrojtje termike, turbo emergjence dhe kontroll i ngarkesës së rëndë</string>
+    <string name="charging_smart_title">Përdor karikimin inteligjent</string>
+    <string name="charging_emergency_title">Karikimi i emergjencës</string>
+    <string name="charging_emergency_summary" formatted="false">Mbaj karikim të plotë 67W deri në 41.5°C kur bateria është 15% ose më pak derisa të arrijë 25%</string>
+    <string name="charging_heavy_load_title">Karikim inteligjent në ngarkesë të rëndë</string>
+    <string name="charging_heavy_load_summary">Kufizo fort nxehtësinë e karikimit gjatë lojërave, testeve ose kamerës me ekran ndezur</string>
+    <string name="charging_footer_info">Mbrojtja Termike (43.0°C) mbetet automatikisht aktive për shëndetin e baterisë edhe kur karikimi inteligjent është i fikur.</string>
+    <string name="charging_night_title">Karikimi inteligjent gjatë natës</string>
+    <string name="charging_night_summary" formatted="false">Ndalo karikimin në 80% gjatë natës (22:00–05:30) dhe plotësoje në 100% para mëngjesit</string>
+    
+    <!-- Smart Resolution -->
+    <string name="smart_resolution_title">Rezolucioni inteligjent</string>
+    <string name="smart_resolution_summary">Rregullo rezolucionin për aplikacion për të balancuar qartësinë dhe efikasitetin energjetik</string>
+    <string name="smart_resolution_per_app_title">Rezolucioni sipas aplikacionit</string>
+    <string name="smart_resolution_per_app_summary">Zgjidh rezolucion të personalizuar për lojëra dhe aplikacione</string>
+    <string name="smart_resolution_footer">Aplikacionet punojnë në rezolucionin bazë 1.5K si parazgjedhje. Ulja e rezolucionit ul ngarkesën e GPU-së, nxehtësinë dhe konsumin. Aplikacionet rinisin automatikisht.</string>
+    <string name="smart_resolution_preview_native">1.5K · Bazë</string>
+    <string name="smart_resolution_preview_low">Rezolucioni i parazgjedhur</string>
+    <string name="smart_resolution_games_group">Lojëra</string>
+    <string name="smart_resolution_others_group">Të tjera</string>
+    <string name="smart_resolution_scale_100_title">Bazë (100%)</string>
+    <string name="smart_resolution_scale_100_desc">1220 × 2712 · Qartësi e parazgjedhur</string>
+    <string name="smart_resolution_scale_90_title">E lartë (90%)</string>
+    <string name="smart_resolution_scale_90_desc">1098 × 2441 · Kursim i lehtë energjie</string>
+    <string name="smart_resolution_scale_80_title">E balancuar (80%)</string>
+    <string name="smart_resolution_scale_80_desc">976 × 2170 · Kuadro më të lëmuara</string>
+    <string name="smart_resolution_scale_70_title">Performancë (70%)</string>
+    <string name="smart_resolution_scale_70_desc">854 × 1898 · Ngarkesë dhe nxehtësi më e ulët e GPU-së</string>
+    <string name="smart_resolution_scale_60_title">E ulët (60%)</string>
+    <string name="smart_resolution_scale_60_desc">732 × 1627 · FPS të larta dhe kursim baterie</string>
+    <string name="smart_resolution_scale_50_title">Shumë e ulët (50%)</string>
+    <string name="smart_resolution_scale_50_desc">610 × 1356 · Efikasitet maksimal i GPU-së</string>
 </resources>
