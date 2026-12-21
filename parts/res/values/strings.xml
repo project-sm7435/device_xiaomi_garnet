@@ -25,19 +25,6 @@
     <string name="tile_on">On</string>
     <string name="tile_off">Off</string>
 
-    <!-- Thermal profiles -->
-    <string name="thermal_title">Thermal profiles</string>
-    <string name="thermal_summary">Adjust per-app thermal profiles for optimum performance</string>
-    <string name="thermal_default">No optimization</string>
-    <string name="thermal_benchmark">Performance</string>
-    <string name="thermal_browser">Browser</string>
-    <string name="thermal_camera">Camera</string>
-    <string name="thermal_dialer">Dialer</string>
-    <string name="thermal_gaming">Gaming</string>
-    <string name="thermal_navigation">Navigation</string>
-    <string name="thermal_streaming">Streaming</string>
-    <string name="thermal_video">Video</string>
-
     <!-- Clear Speaker -->
    <string name="clear_speaker_title">Clear speaker</string>
    <string name="clear_speaker_summary">Play a 30-second audio to clear the speaker</string>
@@ -163,17 +150,29 @@
     <!-- Dashboard group headers -->
     <string name="parts_group_title">Parts</string>
     <string name="others_group_title">Others</string>
-
+    
+    <!-- Thermal profiles -->
+    <string name="thermal_title">Thermal profiles</string>
+    <string name="thermal_summary">Per-app thermal profiles optimized for battery and performance</string>
+    <string name="thermal_default">No optimization</string>
+    <string name="thermal_benchmark">Performance</string>
+    <string name="thermal_browser">Browser</string>
+    <string name="thermal_camera">Camera</string>
+    <string name="thermal_dialer">Dialer</string>
+    <string name="thermal_gaming">Gaming</string>
+    <string name="thermal_navigation">Navigation</string>
+    <string name="thermal_streaming">Streaming</string>
+    <string name="thermal_video">Video</string>
     <!-- Thermal profile descriptions -->
-    <string name="thermal_default_desc">System default behavior, with no per-app thermal tuning.</string>
-    <string name="thermal_benchmark_desc">Maximum performance with relaxed thermal limits. The device may heat up.</string>
-    <string name="thermal_browser_desc">Balanced tuning for browsing the web and reading.</string>
-    <string name="thermal_camera_desc">Tuned for taking photos and recording videos.</string>
-    <string name="thermal_dialer_desc">Light tuning for voice calls, with low heat and power use.</string>
-    <string name="thermal_gaming_desc">Sustained performance for games, allowing higher temperatures.</string>
-    <string name="thermal_navigation_desc">Steady tuning for maps and turn-by-turn navigation, even with the screen on for long periods.</string>
-    <string name="thermal_streaming_desc">Balanced tuning for long video and music streaming sessions.</string>
-    <string name="thermal_video_desc">Efficient tuning for local video playback, with low heat and power use.</string>
+    <string name="thermal_default_desc">Balanced performance and temperature</string>
+    <string name="thermal_benchmark_desc">Maximum performance for benchmarks</string>
+    <string name="thermal_browser_desc">Optimized for web browsing</string>
+    <string name="thermal_camera_desc">Optimized for camera use</string>
+    <string name="thermal_dialer_desc">Optimized for calls</string>
+    <string name="thermal_gaming_desc">Sustained performance for gaming</string>
+    <string name="thermal_navigation_desc">Optimized for navigation apps</string>
+    <string name="thermal_streaming_desc">Optimized for video calls and streaming</string>
+    <string name="thermal_video_desc">Optimized for video playback</string>
     <string name="thermal_search_hint">Search apps</string>
     <string name="thermal_search_hint_short">Search\u2026</string>
     <string name="thermal_profile_footer">The selected profile is applied automatically while the app is in use.</string>
@@ -208,6 +207,7 @@
     <string name="charging_footer_info">Thermal Guard (43.0°C) stays active automatically to protect battery health even when smart charging is off.</string>
     <string name="charging_night_title">Smart charging at night</string>
     <string name="charging_night_summary" formatted="false">Pause charging at 80% overnight (22:00–05:30) and finish to 100% before morning</string>
+    
     <!-- Smart Resolution -->
     <string name="smart_resolution_title">Smart Resolution</string>
     <string name="smart_resolution_summary">Adjust per-app rendering resolution to balance visual clarity and power efficiency</string>

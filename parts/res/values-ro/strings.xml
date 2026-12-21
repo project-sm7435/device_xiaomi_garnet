@@ -25,19 +25,6 @@
     <string name="tile_on">Activat</string>
     <string name="tile_off">Dezactivat</string>
 
-    <!-- Thermal profiles -->
-    <string name="thermal_title">Profiluri termice</string>
-    <string name="thermal_summary">Ajustați profilurile termice per aplicație pentru performanță optimă</string>
-    <string name="thermal_default">Fără optimizare</string>
-    <string name="thermal_benchmark">Performanță</string>
-    <string name="thermal_browser">Browser</string>
-    <string name="thermal_camera">Cameră</string>
-    <string name="thermal_dialer">Telefon</string>
-    <string name="thermal_gaming">Jocuri</string>
-    <string name="thermal_navigation">Navigație</string>
-    <string name="thermal_streaming">Streaming</string>
-    <string name="thermal_video">Video</string>
-
     <!-- Clear Speaker -->
    <string name="clear_speaker_title">Curăță difuzorul</string>
    <string name="clear_speaker_summary">Redați un sunet de 30 de secunde pentru a curăța difuzorul</string>
@@ -163,19 +150,84 @@
     <!-- Dashboard group headers -->
     <string name="parts_group_title">Componente</string>
     <string name="others_group_title">Altele</string>
-
+    
+    <!-- Thermal profiles -->
+    <string name="thermal_title">Profiluri termice</string>
+    <string name="thermal_summary">Profiluri termice per aplicație optimizate pentru baterie și performanță</string>
+    <string name="thermal_default">Fără optimizare</string>
+    <string name="thermal_benchmark">Performanță</string>
+    <string name="thermal_browser">Browser</string>
+    <string name="thermal_camera">Cameră</string>
+    <string name="thermal_dialer">Telefon</string>
+    <string name="thermal_gaming">Jocuri</string>
+    <string name="thermal_navigation">Navigație</string>
+    <string name="thermal_streaming">Streaming</string>
+    <string name="thermal_video">Video</string>
     <!-- Thermal profile descriptions -->
-    <string name="thermal_default_desc">Comportamentul implicit al sistemului, fără reglare termică per aplicație.</string>
-    <string name="thermal_benchmark_desc">Performanță maximă cu limite termice relaxate. Dispozitivul se poate încălzi.</string>
-    <string name="thermal_browser_desc">Reglare echilibrată pentru navigare web și citit.</string>
-    <string name="thermal_camera_desc">Reglat pentru fotografiere și înregistrare video.</string>
-    <string name="thermal_dialer_desc">Reglare ușoară pentru apeluri vocale, cu căldură și consum reduse.</string>
-    <string name="thermal_gaming_desc">Performanță susținută pentru jocuri, permițând temperaturi mai ridicate.</string>
-    <string name="thermal_navigation_desc">Reglaj stabil pentru hărți și navigație pas cu pas, chiar și cu ecranul pornit perioade îndelungate.</string>
-    <string name="thermal_streaming_desc">Reglare echilibrată pentru sesiuni lungi de streaming video și muzică.</string>
-    <string name="thermal_video_desc">Reglaj eficient pentru redarea video locală, cu încălzire redusă și consum redus de energie.</string>
+    <string name="thermal_default_desc">Performanță și temperatură echilibrate</string>
+    <string name="thermal_benchmark_desc">Performanță maximă pentru teste de performanță</string>
+    <string name="thermal_browser_desc">Optimizat pentru navigare web</string>
+    <string name="thermal_camera_desc">Optimizat pentru utilizarea camerei</string>
+    <string name="thermal_dialer_desc">Optimizat pentru apeluri</string>
+    <string name="thermal_gaming_desc">Performanță susținută pentru jocuri</string>
+    <string name="thermal_navigation_desc">Optimizat pentru aplicații de navigare</string>
+    <string name="thermal_streaming_desc">Optimizat pentru apeluri video și streaming</string>
+    <string name="thermal_video_desc">Optimizat pentru redare video</string>
     <string name="thermal_search_hint">Caută aplicații</string>
     <string name="thermal_search_hint_short">Caută\u2026</string>
     <string name="thermal_profile_footer">Profilul selectat este aplicat automat în timp ce aplicația este utilizată.</string>
 
+
+    <!-- Touch & Game Control Settings -->
+    <string name="touch_settings_title">Control tactil și jocuri</string>
+    <string name="touch_settings_summary">Configurează amplificarea eșantionării tactile, super-rezoluția 16x și prevenirea atingerilor accidentale</string>
+    <string name="touch_hero_title">Rată de eșantionare tactilă instantanee 2160 Hz\nControl tactil super-rezoluție 16x</string>
+    <string name="touch_hero_summary">Datorită preciziei de 16 ori mai mari decât controlul normal, ecranul oferă un control mai rapid și mai stabil în jocuri.</string>
+    <string name="touch_game_mode_title">Amplificare tactilă și mod joc</string>
+    <string name="touch_super_res_title">Atingere super-rezoluție 16x</string>
+    <string name="touch_super_res_summary">Folosește precizie tactilă sub-pixel 16x pentru țintire și derulare mai fluide</string>
+    <string name="touch_edge_mode_title">Prevenire atingeri accidentale pe margini</string>
+    <string name="touch_pocket_mode_title">Prevenire atingeri în buzunar</string>
+    <string name="touch_pocket_mode_summary">Blochează atingerile accidentale când dispozitivul este în buzunar</string>
+    <string name="touch_auto_boost_title">Activare automată pentru jocuri și aplicații selectate</string>
+    <string name="touch_auto_boost_summary">Activează automat amplificarea tactilă la deschiderea jocurilor detectate sau a aplicațiilor alese</string>
+    <string name="touch_per_app_title">Amplificare tactilă per aplicație</string>
+    <string name="touch_per_app_summary">Alege aplicațiile care activează automat amplificarea eșantionării tactile</string>
+    <string name="touch_search_apps_hint">Caută aplicații</string>
+
+
+    <!-- Smart Charging -->
+    <string name="charging_title">Încărcare inteligentă</string>
+    <string name="charging_summary">Protecție termică, turbo de urgență și control la sarcină mare</string>
+    <string name="charging_smart_title">Folosește încărcarea inteligentă</string>
+    <string name="charging_emergency_title">Încărcare de urgență</string>
+    <string name="charging_emergency_summary" formatted="false">Menține încărcarea completă de 67W până la 41,5°C când bateria este la 15% sau mai puțin până ajunge la 25%</string>
+    <string name="charging_heavy_load_title">Încărcare inteligentă la sarcină mare</string>
+    <string name="charging_heavy_load_summary">Limitează strict căldura de încărcare în jocuri, benchmark-uri sau la folosirea camerei cu ecranul pornit</string>
+    <string name="charging_footer_info">Protecția termică (43,0°C) rămâne activă automat pentru a proteja bateria chiar și când încărcarea inteligentă este oprită.</string>
+    <string name="charging_night_title">Încărcare inteligentă pe timp de noapte</string>
+    <string name="charging_night_summary" formatted="false">Oprește temporar încărcarea la 80% peste noapte (22:00–05:30) și finalizează la 100% înainte de dimineață</string>
+    
+    <!-- Smart Resolution -->
+    <string name="smart_resolution_title">Rezoluție inteligentă</string>
+    <string name="smart_resolution_summary">Ajustează rezoluția de randare per aplicație pentru echilibru între claritate și eficiență</string>
+    <string name="smart_resolution_per_app_title">Rezoluție per aplicație</string>
+    <string name="smart_resolution_per_app_summary">Alege o rezoluție personalizată pentru jocuri și aplicații</string>
+    <string name="smart_resolution_footer">Aplicațiile rulează implicit la rezoluție nativă 1.5K. Scăderea rezoluției reduce sarcina GPU, căldura și consumul. Aplicațiile repornesc automat la modificare.</string>
+    <string name="smart_resolution_preview_native">1.5K · Nativă</string>
+    <string name="smart_resolution_preview_low">Rezoluție implicită</string>
+    <string name="smart_resolution_games_group">Jocuri</string>
+    <string name="smart_resolution_others_group">Altele</string>
+    <string name="smart_resolution_scale_100_title">Nativă (100%)</string>
+    <string name="smart_resolution_scale_100_desc">1220 × 2712 · Claritate implicită</string>
+    <string name="smart_resolution_scale_90_title">Ridicată (90%)</string>
+    <string name="smart_resolution_scale_90_desc">1098 × 2441 · Economie subtilă de energie</string>
+    <string name="smart_resolution_scale_80_title">Echilibrată (80%)</string>
+    <string name="smart_resolution_scale_80_desc">976 × 2170 · Cadre mai fluide</string>
+    <string name="smart_resolution_scale_70_title">Performanță (70%)</string>
+    <string name="smart_resolution_scale_70_desc">854 × 1898 · Sarcină și căldură GPU reduse</string>
+    <string name="smart_resolution_scale_60_title">Scăzută (60%)</string>
+    <string name="smart_resolution_scale_60_desc">732 × 1627 · FPS ridicat și economie de baterie</string>
+    <string name="smart_resolution_scale_50_title">Foarte scăzută (50%)</string>
+    <string name="smart_resolution_scale_50_desc">610 × 1356 · Eficiență GPU maximă</string>
 </resources>

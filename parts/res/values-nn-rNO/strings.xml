@@ -25,19 +25,6 @@
     <string name="tile_on">På</string>
     <string name="tile_off">Av</string>
 
-    <!-- Thermal profiles -->
-    <string name="thermal_title">Termiske profilar</string>
-    <string name="thermal_summary">Juster termiske profilar per app for best mogleg yting</string>
-    <string name="thermal_default">Inga optimalisering</string>
-    <string name="thermal_benchmark">Yting</string>
-    <string name="thermal_browser">Nettlesar</string>
-    <string name="thermal_camera">Kamera</string>
-    <string name="thermal_dialer">Oppringing</string>
-    <string name="thermal_gaming">Spel</string>
-    <string name="thermal_navigation">Navigasjon</string>
-    <string name="thermal_streaming">Strøyming</string>
-    <string name="thermal_video">Video</string>
-
     <!-- Clear Speaker -->
    <string name="clear_speaker_title">Reingjer høgtalaren</string>
    <string name="clear_speaker_summary">Spel av ein 30-sekunds lyd for å reingjere høgtalaren</string>
@@ -163,19 +150,84 @@
     <!-- Dashboard group headers -->
     <string name="parts_group_title">Delar</string>
     <string name="others_group_title">Andre</string>
-
+    
+    <!-- Thermal profiles -->
+    <string name="thermal_title">Termiske profilar</string>
+    <string name="thermal_summary">Termiske profilar per app optimalisert for batteri og yting</string>
+    <string name="thermal_default">Inga optimalisering</string>
+    <string name="thermal_benchmark">Yting</string>
+    <string name="thermal_browser">Nettlesar</string>
+    <string name="thermal_camera">Kamera</string>
+    <string name="thermal_dialer">Oppringing</string>
+    <string name="thermal_gaming">Spel</string>
+    <string name="thermal_navigation">Navigasjon</string>
+    <string name="thermal_streaming">Strøyming</string>
+    <string name="thermal_video">Video</string>
     <!-- Thermal profile descriptions -->
-    <string name="thermal_default_desc">Standardåtferda til systemet, utan termisk justering per app.</string>
-    <string name="thermal_benchmark_desc">Maksimal yting med avslappa termiske grenser. Eininga kan bli varm.</string>
-    <string name="thermal_browser_desc">Balansert justering for nettsurfing og lesing.</string>
-    <string name="thermal_camera_desc">Justert for å ta bilete og spele inn video.</string>
-    <string name="thermal_dialer_desc">Lett justering for talesamtalar, med låg varme og straumbruk.</string>
-    <string name="thermal_gaming_desc">Vedvarande yting for spel, med høgare temperaturar tillatne.</string>
-    <string name="thermal_navigation_desc">Stabil tilpassing for kart og trinn-for-trinn-navigasjon, òg når skjermen er på over lengre tid.</string>
-    <string name="thermal_streaming_desc">Balansert justering for lange video- og musikkstraumingsøkter.</string>
-    <string name="thermal_video_desc">Effektiv tilpassing for lokal videoavspeling, med låg varme og lågt straumforbruk.</string>
+    <string name="thermal_default_desc">Balansert yting og temperatur</string>
+    <string name="thermal_benchmark_desc">Maksimal yting for ytingstestar</string>
+    <string name="thermal_browser_desc">Optimalisert for nettsurfing</string>
+    <string name="thermal_camera_desc">Optimalisert for kamerabruk</string>
+    <string name="thermal_dialer_desc">Optimalisert for samtalar</string>
+    <string name="thermal_gaming_desc">Vedvarande yting for spel</string>
+    <string name="thermal_navigation_desc">Optimalisert for navigasjonsappar</string>
+    <string name="thermal_streaming_desc">Optimalisert for videosamtalar og strøyming</string>
+    <string name="thermal_video_desc">Optimalisert for videoavspeling</string>
     <string name="thermal_search_hint">Søk i appar</string>
     <string name="thermal_search_hint_short">Søk\u2026</string>
     <string name="thermal_profile_footer">Den valde profilen blir brukt automatisk medan appen er i bruk.</string>
 
+
+    <!-- Touch & Game Control Settings -->
+    <string name="touch_settings_title">Rørings- og spelkontroll</string>
+    <string name="touch_settings_summary">Konfigurer røringsforsterking, 16x superoppløysing og vern mot feiltrykk</string>
+    <string name="touch_hero_title">2160 Hz umiddelbar røringsfrekvens\n16x superoppløysing røringskontroll</string>
+    <string name="touch_hero_summary">Med 16 gonger høgare presisjon enn vanleg skjermkontroll gjev skjermen raskare og meir stabil spelkontroll.</string>
+    <string name="touch_game_mode_title">Røringsforsterking og spelmodus</string>
+    <string name="touch_super_res_title">16x superoppløysing røring</string>
+    <string name="touch_super_res_summary">Bruk 16x underpiksel-presisjon for mjukare sikting og rulling</string>
+    <string name="touch_edge_mode_title">Vern mot feiltrykk på kanten</string>
+    <string name="touch_pocket_mode_title">Vern mot feiltrykk i lomma</string>
+    <string name="touch_pocket_mode_summary">Blokker utilsikta trykk når eininga ligg i lomma</string>
+    <string name="touch_auto_boost_title">Slå på automatisk for spel og valde appar</string>
+    <string name="touch_auto_boost_summary">Slå på røringsforsterking automatisk når oppdaga spel eller valde appar vert opna</string>
+    <string name="touch_per_app_title">Røringsforsterking per app</string>
+    <string name="touch_per_app_summary">Vel kva appar som automatisk skal slå på røringsforsterking</string>
+    <string name="touch_search_apps_hint">Søk i appar</string>
+
+
+    <!-- Smart Charging -->
+    <string name="charging_title">Smart lading</string>
+    <string name="charging_summary">Varmevern, naudturbo og kontroll ved høg belastning</string>
+    <string name="charging_smart_title">Bruk smart lading</string>
+    <string name="charging_emergency_title">Naudlading</string>
+    <string name="charging_emergency_summary" formatted="false">Hald full 67W-lading opp til 41,5°C når batteriet er på 15% eller mindre til det når 25%</string>
+    <string name="charging_heavy_load_title">Smart lading ved høg belastning</string>
+    <string name="charging_heavy_load_summary">Avgrens ladevarme kraftig under speling, testar eller kamerabruk med skjermen på</string>
+    <string name="charging_footer_info">Varmevern (43,0°C) held seg automatisk aktivt for å verna batterihelsa sjølv når smart lading er av.</string>
+    <string name="charging_night_title">Smart lading om natta</string>
+    <string name="charging_night_summary" formatted="false">Set lading på pause ved 80% over natta (22:00–05:30) og fullfør til 100% før morgonen</string>
+    
+    <!-- Smart Resolution -->
+    <string name="smart_resolution_title">Smart oppløysing</string>
+    <string name="smart_resolution_summary">Juster oppløysing per app for å balansera skarpheit og straumsparing</string>
+    <string name="smart_resolution_per_app_title">Oppløysing per app</string>
+    <string name="smart_resolution_per_app_summary">Vel eigendefinert oppløysing for spel og appar</string>
+    <string name="smart_resolution_footer">Appar køyrer i standard 1.5K-oppløysing som standard. Lågare oppløysing per app reduserer GPU-belastning, varme og straumforbruk. Appar vert starta på nytt automatisk.</string>
+    <string name="smart_resolution_preview_native">1.5K · Standard</string>
+    <string name="smart_resolution_preview_low">Standardoppløysing</string>
+    <string name="smart_resolution_games_group">Spel</string>
+    <string name="smart_resolution_others_group">Andre</string>
+    <string name="smart_resolution_scale_100_title">Original (100%)</string>
+    <string name="smart_resolution_scale_100_desc">1220 × 2712 · Standard skarpheit</string>
+    <string name="smart_resolution_scale_90_title">Høg (90%)</string>
+    <string name="smart_resolution_scale_90_desc">1098 × 2441 · Lett straumsparing</string>
+    <string name="smart_resolution_scale_80_title">Balansert (80%)</string>
+    <string name="smart_resolution_scale_80_desc">976 × 2170 · Jamnare biletfrekvens</string>
+    <string name="smart_resolution_scale_70_title">Yting (70%)</string>
+    <string name="smart_resolution_scale_70_desc">854 × 1898 · Lågare GPU-belastning og varme</string>
+    <string name="smart_resolution_scale_60_title">Låg (60%)</string>
+    <string name="smart_resolution_scale_60_desc">732 × 1627 · Høg FPS og batterisparing</string>
+    <string name="smart_resolution_scale_50_title">Svært låg (50%)</string>
+    <string name="smart_resolution_scale_50_desc">610 × 1356 · Maksimal GPU-effektivitet</string>
 </resources>

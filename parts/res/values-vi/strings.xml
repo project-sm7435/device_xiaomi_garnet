@@ -25,19 +25,6 @@
     <string name="tile_on">Bật</string>
     <string name="tile_off">Tắt</string>
 
-    <!-- Thermal profiles -->
-    <string name="thermal_title">Hồ sơ nhiệt</string>
-    <string name="thermal_summary">Điều chỉnh hồ sơ nhiệt cho từng ứng dụng để đạt hiệu suất tối ưu</string>
-    <string name="thermal_default">Không tối ưu hóa</string>
-    <string name="thermal_benchmark">Hiệu suất</string>
-    <string name="thermal_browser">Trình duyệt</string>
-    <string name="thermal_camera">Máy ảnh</string>
-    <string name="thermal_dialer">Trình quay số</string>
-    <string name="thermal_gaming">Chơi game</string>
-    <string name="thermal_navigation">Điều hướng</string>
-    <string name="thermal_streaming">Phát trực tuyến</string>
-    <string name="thermal_video">Video</string>
-
     <!-- Clear Speaker -->
    <string name="clear_speaker_title">Làm sạch loa</string>
    <string name="clear_speaker_summary">Phát âm thanh 30 giây để làm sạch loa</string>
@@ -163,19 +150,84 @@
     <!-- Dashboard group headers -->
     <string name="parts_group_title">Linh kiện</string>
     <string name="others_group_title">Khác</string>
-
+    
+    <!-- Thermal profiles -->
+    <string name="thermal_title">Hồ sơ nhiệt</string>
+    <string name="thermal_summary">Cấu hình nhiệt theo ứng dụng được tối ưu cho pin và hiệu năng</string>
+    <string name="thermal_default">Không tối ưu hóa</string>
+    <string name="thermal_benchmark">Hiệu suất</string>
+    <string name="thermal_browser">Trình duyệt</string>
+    <string name="thermal_camera">Máy ảnh</string>
+    <string name="thermal_dialer">Trình quay số</string>
+    <string name="thermal_gaming">Chơi game</string>
+    <string name="thermal_navigation">Điều hướng</string>
+    <string name="thermal_streaming">Phát trực tuyến</string>
+    <string name="thermal_video">Video</string>
     <!-- Thermal profile descriptions -->
-    <string name="thermal_default_desc">Hành vi mặc định của hệ thống, không điều chỉnh nhiệt cho từng ứng dụng.</string>
-    <string name="thermal_benchmark_desc">Hiệu năng tối đa với giới hạn nhiệt được nới lỏng. Thiết bị có thể nóng lên.</string>
-    <string name="thermal_browser_desc">Điều chỉnh cân bằng để duyệt web và đọc.</string>
-    <string name="thermal_camera_desc">Được điều chỉnh để chụp ảnh và quay video.</string>
-    <string name="thermal_dialer_desc">Điều chỉnh nhẹ cho cuộc gọi thoại, ít nóng và ít tốn pin.</string>
-    <string name="thermal_gaming_desc">Hiệu năng bền bỉ cho trò chơi, cho phép nhiệt độ cao hơn.</string>
-    <string name="thermal_navigation_desc">Tinh chỉnh ổn định cho bản đồ và điều hướng từng chặng, ngay cả khi màn hình bật trong thời gian dài.</string>
-    <string name="thermal_streaming_desc">Điều chỉnh cân bằng cho các phiên phát video và nhạc dài.</string>
-    <string name="thermal_video_desc">Tinh chỉnh hiệu quả cho phát video cục bộ, ít tỏa nhiệt và tiết kiệm điện.</string>
+    <string name="thermal_default_desc">Cân bằng giữa hiệu năng và nhiệt độ</string>
+    <string name="thermal_benchmark_desc">Hiệu năng tối đa cho các bài kiểm tra</string>
+    <string name="thermal_browser_desc">Tối ưu cho duyệt web</string>
+    <string name="thermal_camera_desc">Tối ưu cho sử dụng máy ảnh</string>
+    <string name="thermal_dialer_desc">Tối ưu cho cuộc gọi</string>
+    <string name="thermal_gaming_desc">Hiệu năng ổn định khi chơi game</string>
+    <string name="thermal_navigation_desc">Tối ưu cho ứng dụng dẫn đường</string>
+    <string name="thermal_streaming_desc">Tối ưu cho gọi video và phát trực tuyến</string>
+    <string name="thermal_video_desc">Tối ưu cho phát video</string>
     <string name="thermal_search_hint">Tìm kiếm ứng dụng</string>
     <string name="thermal_search_hint_short">Tìm kiếm\u2026</string>
     <string name="thermal_profile_footer">Hồ sơ đã chọn được áp dụng tự động khi ứng dụng đang được sử dụng.</string>
 
+
+    <!-- Touch & Game Control Settings -->
+    <string name="touch_settings_title">Điều khiển cảm ứng &amp; trò chơi</string>
+    <string name="touch_settings_summary">Cấu hình tăng tần số lấy mẫu cảm ứng, siêu độ phân giải 16x và chống chạm nhầm</string>
+    <string name="touch_hero_title">Tần số lấy mẫu cảm ứng tức thì 2160Hz\nĐiều khiển cảm ứng siêu độ phân giải 16x</string>
+    <string name="touch_hero_summary">Nhờ độ chính xác cao gấp 16 lần so với điều khiển thông thường, màn hình mang lại thao tác chơi game nhanh và ổn định hơn.</string>
+    <string name="touch_game_mode_title">Tăng cường cảm ứng &amp; chế độ chơi game</string>
+    <string name="touch_super_res_title">Cảm ứng siêu độ phân giải 16x</string>
+    <string name="touch_super_res_summary">Sử dụng độ chính xác cảm ứng điểm ảnh phụ 16x để ngắm và cuộn mượt mà hơn</string>
+    <string name="touch_edge_mode_title">Chống chạm nhầm cạnh màn hình</string>
+    <string name="touch_pocket_mode_title">Chống chạm nhầm trong túi</string>
+    <string name="touch_pocket_mode_summary">Chặn các thao tác chạm vô tình khi thiết bị ở trong túi</string>
+    <string name="touch_auto_boost_title">Tự động bật cho trò chơi &amp; ứng dụng đã chọn</string>
+    <string name="touch_auto_boost_summary">Tự động bật tăng cường cảm ứng khi mở trò chơi được phát hiện hoặc ứng dụng đã chọn</string>
+    <string name="touch_per_app_title">Tăng cường cảm ứng theo ứng dụng</string>
+    <string name="touch_per_app_summary">Chọn ứng dụng sẽ tự động bật tăng tần số lấy mẫu cảm ứng</string>
+    <string name="touch_search_apps_hint">Tìm ứng dụng</string>
+
+
+    <!-- Smart Charging -->
+    <string name="charging_title">Sạc thông minh</string>
+    <string name="charging_summary">Bảo vệ nhiệt, sạc nhanh khẩn cấp và kiểm soát khi tải nặng</string>
+    <string name="charging_smart_title">Sử dụng sạc thông minh</string>
+    <string name="charging_emergency_title">Sạc khẩn cấp</string>
+    <string name="charging_emergency_summary" formatted="false">Duy trì sạc tối đa 67W lên đến 41,5°C khi pin ở mức 15% trở xuống cho đến khi đạt 25%</string>
+    <string name="charging_heavy_load_title">Sạc thông minh khi tải nặng</string>
+    <string name="charging_heavy_load_summary">Giới hạn mạnh nhiệt độ sạc khi chơi game, chấm điểm hiệu năng hoặc dùng camera khi bật màn hình</string>
+    <string name="charging_footer_info">Bảo vệ nhiệt (43,0°C) luôn tự động hoạt động để bảo vệ tuổi thọ pin ngay cả khi tắt sạc thông minh.</string>
+    <string name="charging_night_title">Sạc thông minh ban đêm</string>
+    <string name="charging_night_summary" formatted="false">Tạm dừng sạc ở mức 80% qua đêm (22:00–05:30) và sạc đầy 100% trước buổi sáng</string>
+    
+    <!-- Smart Resolution -->
+    <string name="smart_resolution_title">Độ phân giải thông minh</string>
+    <string name="smart_resolution_summary">Điều chỉnh độ phân giải kết xuất theo ứng dụng để cân bằng độ sắc nét và tiết kiệm pin</string>
+    <string name="smart_resolution_per_app_title">Độ phân giải theo ứng dụng</string>
+    <string name="smart_resolution_per_app_summary">Chọn độ phân giải kết xuất tùy chỉnh cho trò chơi và ứng dụng</string>
+    <string name="smart_resolution_footer">Ứng dụng chạy ở độ phân giải gốc 1.5K theo mặc định. Giảm độ phân giải cho từng ứng dụng giúp giảm tải GPU, nhiệt độ và điện năng tiêu thụ. Ứng dụng sẽ tự động khởi động lại khi thay đổi.</string>
+    <string name="smart_resolution_preview_native">1.5K · Gốc</string>
+    <string name="smart_resolution_preview_low">Độ phân giải mặc định</string>
+    <string name="smart_resolution_games_group">Trò chơi</string>
+    <string name="smart_resolution_others_group">Khác</string>
+    <string name="smart_resolution_scale_100_title">Gốc (100%)</string>
+    <string name="smart_resolution_scale_100_desc">1220 × 2712 · Độ nét mặc định</string>
+    <string name="smart_resolution_scale_90_title">Cao (90%)</string>
+    <string name="smart_resolution_scale_90_desc">1098 × 2441 · Tiết kiệm pin nhẹ</string>
+    <string name="smart_resolution_scale_80_title">Cân bằng (80%)</string>
+    <string name="smart_resolution_scale_80_desc">976 × 2170 · Khung hình mượt hơn</string>
+    <string name="smart_resolution_scale_70_title">Hiệu năng (70%)</string>
+    <string name="smart_resolution_scale_70_desc">854 × 1898 · Giảm tải GPU &amp; nhiệt độ</string>
+    <string name="smart_resolution_scale_60_title">Thấp (60%)</string>
+    <string name="smart_resolution_scale_60_desc">732 × 1627 · FPS cao &amp; tiết kiệm pin</string>
+    <string name="smart_resolution_scale_50_title">Siêu thấp (50%)</string>
+    <string name="smart_resolution_scale_50_desc">610 × 1356 · Hiệu quả GPU tối đa</string>
 </resources>

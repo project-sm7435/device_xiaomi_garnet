@@ -25,19 +25,6 @@
     <string name="tile_on">داگیرساوە</string>
     <string name="tile_off">کوژاوەتەوە</string>
 
-    <!-- Thermal profiles -->
-    <string name="thermal_title">پرۆفایلە گەرمییەکان</string>
-    <string name="thermal_summary">پرۆفایلە گەرمییەکان بۆ هەر بەرنامەیەک ڕێکبخە بۆ باشترین کارایی</string>
-    <string name="thermal_default">هیچ باشترکردنێک نییە</string>
-    <string name="thermal_benchmark">کارایی</string>
-    <string name="thermal_browser">وێبگەڕ</string>
-    <string name="thermal_camera">کامێرا</string>
-    <string name="thermal_dialer">تەلەفۆن</string>
-    <string name="thermal_gaming">یاری</string>
-    <string name="thermal_navigation">ڕێنیشاندان</string>
-    <string name="thermal_streaming">پەخش</string>
-    <string name="thermal_video">ڤیدیۆ</string>
-
     <!-- Clear Speaker -->
    <string name="clear_speaker_title">بلندگۆ پاک بکەرەوە</string>
    <string name="clear_speaker_summary">دەنگێکی 30 چرکەیی لێبدە بۆ پاککردنەوەی بلندگۆکە</string>
@@ -163,19 +150,84 @@
     <!-- Dashboard group headers -->
     <string name="parts_group_title">پارچەکان</string>
     <string name="others_group_title">ئەوانی تر</string>
-
+    
+    <!-- Thermal profiles -->
+    <string name="thermal_title">پرۆفایلە گەرمییەکان</string>
+    <string name="thermal_summary">پرۆفایلی گەرمی بۆ هەر ئەپێک باشترکراو بۆ پاتری و کارایی</string>
+    <string name="thermal_default">هیچ باشترکردنێک نییە</string>
+    <string name="thermal_benchmark">کارایی</string>
+    <string name="thermal_browser">وێبگەڕ</string>
+    <string name="thermal_camera">کامێرا</string>
+    <string name="thermal_dialer">تەلەفۆن</string>
+    <string name="thermal_gaming">یاری</string>
+    <string name="thermal_navigation">ڕێنیشاندان</string>
+    <string name="thermal_streaming">پەخش</string>
+    <string name="thermal_video">ڤیدیۆ</string>
     <!-- Thermal profile descriptions -->
-    <string name="thermal_default_desc">ڕەفتاری بنەڕەتی سیستەم، بەبێ ڕێکخستنی گەرمی بۆ هەر ئەپێک.</string>
-    <string name="thermal_benchmark_desc">بەرزترین کارایی بە سنوورە گەرمییە ئاسانکراوەکان. لەوانەیە ئامێرەکە گەرم ببێت.</string>
-    <string name="thermal_browser_desc">ڕێکخستنی هاوسەنگ بۆ گەڕان لە وێب و خوێندنەوە.</string>
-    <string name="thermal_camera_desc">ڕێکخراوە بۆ گرتنی وێنە و تۆمارکردنی ڤیدیۆ.</string>
-    <string name="thermal_dialer_desc">ڕێکخستنی سووک بۆ پەیوەندیی دەنگی، بە گەرمی و بەکارهێنانی کەم.</string>
-    <string name="thermal_gaming_desc">کارایی بەردەوام بۆ یارییەکان، بە ڕێگەدان بە پلەی گەرمی بەرزتر.</string>
-    <string name="thermal_navigation_desc">ڕێکخستنی جێگیر بۆ نەخشە و ڕێنیشاندانی هەنگاو بە هەنگاو، تەنانەت لەگەڵ ئەوەی شاشە بۆ ماوەیەکی درێژ داگیرساو بێت.</string>
-    <string name="thermal_streaming_desc">ڕێکخستنی هاوسەنگ بۆ دانیشتنە درێژەکانی پەخشی ڤیدیۆ و میوزیک.</string>
-    <string name="thermal_video_desc">ڕێکخستنی کاریگەر بۆ لێدانی ڤیدیۆی ناوخۆیی، لەگەڵ گەرمی و بەکارهێنانی تواناییەکی کەم.</string>
+    <string name="thermal_default_desc">کارایی و پلەی گەرمی هاوسەنگ</string>
+    <string name="thermal_benchmark_desc">بەرزترین کارایی بۆ تاقیکردنەوەکان</string>
+    <string name="thermal_browser_desc">باشترکراوە بۆ گەڕان لە وێب</string>
+    <string name="thermal_camera_desc">باشترکراوە بۆ بەکارهێنانی کامێرا</string>
+    <string name="thermal_dialer_desc">باشترکراوە بۆ پەیوەندییەکان</string>
+    <string name="thermal_gaming_desc">کارایی بەردەوام بۆ یارییەکان</string>
+    <string name="thermal_navigation_desc">باشترکراوە بۆ بەرنامەکانی ڕێنیشاندان</string>
+    <string name="thermal_streaming_desc">باشترکراوە بۆ پەیوەندی ڤیدیۆیی و پەخش</string>
+    <string name="thermal_video_desc">باشترکراوە بۆ لێدانی ڤیدیۆ</string>
     <string name="thermal_search_hint">گەڕان لە ئەپەکان</string>
     <string name="thermal_search_hint_short">گەڕان\u2026</string>
     <string name="thermal_profile_footer">پرۆفایلە هەڵبژێردراوەکە بە خۆکارانە جێبەجێ دەکرێت کاتێک ئەپەکە بەکاردێت.</string>
 
+
+    <!-- Touch & Game Control Settings -->
+    <string name="touch_settings_title">کۆنترۆڵی دەستلێدان و یاری</string>
+    <string name="touch_settings_summary">ڕێکخستنی خێراکردنی دەستلێدان، وردیی ١٦ هێندە و ڕێگریکردن لە دەستلێدانی هەڵە</string>
+    <string name="touch_hero_title">ڕێژەی دەستلێدانی خێرا 2160Hz\nکۆنترۆڵی دەستلێدان بە وردیی 16x</string>
+    <string name="touch_hero_summary">بەهۆی ١٦ هێندە وردتربوون لە کۆنترۆڵی ئاسایی، شاشەکە کۆنترۆڵێکی خێراتر و جێگیرتر بۆ یاری پێشکەش دەکات.</string>
+    <string name="touch_game_mode_title">خێراکردنی دەستلێدان و دۆخی یاری</string>
+    <string name="touch_super_res_title">دەستلێدانی وردیی 16x</string>
+    <string name="touch_super_res_summary">بەکارهێنانی وردیی 16x بۆ نیشانەگرتن و جووڵەی نەرمتر</string>
+    <string name="touch_edge_mode_title">ڕێگری لە دەستلێدانی قەراغەکان</string>
+    <string name="touch_pocket_mode_title">ڕێگری لە دەستلێدان لە گیرفاندا</string>
+    <string name="touch_pocket_mode_summary">بلۆککردنی دەستلێدانی نەخوازراو کاتێک ئامێرەکە لە گیرفاندایە</string>
+    <string name="touch_auto_boost_title">چالاککردنی خۆکار بۆ یاری و ئەپە هەڵبژێردراوەکان</string>
+    <string name="touch_auto_boost_summary">چالاککردنی خۆکاری خێراکردنی دەستلێدان لە کاتی کردنەوەی یاری یان ئەپە هەڵبژێردراوەکان</string>
+    <string name="touch_per_app_title">خێراکردنی دەستلێدان بۆ هەر ئەپێک</string>
+    <string name="touch_per_app_summary">ئەپەکان هەڵبژێرە بۆ چالاککردنی خۆکاری خێراکردنی دەستلێدان</string>
+    <string name="touch_search_apps_hint">گەڕان لە ئەپەکاندا</string>
+
+
+    <!-- Smart Charging -->
+    <string name="charging_title">بارگاویکردنی زیرەک</string>
+    <string name="charging_summary">پاراستنی گەرمی، بارگاویکردنی فریاگوزاری و کۆنترۆڵی باری قورس</string>
+    <string name="charging_smart_title">بەکارهێنانی بارگاویکردنی زیرەک</string>
+    <string name="charging_emergency_title">بارگاویکردنی فریاگوزاری</string>
+    <string name="charging_emergency_summary" formatted="false">هێشتنەوەی بارگاویکردنی تەواوی 67W تا 41.5°C کاتێک پاتری 15% یان کەمترە هەتا دەگاتە 25%</string>
+    <string name="charging_heavy_load_title">بارگاویکردنی زیرەک لە کاتی باری قورسدا</string>
+    <string name="charging_heavy_load_summary">کەمکردنەوەی گەرمیی بارگاویکردن لە کاتی یاریکردن یان بەکارهێنانی کامێرا بە شاشەی کراوەوە</string>
+    <string name="charging_footer_info">پاراستنی گەرمی (43.0°C) بە خۆکاری چالاک دەمێنێتەوە بۆ پاراستنی پاتری تەنانەت کاتێک بارگاویکردنی زیرەک ناچالاکە.</string>
+    <string name="charging_night_title">بارگاویکردنی زیرەکی شەوانە</string>
+    <string name="charging_night_summary" formatted="false">ڕاگرتنی کاتیی بارگاویکردن لە 80% بە شەو (22:00–05:30) و تەواوکردنی بۆ 100% پێش بەیانی</string>
+    
+    <!-- Smart Resolution -->
+    <string name="smart_resolution_title">وردیی زیرەک</string>
+    <string name="smart_resolution_summary">ڕێکخستنی وردیی وێنە بۆ هەر ئەپێک بۆ هاوسەنگیی ڕوونی و وزە</string>
+    <string name="smart_resolution_per_app_title">وردیی بۆ هەر ئەپێک</string>
+    <string name="smart_resolution_per_app_summary">وردیی تایبەت هەڵبژێرە بۆ یاری و ئەپەکان</string>
+    <string name="smart_resolution_footer">ئەپەکان بە شێوەی بنەڕەتی بە وردیی 1.5K کار دەکەن. کەمکردنەوەی وردیی بۆ ئەپەکان باری GPU و گەرمی و بەکارهێنانی وزە کەم دەکاتەوە. لە کاتی گۆڕاندا ئەپەکان خۆکار دەستپێدەکەنەوە.</string>
+    <string name="smart_resolution_preview_native">1.5K · بنەڕەتی</string>
+    <string name="smart_resolution_preview_low">وردیی بنەڕەتی</string>
+    <string name="smart_resolution_games_group">یارییەکان</string>
+    <string name="smart_resolution_others_group">ئەوانی تر</string>
+    <string name="smart_resolution_scale_100_title">بنەڕەتی (100%)</string>
+    <string name="smart_resolution_scale_100_desc">1220 × 2712 · ڕوونیی بنەڕەتی</string>
+    <string name="smart_resolution_scale_90_title">بەرز (90%)</string>
+    <string name="smart_resolution_scale_90_desc">1098 × 2441 · پاشەکەوتی کەمی وزە</string>
+    <string name="smart_resolution_scale_80_title">هاوسەنگ (80%)</string>
+    <string name="smart_resolution_scale_80_desc">976 × 2170 · خێرایی وێنەی نەرمتر</string>
+    <string name="smart_resolution_scale_70_title">کارایی (70%)</string>
+    <string name="smart_resolution_scale_70_desc">854 × 1898 · باری کەمتر و گەرمیی کەمتر بۆ GPU</string>
+    <string name="smart_resolution_scale_60_title">نزم (60%)</string>
+    <string name="smart_resolution_scale_60_desc">732 × 1627 · FPS بەرز و پاشەکەوتی پاتری</string>
+    <string name="smart_resolution_scale_50_title">زۆر نزم (50%)</string>
+    <string name="smart_resolution_scale_50_desc">610 × 1356 · بەرزترین کارایی GPU</string>
 </resources>

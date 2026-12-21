@@ -25,19 +25,6 @@
     <string name="tile_on">Activat</string>
     <string name="tile_off">Desactivat</string>
 
-    <!-- Thermal profiles -->
-    <string name="thermal_title">Perfils tèrmics</string>
-    <string name="thermal_summary">Ajusta els perfils tèrmics per aplicació per a un rendiment òptim</string>
-    <string name="thermal_default">Sense optimització</string>
-    <string name="thermal_benchmark">Rendiment</string>
-    <string name="thermal_browser">Navegador</string>
-    <string name="thermal_camera">Càmera</string>
-    <string name="thermal_dialer">Telèfon</string>
-    <string name="thermal_gaming">Jocs</string>
-    <string name="thermal_navigation">Navegació</string>
-    <string name="thermal_streaming">Transmissió</string>
-    <string name="thermal_video">Vídeo</string>
-
     <!-- Clear Speaker -->
    <string name="clear_speaker_title">Neteja l\'altaveu</string>
    <string name="clear_speaker_summary">Reprodueix un àudio de 30 segons per netejar l\'altaveu</string>
@@ -163,19 +150,84 @@
     <!-- Dashboard group headers -->
     <string name="parts_group_title">Peces</string>
     <string name="others_group_title">Altres</string>
-
+    
+    <!-- Thermal profiles -->
+    <string name="thermal_title">Perfils tèrmics</string>
+    <string name="thermal_summary">Perfils tèrmics per aplicació optimitzats per a bateria i rendiment</string>
+    <string name="thermal_default">Sense optimització</string>
+    <string name="thermal_benchmark">Rendiment</string>
+    <string name="thermal_browser">Navegador</string>
+    <string name="thermal_camera">Càmera</string>
+    <string name="thermal_dialer">Telèfon</string>
+    <string name="thermal_gaming">Jocs</string>
+    <string name="thermal_navigation">Navegació</string>
+    <string name="thermal_streaming">Transmissió</string>
+    <string name="thermal_video">Vídeo</string>
     <!-- Thermal profile descriptions -->
-    <string name="thermal_default_desc">Comportament predeterminat del sistema, sense ajust tèrmic per aplicació.</string>
-    <string name="thermal_benchmark_desc">Rendiment màxim amb límits tèrmics relaxats. El dispositiu es pot escalfar.</string>
-    <string name="thermal_browser_desc">Ajust equilibrat per navegar per la web i llegir.</string>
-    <string name="thermal_camera_desc">Ajustat per fer fotos i gravar vídeos.</string>
-    <string name="thermal_dialer_desc">Ajust lleuger per a trucades de veu, amb poca calor i consum.</string>
-    <string name="thermal_gaming_desc">Rendiment sostingut per a jocs, amb temperatures més altes.</string>
-    <string name="thermal_navigation_desc">Ajust estable per a mapes i navegació pas a pas, fins i tot amb la pantalla encesa durant llargs períodes.</string>
-    <string name="thermal_streaming_desc">Ajust equilibrat per a sessions llargues de transmissió de vídeo i música.</string>
-    <string name="thermal_video_desc">Ajust eficient per a la reproducció de vídeo local, amb poca calor i baix consum d\'energia.</string>
+    <string name="thermal_default_desc">Rendiment i temperatura equilibrats</string>
+    <string name="thermal_benchmark_desc">Rendiment màxim per a proves de rendiment</string>
+    <string name="thermal_browser_desc">Optimitzat per a la navegació web</string>
+    <string name="thermal_camera_desc">Optimitzat per a l\'ús de la càmera</string>
+    <string name="thermal_dialer_desc">Optimitzat per a trucades</string>
+    <string name="thermal_gaming_desc">Rendiment sostingut per a jocs</string>
+    <string name="thermal_navigation_desc">Optimitzat per a aplicacions de navegació</string>
+    <string name="thermal_streaming_desc">Optimitzat per a videotrucades i streaming</string>
+    <string name="thermal_video_desc">Optimitzat per a la reproducció de vídeo</string>
     <string name="thermal_search_hint">Cerca aplicacions</string>
     <string name="thermal_search_hint_short">Cerca\u2026</string>
     <string name="thermal_profile_footer">El perfil seleccionat s\'aplica automàticament mentre l\'aplicació està en ús.</string>
 
+
+    <!-- Touch & Game Control Settings -->
+    <string name="touch_settings_title">Control tàctil i de jocs</string>
+    <string name="touch_settings_summary">Configura l\'impuls de mostreig tàctil, la superresolució 16x i la prevenció de tocs accidentals</string>
+    <string name="touch_hero_title">Taxa de mostreig tàctil instantània de 2160 Hz\nControl tàctil de superresolució 16x</string>
+    <string name="touch_hero_summary">Gràcies a una precisió 16 vegades superior al control normal, la pantalla ofereix un control de joc més ràpid i estable.</string>
+    <string name="touch_game_mode_title">Impuls tàctil i mode joc</string>
+    <string name="touch_super_res_title">Tàctil de superresolució 16x</string>
+    <string name="touch_super_res_summary">Utilitza precisió tàctil subpíxel 16x per apuntar i desplaçar-se amb més suavitat</string>
+    <string name="touch_edge_mode_title">Prevenció de tocs a les vores</string>
+    <string name="touch_pocket_mode_title">Prevenció de tocs a la butxaca</string>
+    <string name="touch_pocket_mode_summary">Bloqueja els tocs accidentals quan el dispositiu és a la butxaca</string>
+    <string name="touch_auto_boost_title">Activació automàtica per a jocs i aplicacions seleccionades</string>
+    <string name="touch_auto_boost_summary">Activa automàticament l\'impuls tàctil en obrir jocs detectats o aplicacions escollides</string>
+    <string name="touch_per_app_title">Impuls tàctil per aplicació</string>
+    <string name="touch_per_app_summary">Tria quines aplicacions activaran automàticament l\'impuls de mostreig tàctil</string>
+    <string name="touch_search_apps_hint">Cerca aplicacions</string>
+
+
+    <!-- Smart Charging -->
+    <string name="charging_title">Càrrega intel·ligent</string>
+    <string name="charging_summary">Protecció tèrmica, turbo d\'emergència i control de càrrega intensa</string>
+    <string name="charging_smart_title">Utilitza la càrrega intel·ligent</string>
+    <string name="charging_emergency_title">Càrrega d\'emergència</string>
+    <string name="charging_emergency_summary" formatted="false">Mantén la càrrega completa de 67 W fins a 41,5°C quan la bateria estigui al 15% o menys fins arribar al 25%</string>
+    <string name="charging_heavy_load_title">Càrrega intel·ligent sota càrrega intensa</string>
+    <string name="charging_heavy_load_summary">Limita agressivament la calor de càrrega en jugar, fer proves o utilitzar la càmera amb la pantalla encesa</string>
+    <string name="charging_footer_info">La protecció tèrmica (43,0°C) es manté activa automàticament per protegir la bateria fins i tot amb la càrrega intel·ligent desactivada.</string>
+    <string name="charging_night_title">Càrrega intel·ligent nocturna</string>
+    <string name="charging_night_summary" formatted="false">Pausa la càrrega al 80% durant la nit (22:00–05:30) i completa-la al 100% abans del matí</string>
+    
+    <!-- Smart Resolution -->
+    <string name="smart_resolution_title">Resolució intel·ligent</string>
+    <string name="smart_resolution_summary">Ajusta la resolució de renderització per aplicació per equilibrar nitidesa i eficiència energètica</string>
+    <string name="smart_resolution_per_app_title">Resolució per aplicació</string>
+    <string name="smart_resolution_per_app_summary">Tria una resolució personalitzada per a jocs i aplicacions</string>
+    <string name="smart_resolution_footer">Les aplicacions s\'executen a resolució nativa 1,5K per defecte. Reduir la resolució per aplicació disminueix la càrrega de la GPU, la calor i el consum. Les aplicacions es reinicien automàticament en canviar-la.</string>
+    <string name="smart_resolution_preview_native">1.5K · Nativa</string>
+    <string name="smart_resolution_preview_low">Resolució per defecte</string>
+    <string name="smart_resolution_games_group">Jocs</string>
+    <string name="smart_resolution_others_group">Altres</string>
+    <string name="smart_resolution_scale_100_title">Nativa (100%)</string>
+    <string name="smart_resolution_scale_100_desc">1220 × 2712 · Nitidesa per defecte</string>
+    <string name="smart_resolution_scale_90_title">Alta (90%)</string>
+    <string name="smart_resolution_scale_90_desc">1098 × 2441 · Estalvi energètic subtil</string>
+    <string name="smart_resolution_scale_80_title">Equilibrada (80%)</string>
+    <string name="smart_resolution_scale_80_desc">976 × 2170 · Fotogrames més fluids</string>
+    <string name="smart_resolution_scale_70_title">Rendiment (70%)</string>
+    <string name="smart_resolution_scale_70_desc">854 × 1898 · Menys càrrega i calor de GPU</string>
+    <string name="smart_resolution_scale_60_title">Baixa (60%)</string>
+    <string name="smart_resolution_scale_60_desc">732 × 1627 · FPS alts i estalvi de bateria</string>
+    <string name="smart_resolution_scale_50_title">Molt baixa (50%)</string>
+    <string name="smart_resolution_scale_50_desc">610 × 1356 · Màxima eficiència de GPU</string>
 </resources>
