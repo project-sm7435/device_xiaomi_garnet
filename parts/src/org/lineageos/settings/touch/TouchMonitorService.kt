@@ -8,6 +8,13 @@ import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
 import android.content.IntentFilter
+import android.content.pm.ApplicationInfo
+import android.hardware.Sensor
+import android.hardware.SensorEvent
+import android.hardware.SensorEventListener
+import android.hardware.SensorManager
+import android.os.Handler
+import android.os.HandlerThread
 import android.os.IBinder
 import android.os.RemoteException
 import android.util.Log
@@ -19,10 +26,22 @@ class TouchMonitorService : Service() {
     private var mScreenOn = true
     private var mLastBoost: Boolean? = null
 
+    private var mGyroThread: HandlerThread? = null
+    private var mGyroHandler: Handler? = null
+    private var mGyroBoosted = false
+
+    private val mGyroListener = object : SensorEventListener {
+        override fun onSensorChanged(event: SensorEvent?) {}
+        override fun onAccuracyChanged(sensor: Sensor?, accuracy: Int) {}
+    }
+
     private val mScreenReceiver = object : BroadcastReceiver() {
         override fun onReceive(context: Context, intent: Intent) {
             when (intent.action) {
-                Intent.ACTION_SCREEN_OFF -> mScreenOn = false
+                Intent.ACTION_SCREEN_OFF -> {
+                    mScreenOn = false
+                    setGyroBoost(false)
+                }
                 Intent.ACTION_SCREEN_ON -> {
                     mScreenOn = true
                     updateTouchBoost()
@@ -67,6 +86,7 @@ class TouchMonitorService : Service() {
     }
 
     override fun onDestroy() {
+        setGyroBoost(false)
         super.onDestroy()
         try {
             mActivityTaskManager?.unregisterTaskStackListener(mTaskListener)
@@ -80,6 +100,54 @@ class TouchMonitorService : Service() {
 
     override fun onBind(intent: Intent?): IBinder? = null
 
+    private fun isGamePackage(pkg: String?): Boolean {
+        if (pkg.isNullOrEmpty()) return false
+        return try {
+            val ai = packageManager.getApplicationInfo(pkg, 0)
+            ai.category == ApplicationInfo.CATEGORY_GAME ||
+                (ai.flags and ApplicationInfo.FLAG_IS_GAME) != 0
+        } catch (_: Exception) {
+            false
+        }
+    }
+
+    @Synchronized
+    private fun setGyroBoost(enable: Boolean) {
+        if (enable == mGyroBoosted) return
+        val sm = getSystemService(SensorManager::class.java) ?: return
+        if (enable) {
+            val thread = mGyroThread?.takeIf { it.isAlive }
+                ?: HandlerThread("GyroBoostThread").also {
+                    it.start()
+                    mGyroThread = it
+                    mGyroHandler = Handler(it.looper)
+                }
+            val handler = mGyroHandler ?: Handler(thread.looper).also { mGyroHandler = it }
+            val gyro = sm.getDefaultSensor(Sensor.TYPE_GYROSCOPE)
+            val gameRv = sm.getDefaultSensor(Sensor.TYPE_GAME_ROTATION_VECTOR)
+            var registered = false
+            if (gyro != null) {
+                registered = sm.registerListener(mGyroListener, gyro, 2500, 0, handler) || registered
+            }
+            if (gameRv != null) {
+                registered = sm.registerListener(mGyroListener, gameRv, 5000, 0, handler) || registered
+            }
+            if (registered) {
+                mGyroBoosted = true
+            } else {
+                thread.quitSafely()
+                mGyroThread = null
+                mGyroHandler = null
+            }
+        } else {
+            sm.unregisterListener(mGyroListener)
+            mGyroThread?.quitSafely()
+            mGyroThread = null
+            mGyroHandler = null
+            mGyroBoosted = false
+        }
+    }
+
     private fun updateTouchBoost() {
         if (!mScreenOn) return
         val desired = TouchUtils.shouldBoostForPackage(this, mCurrentApp)
@@ -87,6 +155,8 @@ class TouchMonitorService : Service() {
             TouchUtils.setGameMode(desired)
             mLastBoost = desired
         }
+        val masterOn = TouchUtils.isMasterGameModeEnabled(this)
+        setGyroBoost(masterOn && isGamePackage(mCurrentApp))
     }
 
     companion object {
