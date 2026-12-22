@@ -73,6 +73,11 @@ object TouchUtils {
         }
     }
 
+    fun isMasterGameModeEnabled(context: Context): Boolean {
+        return PreferenceManager.getDefaultSharedPreferences(context)
+            .getBoolean(KEY_GAME_MODE, false)
+    }
+
     fun shouldBoostForPackage(context: Context, packageName: String?): Boolean {
         val prefs = PreferenceManager.getDefaultSharedPreferences(context)
         if (prefs.getBoolean(KEY_GAME_MODE, false)) {
