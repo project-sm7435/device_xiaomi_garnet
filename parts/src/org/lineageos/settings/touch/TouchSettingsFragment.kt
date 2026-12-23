@@ -84,7 +84,9 @@ class TouchSettingsFragment :
 
     override fun onCheckedChanged(buttonView: CompoundButton, isChecked: Boolean) {
         mPrefs.edit().putBoolean(TouchUtils.KEY_GAME_MODE, isChecked).apply()
-        TouchUtils.setGameMode(isChecked)
+        if (!isChecked) {
+            TouchUtils.setGameMode(false)
+        }
         TouchUtils.startService(requireContext())
     }
 
@@ -99,13 +101,19 @@ class TouchSettingsFragment :
             TouchUtils.KEY_SUPER_RES -> {
                 val enabled = newValue as Boolean
                 mPrefs.edit().putBoolean(TouchUtils.KEY_SUPER_RES, enabled).apply()
-                TouchUtils.setSuperResolution(enabled)
+                if (!enabled) {
+                    TouchUtils.setSuperResolution(false)
+                }
+                TouchUtils.startService(requireContext())
                 true
             }
             TouchUtils.KEY_EDGE_MODE -> {
                 val mode = newValue as String
                 mPrefs.edit().putString(TouchUtils.KEY_EDGE_MODE, mode).apply()
-                TouchUtils.setEdgeMode(mode)
+                if (mode == "0") {
+                    TouchUtils.setEdgeMode("0")
+                }
+                TouchUtils.startService(requireContext())
                 true
             }
             TouchUtils.KEY_POCKET_MODE -> {
