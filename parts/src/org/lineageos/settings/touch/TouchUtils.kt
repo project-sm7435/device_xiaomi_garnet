@@ -78,23 +78,33 @@ object TouchUtils {
             .getBoolean(KEY_GAME_MODE, false)
     }
 
-    fun shouldBoostForPackage(context: Context, packageName: String?): Boolean {
+    fun isSuperResEnabled(context: Context): Boolean =
+        PreferenceManager.getDefaultSharedPreferences(context)
+            .getBoolean(KEY_SUPER_RES, false)
+
+    fun getEdgeMode(context: Context): String =
+        PreferenceManager.getDefaultSharedPreferences(context)
+            .getString(KEY_EDGE_MODE, "0") ?: "0"
+
+    fun isTargetGameOrApp(context: Context, packageName: String?): Boolean {
+        if (packageName.isNullOrEmpty()) return false
         val prefs = PreferenceManager.getDefaultSharedPreferences(context)
-        if (prefs.getBoolean(KEY_GAME_MODE, false)) {
-            return true
-        }
-        if (!prefs.getBoolean(KEY_AUTO_BOOST, true)) {
-            return false
-        }
         val selectedApps = prefs.getStringSet(KEY_BOOST_APPS, emptySet()) ?: emptySet()
-        if (packageName != null && selectedApps.contains(packageName)) {
+        if (selectedApps.contains(packageName)) {
             return true
         }
         return isGamePackage(context, packageName)
     }
 
+    fun shouldBoostForPackage(context: Context, packageName: String?): Boolean {
+        if (!isTargetGameOrApp(context, packageName)) return false
+        val prefs = PreferenceManager.getDefaultSharedPreferences(context)
+        return prefs.getBoolean(KEY_GAME_MODE, false) ||
+            prefs.getBoolean(KEY_AUTO_BOOST, true)
+    }
+
     fun startService(context: Context) {
-        if (isGameModeSupported()) {
+        if (isGameModeSupported() || isSuperResSupported() || isEdgeModeSupported()) {
             context.startServiceAsUser(
                 Intent(context, TouchMonitorService::class.java),
                 UserHandle.CURRENT
@@ -104,20 +114,18 @@ object TouchUtils {
 
     fun restorePreferences(context: Context) {
         val prefs = PreferenceManager.getDefaultSharedPreferences(context)
-        val gameMode = prefs.getBoolean(KEY_GAME_MODE, false)
-        val superRes = prefs.getBoolean(KEY_SUPER_RES, true)
-        val edgeMode = prefs.getString(KEY_EDGE_MODE, "0") ?: "0"
         val pocketMode = prefs.getBoolean(KEY_POCKET_MODE, false)
 
-        Log.d(
-            TAG,
-            "Restoring touch prefs: game=$gameMode superRes=$superRes edge=$edgeMode pocket=$pocketMode"
-        )
+        Log.d(TAG, "Restoring touch prefs: pocket=$pocketMode (game features armed for games only)")
 
-        setGameMode(gameMode)
-        setSuperResolution(superRes)
-        setEdgeMode(edgeMode)
+        // Always-On: Pocket mode only
         setPocketMode(pocketMode)
+
+        // Game-Gated: Reset to OFF at boot; TouchMonitorService enables them in-game
+        setGameMode(false)
+        setSuperResolution(false)
+        setEdgeMode("0")
+
         startService(context)
     }
 }

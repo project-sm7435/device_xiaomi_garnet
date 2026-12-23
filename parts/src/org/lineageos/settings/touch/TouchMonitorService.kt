@@ -25,6 +25,8 @@ class TouchMonitorService : Service() {
     private var mCurrentApp = ""
     private var mScreenOn = true
     private var mLastBoost: Boolean? = null
+    private var mLastSuperRes: Boolean? = null
+    private var mLastEdgeMode: String? = null
 
     private var mGyroThread: HandlerThread? = null
     private var mGyroHandler: Handler? = null
@@ -40,7 +42,7 @@ class TouchMonitorService : Service() {
             when (intent.action) {
                 Intent.ACTION_SCREEN_OFF -> {
                     mScreenOn = false
-                    setGyroBoost(false)
+                    resetGameFeatures()
                 }
                 Intent.ACTION_SCREEN_ON -> {
                     mScreenOn = true
@@ -86,7 +88,7 @@ class TouchMonitorService : Service() {
     }
 
     override fun onDestroy() {
-        setGyroBoost(false)
+        resetGameFeatures()
         super.onDestroy()
         try {
             mActivityTaskManager?.unregisterTaskStackListener(mTaskListener)
@@ -148,13 +150,43 @@ class TouchMonitorService : Service() {
         }
     }
 
+    private fun resetGameFeatures() {
+        if (mLastBoost != false) {
+            TouchUtils.setGameMode(false)
+            mLastBoost = false
+        }
+        if (mLastSuperRes != false) {
+            TouchUtils.setSuperResolution(false)
+            mLastSuperRes = false
+        }
+        if (mLastEdgeMode != "0") {
+            TouchUtils.setEdgeMode("0")
+            mLastEdgeMode = "0"
+        }
+        setGyroBoost(false)
+    }
+
     private fun updateTouchBoost() {
         if (!mScreenOn) return
-        val desired = TouchUtils.shouldBoostForPackage(this, mCurrentApp)
-        if (mLastBoost == null || mLastBoost != desired) {
-            TouchUtils.setGameMode(desired)
-            mLastBoost = desired
+
+        val inTargetApp = TouchUtils.isTargetGameOrApp(this, mCurrentApp)
+        val desiredBoost = inTargetApp && TouchUtils.shouldBoostForPackage(this, mCurrentApp)
+        val desiredSuperRes = inTargetApp && TouchUtils.isSuperResEnabled(this)
+        val desiredEdge = if (inTargetApp) TouchUtils.getEdgeMode(this) else "0"
+
+        if (mLastBoost == null || mLastBoost != desiredBoost) {
+            TouchUtils.setGameMode(desiredBoost)
+            mLastBoost = desiredBoost
         }
+        if (mLastSuperRes == null || mLastSuperRes != desiredSuperRes) {
+            TouchUtils.setSuperResolution(desiredSuperRes)
+            mLastSuperRes = desiredSuperRes
+        }
+        if (mLastEdgeMode == null || mLastEdgeMode != desiredEdge) {
+            TouchUtils.setEdgeMode(desiredEdge)
+            mLastEdgeMode = desiredEdge
+        }
+
         val masterOn = TouchUtils.isMasterGameModeEnabled(this)
         setGyroBoost(masterOn && isGamePackage(mCurrentApp))
     }
