@@ -1,5 +1,7 @@
 package org.lineageos.settings.touch
 
+import org.lineageos.settings.resolution.SmartResolutionUtils
+
 import android.app.ActivityTaskManager
 import android.app.IActivityTaskManager
 import android.app.Service
@@ -58,7 +60,13 @@ class TouchMonitorService : Service() {
                 val focused = ActivityTaskManager.getService().focusedRootTaskInfo
                 val pkg = focused?.topActivity?.packageName
                 if (pkg != null && pkg != mCurrentApp) {
+                    val prevApp = mCurrentApp
                     mCurrentApp = pkg
+                    if (prevApp != null &&
+                        SmartResolutionUtils.getAppScale(this@TouchMonitorService, prevApp) != SmartResolutionUtils.SCALE_NATIVE
+                    ) {
+                        SmartResolutionUtils.refreshDefaultIme(this@TouchMonitorService, pkg)
+                    }
                     updateTouchBoost()
                 }
             } catch (e: Exception) {

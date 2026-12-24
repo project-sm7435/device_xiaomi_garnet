@@ -3,6 +3,7 @@ package org.lineageos.settings.resolution
 import android.content.Context
 import android.content.Intent
 import android.content.pm.PackageManager
+import android.view.inputmethod.InputMethodManager
 import android.graphics.drawable.Drawable
 import android.os.Bundle
 import android.text.Editable
@@ -84,10 +85,12 @@ class PerAppResolutionFragment : SettingsBasePreferenceFragment() {
 
         val resolved = pm.queryIntentActivities(mainIntent, 0)
         val uniqueApps = mutableMapOf<String, AppEntry>()
+        val imm = context.getSystemService(InputMethodManager::class.java)
+        val imePackages = imm?.inputMethodList?.map { it.packageName }?.toSet() ?: emptySet()
 
         for (info in resolved) {
             val pkg = info.activityInfo?.packageName ?: continue
-            if (pkg == context.packageName || uniqueApps.containsKey(pkg)) continue
+            if (pkg == context.packageName || uniqueApps.containsKey(pkg) || imePackages.contains(pkg)) continue
             try {
                 val appInfo = pm.getApplicationInfo(pkg, 0)
                 val isGame = SmartResolutionUtils.isGame(context, appInfo, pkg)
