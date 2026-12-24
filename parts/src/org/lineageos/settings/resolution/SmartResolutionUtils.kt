@@ -3,6 +3,7 @@ package org.lineageos.settings.resolution
 import android.app.ActivityManager
 import android.app.compat.PackageOverride
 import android.content.Context
+import android.provider.Settings
 import android.content.pm.ApplicationInfo
 import android.os.RemoteException
 import android.os.ServiceManager
@@ -102,6 +103,7 @@ object SmartResolutionUtils {
         try {
             val am = context.getSystemService(ActivityManager::class.java)
             am?.forceStopPackage(packageName)
+            refreshDefaultIme(context, packageName)
         } catch (e: SecurityException) {
             Log.w(TAG, "Could not force-stop $packageName", e)
         }
@@ -132,5 +134,20 @@ object SmartResolutionUtils {
         SCALE_60 -> R.string.smart_resolution_scale_60_desc
         SCALE_50 -> R.string.smart_resolution_scale_50_desc
         else -> R.string.smart_resolution_scale_100_desc
+    }
+
+    fun refreshDefaultIme(context: Context, excludePackage: String? = null) {
+        try {
+            val defaultIme = Settings.Secure.getString(
+                context.contentResolver,
+                Settings.Secure.DEFAULT_INPUT_METHOD
+            )?.substringBefore("/")
+            if (!defaultIme.isNullOrEmpty() && defaultIme != excludePackage) {
+                val am = context.getSystemService(ActivityManager::class.java)
+                am?.forceStopPackage(defaultIme)
+            }
+        } catch (e: SecurityException) {
+            Log.w(TAG, "Could not force-stop default IME", e)
+        }
     }
 }
