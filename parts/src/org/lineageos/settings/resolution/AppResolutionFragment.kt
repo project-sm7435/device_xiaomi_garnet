@@ -51,6 +51,7 @@ class AppResolutionFragment : SettingsBasePreferenceFragment() {
         for (scale in SmartResolutionUtils.ALL_SCALES) {
             val pref = SelectorWithWidgetPreference(context).apply {
                 key = "resolution_scale_$scale"
+                isPersistent = false
                 setTitle(SmartResolutionUtils.getScaleTitleRes(scale))
                 setSummary(SmartResolutionUtils.getScaleDescRes(scale))
                 isChecked = scale == currentScale
