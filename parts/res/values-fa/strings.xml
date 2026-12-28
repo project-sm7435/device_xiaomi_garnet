@@ -211,9 +211,17 @@
     <!-- Smart Resolution -->
     <string name="smart_resolution_title">وضوح هوشمند</string>
     <string name="smart_resolution_summary">تنظیم وضوح رندر هر برنامه برای تعادل بین شفافیت تصویر و بهره‌وری انرژی</string>
+    <string name="smart_resolution_global_title">وضوح سراسری</string>
+    <string name="smart_resolution_global_native_title">1.5K (پیش‌فرض)</string>
+    <string name="smart_resolution_global_native_desc">1220 × 2712 · بهترین کیفیت نمایشگر</string>
+    <string name="smart_resolution_global_fhd_title">FHD+</string>
+    <string name="smart_resolution_global_fhd_desc">1080 × 2400 · کیفیت خوب، مصرف انرژی کمتر</string>
+    <string name="smart_resolution_global_hd_title">HD+</string>
+    <string name="smart_resolution_global_hd_desc">720 × 1600 · کیفیت کمتر، بیشترین بهره‌وری انرژی</string>
+    <string name="smart_resolution_per_app_paused_summary">برای شخصی‌سازی، وضوح سراسری را روی حالت بومی بگذارید</string>
     <string name="smart_resolution_per_app_title">وضوح هر برنامه</string>
     <string name="smart_resolution_per_app_summary">انتخاب وضوح رندر سفارشی برای بازی‌ها و برنامه‌ها</string>
-    <string name="smart_resolution_footer">برنامه‌ها به‌طور پیش‌فرض با وضوح بومی 1.5K اجرا می‌شوند. کاهش وضوح برای هر برنامه باعث کاهش بار GPU، گرما و مصرف انرژی می‌شود. برنامه‌ها پس از تغییر خودکار راه‌اندازی مجدد می‌شوند.</string>
+    <string name="smart_resolution_footer">کاهش وضوح نمایشگر بدون تغییر اندازه رابط کاربری، بار پردازنده گرافیکی و مصرف باتری را کاهش می‌دهد. هنگام فعال بودن وضوح سراسری سفارشی، وضوح برای هر برنامه در دسترس نیست.</string>
     <string name="smart_resolution_preview_native">1.5K · بومی</string>
     <string name="smart_resolution_preview_low">وضوح پیش‌فرض</string>
     <string name="smart_resolution_games_group">بازی‌ها</string>

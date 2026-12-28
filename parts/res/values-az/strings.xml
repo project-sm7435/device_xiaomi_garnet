@@ -211,9 +211,17 @@
     <!-- Smart Resolution -->
     <string name="smart_resolution_title">Ağıllı Həllolma</string>
     <string name="smart_resolution_summary">Görüntü aydınlığı və enerji səmərəliliyini tarazlaşdırmaq üçün tətbiq üzrə həllolmanı tənzimləyin</string>
+    <string name="smart_resolution_global_title">Qlobal ayırdetmə</string>
+    <string name="smart_resolution_global_native_title">1.5K (Standart)</string>
+    <string name="smart_resolution_global_native_desc">1220 × 2712 · Ən yaxşı ekran keyfiyyəti</string>
+    <string name="smart_resolution_global_fhd_title">FHD+</string>
+    <string name="smart_resolution_global_fhd_desc">1080 × 2400 · Yaxşı keyfiyyət, daha az enerji sərfiyyatı</string>
+    <string name="smart_resolution_global_hd_title">HD+</string>
+    <string name="smart_resolution_global_hd_desc">720 × 1600 · Aşağı keyfiyyət, ən yüksək enerji qənaəti</string>
+    <string name="smart_resolution_per_app_paused_summary">Fərdiləşdirmək üçün Qlobal ayırdetməni Standarta keçirin</string>
     <string name="smart_resolution_per_app_title">Tətbiq üzrə həllolma</string>
     <string name="smart_resolution_per_app_summary">Oyunlar və tətbiqlər üçün fərdi həllolma seçin</string>
-    <string name="smart_resolution_footer">Tətbiqlər standart olaraq yerli 1.5K həllolmasında işləyir. Ayrı-ayrı tətbiqlər üçün həllolmanı azaltmaq GPU yükünü, istiliyi və enerji sərfiyyatını azaldır. Dəyişdirildikdə tətbiqlər avtomatik yenidən başladılır.</string>
+    <string name="smart_resolution_footer">Ekran ayırdetməsini azaltmaq interfeys ölçüsünü dəyişmədən GPU yükünü və batareya sərfiyyatını azaldır. Xüsusi qlobal ayırdetmə aktiv olduqda tətbiq üzrə ayırdetmə əlçatan olmur.</string>
     <string name="smart_resolution_preview_native">1.5K · Yerli</string>
     <string name="smart_resolution_preview_low">Standart Həllolma</string>
     <string name="smart_resolution_games_group">Oyunlar</string>

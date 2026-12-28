@@ -211,9 +211,17 @@
     <!-- Smart Resolution -->
     <string name="smart_resolution_title">スマート解像度</string>
     <string name="smart_resolution_summary">アプリ別に描画解像度を調整し、鮮明さと省電力のバランスを最適化</string>
+    <string name="smart_resolution_global_title">グローバル解像度</string>
+    <string name="smart_resolution_global_native_title">1.5K (デフォルト)</string>
+    <string name="smart_resolution_global_native_desc">1220 × 2712 · 最高の表示品質</string>
+    <string name="smart_resolution_global_fhd_title">FHD+</string>
+    <string name="smart_resolution_global_fhd_desc">1080 × 2400 · 良好な品質、低消費電力</string>
+    <string name="smart_resolution_global_hd_title">HD+</string>
+    <string name="smart_resolution_global_hd_desc">720 × 1600 · 低画質、最高の省電力効率</string>
+    <string name="smart_resolution_per_app_paused_summary">カスタマイズするにはグローバル解像度をネイティブに切り替えてください</string>
     <string name="smart_resolution_per_app_title">アプリ別解像度</string>
     <string name="smart_resolution_per_app_summary">ゲームやアプリのカスタム描画解像度を選択</string>
-    <string name="smart_resolution_footer">アプリはデフォルトでネイティブ1.5K解像度で動作します。個別に解像度を下げるとGPU負荷・発熱・消費電力を削減できます。変更するとアプリは自動再起動します。</string>
+    <string name="smart_resolution_footer">画面解像度を下げると、UIのサイズを変えずにGPU負荷とバッテリー消費を抑えられます。カスタムのグローバル解像度が有効な間は、アプリごとの解像度は使用できません。</string>
     <string name="smart_resolution_preview_native">1.5K · ネイティブ</string>
     <string name="smart_resolution_preview_low">デフォルト解像度</string>
     <string name="smart_resolution_games_group">ゲーム</string>

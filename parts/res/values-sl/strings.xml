@@ -211,9 +211,17 @@
     <!-- Smart Resolution -->
     <string name="smart_resolution_title">Pametna ločljivost</string>
     <string name="smart_resolution_summary">Prilagodite ločljivost upodabljanja po aplikacijah za ravnovesje med ostrino in porabo</string>
+    <string name="smart_resolution_global_title">Globalna ločljivost</string>
+    <string name="smart_resolution_global_native_title">1.5K (Privzeto)</string>
+    <string name="smart_resolution_global_native_desc">1220 × 2712 · Najboljša kakovost zaslona</string>
+    <string name="smart_resolution_global_fhd_title">FHD+</string>
+    <string name="smart_resolution_global_fhd_desc">1080 × 2400 · Dobra kakovost, manjša poraba energije</string>
+    <string name="smart_resolution_global_hd_title">HD+</string>
+    <string name="smart_resolution_global_hd_desc">720 × 1600 · Nižja kakovost, najboljša energijska učinkovitost</string>
+    <string name="smart_resolution_per_app_paused_summary">Za prilagajanje preklopite globalno ločljivost na privzeto</string>
     <string name="smart_resolution_per_app_title">Ločljivost po aplikacijah</string>
     <string name="smart_resolution_per_app_summary">Izberite prilagojeno ločljivost za igre in aplikacije</string>
-    <string name="smart_resolution_footer">Aplikacije privzeto delujejo v izvorni ločljivosti 1.5K. Znižanje ločljivosti zmanjša obremenitev GPU, toploto in porabo energije. Aplikacije se samodejno znova zaženejo.</string>
+    <string name="smart_resolution_footer">Znižanje ločljivosti zaslona zmanjša obremenitev GPU in porabo baterije, velikost uporabniškega vmesnika pa ostane nespremenjena. Ločljivost za posamezne aplikacije ni na voljo, dokler je aktivna globalna ločljivost po meri.</string>
     <string name="smart_resolution_preview_native">1.5K · Izvorna</string>
     <string name="smart_resolution_preview_low">Privzeta ločljivost</string>
     <string name="smart_resolution_games_group">Igre</string>

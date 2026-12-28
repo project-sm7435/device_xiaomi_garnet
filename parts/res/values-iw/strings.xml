@@ -211,9 +211,17 @@
     <!-- Smart Resolution -->
     <string name="smart_resolution_title">רזולוציה חכמה</string>
     <string name="smart_resolution_summary">התאם רזולוציית עיבוד לכל אפליקציה לאיזון בין חדות לחיסכון בחשמל</string>
+    <string name="smart_resolution_global_title">רזולוציה כללית</string>
+    <string name="smart_resolution_global_native_title">1.5K (ברירת מחדל)</string>
+    <string name="smart_resolution_global_native_desc">1220 × 2712 · איכות התצוגה הטובה ביותר</string>
+    <string name="smart_resolution_global_fhd_title">FHD+</string>
+    <string name="smart_resolution_global_fhd_desc">1080 × 2400 · איכות טובה, צריכת חשמל נמוכה יותר</string>
+    <string name="smart_resolution_global_hd_title">HD+</string>
+    <string name="smart_resolution_global_hd_desc">720 × 1600 · איכות נמוכה יותר, יעילות אנרגטית מרבית</string>
+    <string name="smart_resolution_per_app_paused_summary">העבר את הרזולוציה הכללית לטבעית כדי להתאים אישית</string>
     <string name="smart_resolution_per_app_title">רזולוציה לכל אפליקציה</string>
     <string name="smart_resolution_per_app_summary">בחר רזולוציית עיבוד מותאמת למשחקים ואפליקציות</string>
-    <string name="smart_resolution_footer">אפליקציות פועלות ברזולוציית 1.5K טבעית כברירת מחדל. הורדת הרזולוציה לאפליקציות מפחיתה עומס GPU, חום וצריכת חשמל. האפליקציות מופעלות מחדש אוטומטית.</string>
+    <string name="smart_resolution_footer">הפחתת רזולוציית התצוגה מצמצמת את העומס על ה-GPU ואת צריכת הסוללה תוך שמירה על גודל הממשק ללא שינוי. רזולוציה לכל אפליקציה אינה זמינה בזמן שרזולוציה כללית מותאמת אישית פעילה.</string>
     <string name="smart_resolution_preview_native">1.5K · טבעית</string>
     <string name="smart_resolution_preview_low">רזולוציית ברירת מחדל</string>
     <string name="smart_resolution_games_group">משחקים</string>

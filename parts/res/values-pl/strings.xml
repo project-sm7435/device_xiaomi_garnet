@@ -211,9 +211,17 @@
     <!-- Smart Resolution -->
     <string name="smart_resolution_title">Inteligentna rozdzielczość</string>
     <string name="smart_resolution_summary">Dostosuj rozdzielczość renderowania dla aplikacji, aby zrównoważyć ostrość i oszczędność energii</string>
+    <string name="smart_resolution_global_title">Rozdzielczość globalna</string>
+    <string name="smart_resolution_global_native_title">1.5K (Domyślna)</string>
+    <string name="smart_resolution_global_native_desc">1220 × 2712 · Najlepsza jakość obrazu</string>
+    <string name="smart_resolution_global_fhd_title">FHD+</string>
+    <string name="smart_resolution_global_fhd_desc">1080 × 2400 · Dobra jakość, mniejsze zużycie energii</string>
+    <string name="smart_resolution_global_hd_title">HD+</string>
+    <string name="smart_resolution_global_hd_desc">720 × 1600 · Niższa jakość, najlepsza energooszczędność</string>
+    <string name="smart_resolution_per_app_paused_summary">Przełącz rozdzielczość globalną na natywną, aby dostosować</string>
     <string name="smart_resolution_per_app_title">Rozdzielczość dla aplikacji</string>
     <string name="smart_resolution_per_app_summary">Wybierz własną rozdzielczość renderowania dla gier i aplikacji</string>
-    <string name="smart_resolution_footer">Aplikacje domyślnie działają w natywnej rozdzielczości 1.5K. Obniżenie rozdzielczości zmniejsza obciążenie GPU, temperaturę i zużycie energii. Aplikacje uruchamiają się ponownie automatycznie.</string>
+    <string name="smart_resolution_footer">Obniżenie rozdzielczości ekranu zmniejsza obciążenie GPU i zużycie baterii przy zachowaniu niezmienionego rozmiaru interfejsu. Rozdzielczość dla aplikacji jest niedostępna, gdy aktywna jest niestandardowa rozdzielczość globalna.</string>
     <string name="smart_resolution_preview_native">1.5K · Natywna</string>
     <string name="smart_resolution_preview_low">Domyślna rozdzielczość</string>
     <string name="smart_resolution_games_group">Gry</string>

@@ -211,9 +211,17 @@
     <!-- Smart Resolution -->
     <string name="smart_resolution_title">Έξυπνη ανάλυση</string>
     <string name="smart_resolution_summary">Προσαρμογή ανάλυσης ανά εφαρμογή για ισορροπία ευκρίνειας και εξοικονόμησης ενέργειας</string>
+    <string name="smart_resolution_global_title">Καθολική ανάλυση</string>
+    <string name="smart_resolution_global_native_title">1.5K (Προεπιλογή)</string>
+    <string name="smart_resolution_global_native_desc">1220 × 2712 · Καλύτερη ποιότητα οθόνης</string>
+    <string name="smart_resolution_global_fhd_title">FHD+</string>
+    <string name="smart_resolution_global_fhd_desc">1080 × 2400 · Καλή ποιότητα, χαμηλότερη κατανάλωση ενέργειας</string>
+    <string name="smart_resolution_global_hd_title">HD+</string>
+    <string name="smart_resolution_global_hd_desc">720 × 1600 · Χαμηλότερη ποιότητα, βέλτιστη ενεργειακή απόδοση</string>
+    <string name="smart_resolution_per_app_paused_summary">Αλλάξτε την καθολική ανάλυση σε εγγενή για προσαρμογή</string>
     <string name="smart_resolution_per_app_title">Ανάλυση ανά εφαρμογή</string>
     <string name="smart_resolution_per_app_summary">Επιλέξτε προσαρμοσμένη ανάλυση για παιχνίδια και εφαρμογές</string>
-    <string name="smart_resolution_footer">Οι εφαρμογές εκτελούνται στην εγγενή ανάλυση 1.5K από προεπιλογή. Η μείωση της ανάλυσης ανά εφαρμογή μειώνει το φορτίο GPU, τη θερμότητα και την κατανάλωση. Οι εφαρμογές επανεκκινούνται αυτόματα.</string>
+    <string name="smart_resolution_footer">Η μείωση της ανάλυσης οθόνης μειώνει το φορτίο της GPU και τη χρήση μπαταρίας διατηρώντας το μέγεθος του UI αμετάβλητο. Η ανάλυση ανά εφαρμογή δεν είναι διαθέσιμη όσο είναι ενεργή μια προσαρμοσμένη καθολική ανάλυση.</string>
     <string name="smart_resolution_preview_native">1.5K · Εγγενής</string>
     <string name="smart_resolution_preview_low">Προεπιλεγμένη ανάλυση</string>
     <string name="smart_resolution_games_group">Παιχνίδια</string>

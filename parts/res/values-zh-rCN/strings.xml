@@ -211,9 +211,17 @@
     <!-- Smart Resolution -->
     <string name="smart_resolution_title">智能分辨率</string>
     <string name="smart_resolution_summary">按应用调整渲染分辨率，平衡画面清晰度与功耗</string>
+    <string name="smart_resolution_global_title">全局分辨率</string>
+    <string name="smart_resolution_global_native_title">1.5K（默认）</string>
+    <string name="smart_resolution_global_native_desc">1220 × 2712 · 最佳显示画质</string>
+    <string name="smart_resolution_global_fhd_title">FHD+</string>
+    <string name="smart_resolution_global_fhd_desc">1080 × 2400 · 画质良好，功耗更低</string>
+    <string name="smart_resolution_global_hd_title">HD+</string>
+    <string name="smart_resolution_global_hd_desc">720 × 1600 · 较低画质，最佳能效表现</string>
+    <string name="smart_resolution_per_app_paused_summary">将全局分辨率切换为原生以自定义</string>
     <string name="smart_resolution_per_app_title">分应用分辨率</string>
     <string name="smart_resolution_per_app_summary">为游戏和应用选择自定义渲染分辨率</string>
-    <string name="smart_resolution_footer">应用默认以原生 1.5K 分辨率运行。降低单个应用的分辨率可减少 GPU 负载、发热和功耗。更改后应用将自动重启。</string>
+    <string name="smart_resolution_footer">降低显示分辨率可在保持界面大小不变的同时减少 GPU 负载和电池消耗。启用自定义全局分辨率时，分应用分辨率将不可用。</string>
     <string name="smart_resolution_preview_native">1.5K · 原生</string>
     <string name="smart_resolution_preview_low">默认分辨率</string>
     <string name="smart_resolution_games_group">游戏</string>

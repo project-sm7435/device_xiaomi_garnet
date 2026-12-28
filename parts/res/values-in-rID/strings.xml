@@ -211,9 +211,17 @@
     <!-- Smart Resolution -->
     <string name="smart_resolution_title">Resolusi Cerdas</string>
     <string name="smart_resolution_summary">Sesuaikan resolusi render per aplikasi untuk menyeimbangkan kejernihan dan efisiensi daya</string>
+    <string name="smart_resolution_global_title">Resolusi global</string>
+    <string name="smart_resolution_global_native_title">1.5K (Default)</string>
+    <string name="smart_resolution_global_native_desc">1220 × 2712 · Kualitas tampilan terbaik</string>
+    <string name="smart_resolution_global_fhd_title">FHD+</string>
+    <string name="smart_resolution_global_fhd_desc">1080 × 2400 · Kualitas baik, konsumsi daya lebih rendah</string>
+    <string name="smart_resolution_global_hd_title">HD+</string>
+    <string name="smart_resolution_global_hd_desc">720 × 1600 · Kualitas lebih rendah, efisiensi daya terbaik</string>
+    <string name="smart_resolution_per_app_paused_summary">Ubah resolusi global ke Asli untuk menyesuaikan</string>
     <string name="smart_resolution_per_app_title">Resolusi per aplikasi</string>
     <string name="smart_resolution_per_app_summary">Pilih resolusi render khusus untuk game dan aplikasi</string>
-    <string name="smart_resolution_footer">Aplikasi berjalan pada resolusi asli 1.5K secara default. Menurunkan resolusi per aplikasi mengurangi beban GPU, panas, dan konsumsi daya. Aplikasi otomatis dimulai ulang saat diubah.</string>
+    <string name="smart_resolution_footer">Menurunkan resolusi layar mengurangi beban GPU dan penggunaan baterai tanpa mengubah ukuran antarmuka. Resolusi per aplikasi tidak tersedia saat resolusi global kustom aktif.</string>
     <string name="smart_resolution_preview_native">1.5K · Asli</string>
     <string name="smart_resolution_preview_low">Resolusi Default</string>
     <string name="smart_resolution_games_group">Game</string>

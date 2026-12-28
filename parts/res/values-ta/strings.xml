@@ -211,9 +211,17 @@
     <!-- Smart Resolution -->
     <string name="smart_resolution_title">ஸ்மார்ட் தெளிவுத்திறன்</string>
     <string name="smart_resolution_summary">காட்சித் தெளிவு மற்றும் மின் சேமிப்பை சமநிலைப்படுத்த செயலி வாரியான தெளிவுத்திறனை சரிசெய்யவும்</string>
+    <string name="smart_resolution_global_title">உலகளாவிய தெளிவுத்திறன்</string>
+    <string name="smart_resolution_global_native_title">1.5K (இயல்புநிலை)</string>
+    <string name="smart_resolution_global_native_desc">1220 × 2712 · சிறந்த காட்சித் தரம்</string>
+    <string name="smart_resolution_global_fhd_title">FHD+</string>
+    <string name="smart_resolution_global_fhd_desc">1080 × 2400 · நல்ல தரம், குறைந்த மின் நுகர்வு</string>
+    <string name="smart_resolution_global_hd_title">HD+</string>
+    <string name="smart_resolution_global_hd_desc">720 × 1600 · குறைந்த தரம், சிறந்த மின் சேமிப்பு</string>
+    <string name="smart_resolution_per_app_paused_summary">தனிப்பயனாக்க உலகளாவிய தெளிவுத்திறனை இயல்புநிலைக்கு மாற்றவும்</string>
     <string name="smart_resolution_per_app_title">செயலி வாரியான தெளிவுத்திறன்</string>
     <string name="smart_resolution_per_app_summary">கேம்கள் மற்றும் செயலிகளுக்கு தனிப்பயன் தெளிவுத்திறனைத் தேர்ந்தெடுக்கவும்</string>
-    <string name="smart_resolution_footer">செயலிகள் இயல்பாக 1.5K தெளிவுத்திறனில் இயங்கும். தெளிவுத்திறனைக் குறைப்பதால் GPU சுமை, வெப்பம் மற்றும் மின் நுகர்வு குறையும். மாற்றும்போது செயலிகள் தானாக மறுதொடக்கம் ஆகும்.</string>
+    <string name="smart_resolution_footer">திரை தெளிவுத்திறனைக் குறைப்பதால் UI அளவு மாறாமல் GPU சுமையும் பேட்டரி பயன்பாடும் குறையும். தனிப்பயன் உலகளாவிய தெளிவுத்திறன் செயலில் இருக்கும்போது செயலி வாரியான தெளிவுத்திறன் கிடைக்காது.</string>
     <string name="smart_resolution_preview_native">1.5K · இயல்பு</string>
     <string name="smart_resolution_preview_low">இயல்புநிலை தெளிவுத்திறன்</string>
     <string name="smart_resolution_games_group">கேம்கள்</string>

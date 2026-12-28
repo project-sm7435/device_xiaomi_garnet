@@ -211,9 +211,17 @@
     <!-- Smart Resolution -->
     <string name="smart_resolution_title">Độ phân giải thông minh</string>
     <string name="smart_resolution_summary">Điều chỉnh độ phân giải kết xuất theo ứng dụng để cân bằng độ sắc nét và tiết kiệm pin</string>
+    <string name="smart_resolution_global_title">Độ phân giải toàn cục</string>
+    <string name="smart_resolution_global_native_title">1.5K (Mặc định)</string>
+    <string name="smart_resolution_global_native_desc">1220 × 2712 · Chất lượng hiển thị tốt nhất</string>
+    <string name="smart_resolution_global_fhd_title">FHD+</string>
+    <string name="smart_resolution_global_fhd_desc">1080 × 2400 · Chất lượng tốt, tiết kiệm điện hơn</string>
+    <string name="smart_resolution_global_hd_title">HD+</string>
+    <string name="smart_resolution_global_hd_desc">720 × 1600 · Chất lượng thấp hơn, tiết kiệm pin tối đa</string>
+    <string name="smart_resolution_per_app_paused_summary">Chuyển độ phân giải toàn cục về Gốc để tùy chỉnh</string>
     <string name="smart_resolution_per_app_title">Độ phân giải theo ứng dụng</string>
     <string name="smart_resolution_per_app_summary">Chọn độ phân giải kết xuất tùy chỉnh cho trò chơi và ứng dụng</string>
-    <string name="smart_resolution_footer">Ứng dụng chạy ở độ phân giải gốc 1.5K theo mặc định. Giảm độ phân giải cho từng ứng dụng giúp giảm tải GPU, nhiệt độ và điện năng tiêu thụ. Ứng dụng sẽ tự động khởi động lại khi thay đổi.</string>
+    <string name="smart_resolution_footer">Giảm độ phân giải màn hình giúp giảm tải GPU và mức tiêu thụ pin mà vẫn giữ nguyên kích thước giao diện. Độ phân giải theo từng ứng dụng sẽ không khả dụng khi độ phân giải toàn cục tùy chỉnh đang bật.</string>
     <string name="smart_resolution_preview_native">1.5K · Gốc</string>
     <string name="smart_resolution_preview_low">Độ phân giải mặc định</string>
     <string name="smart_resolution_games_group">Trò chơi</string>

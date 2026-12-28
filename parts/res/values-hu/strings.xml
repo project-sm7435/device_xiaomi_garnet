@@ -211,9 +211,17 @@
     <!-- Smart Resolution -->
     <string name="smart_resolution_title">Intelligens felbontás</string>
     <string name="smart_resolution_summary">Alkalmazásonkénti renderelési felbontás beállítása a képélesség és az energiahatékonyság egyensúlyáért</string>
+    <string name="smart_resolution_global_title">Globális felbontás</string>
+    <string name="smart_resolution_global_native_title">1.5K (Alapértelmezett)</string>
+    <string name="smart_resolution_global_native_desc">1220 × 2712 · Legjobb megjelenítési minőség</string>
+    <string name="smart_resolution_global_fhd_title">FHD+</string>
+    <string name="smart_resolution_global_fhd_desc">1080 × 2400 · Jó minőség, alacsonyabb energiafogyasztás</string>
+    <string name="smart_resolution_global_hd_title">HD+</string>
+    <string name="smart_resolution_global_hd_desc">720 × 1600 · Alacsonyabb minőség, legjobb energiahatékonyság</string>
+    <string name="smart_resolution_per_app_paused_summary">A testreszabáshoz váltsa a globális felbontást natívra</string>
     <string name="smart_resolution_per_app_title">Alkalmazásonkénti felbontás</string>
     <string name="smart_resolution_per_app_summary">Egyéni renderelési felbontás választása játékokhoz és alkalmazásokhoz</string>
-    <string name="smart_resolution_footer">Az alkalmazások alapértelmezetten natív 1,5K felbontáson futnak. A felbontás csökkentése mérsékli a GPU-terhelést, a hőt és a fogyasztást. Módosításkor az alkalmazások automatikusan újraindulnak.</string>
+    <string name="smart_resolution_footer">A kijelző felbontásának csökkentése mérsékli a GPU-terhelést és az akkumulátorhasználatot, miközben a felület mérete változatlan marad. Egyéni globális felbontás használatakor az alkalmazásonkénti felbontás nem érhető el.</string>
     <string name="smart_resolution_preview_native">1.5K · Natív</string>
     <string name="smart_resolution_preview_low">Alapértelmezett felbontás</string>
     <string name="smart_resolution_games_group">Játékok</string>

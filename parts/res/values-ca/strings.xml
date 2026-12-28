@@ -211,9 +211,17 @@
     <!-- Smart Resolution -->
     <string name="smart_resolution_title">Resolució intel·ligent</string>
     <string name="smart_resolution_summary">Ajusta la resolució de renderització per aplicació per equilibrar nitidesa i eficiència energètica</string>
+    <string name="smart_resolution_global_title">Resolució global</string>
+    <string name="smart_resolution_global_native_title">1.5K (Predeterminada)</string>
+    <string name="smart_resolution_global_native_desc">1220 × 2712 · Millor qualitat de pantalla</string>
+    <string name="smart_resolution_global_fhd_title">FHD+</string>
+    <string name="smart_resolution_global_fhd_desc">1080 × 2400 · Bona qualitat, menor consum d\'energia</string>
+    <string name="smart_resolution_global_hd_title">HD+</string>
+    <string name="smart_resolution_global_hd_desc">720 × 1600 · Menor qualitat, màxima eficiència energètica</string>
+    <string name="smart_resolution_per_app_paused_summary">Canvia la resolució global a nativa per personalitzar</string>
     <string name="smart_resolution_per_app_title">Resolució per aplicació</string>
     <string name="smart_resolution_per_app_summary">Tria una resolució personalitzada per a jocs i aplicacions</string>
-    <string name="smart_resolution_footer">Les aplicacions s\'executen a resolució nativa 1,5K per defecte. Reduir la resolució per aplicació disminueix la càrrega de la GPU, la calor i el consum. Les aplicacions es reinicien automàticament en canviar-la.</string>
+    <string name="smart_resolution_footer">Reduir la resolució de pantalla disminueix la càrrega de la GPU i el consum de bateria sense canviar la mida de la interfície. La resolució per aplicació no està disponible mentre hi hagi una resolució global personalitzada activa.</string>
     <string name="smart_resolution_preview_native">1.5K · Nativa</string>
     <string name="smart_resolution_preview_low">Resolució per defecte</string>
     <string name="smart_resolution_games_group">Jocs</string>

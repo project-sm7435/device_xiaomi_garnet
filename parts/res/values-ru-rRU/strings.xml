@@ -211,9 +211,17 @@
     <!-- Smart Resolution -->
     <string name="smart_resolution_title">Умное разрешение</string>
     <string name="smart_resolution_summary">Настройка разрешения рендеринга для приложений ради баланса чёткости и автономности</string>
+    <string name="smart_resolution_global_title">Глобальное разрешение</string>
+    <string name="smart_resolution_global_native_title">1.5K (По умолчанию)</string>
+    <string name="smart_resolution_global_native_desc">1220 × 2712 · Наилучшее качество изображения</string>
+    <string name="smart_resolution_global_fhd_title">FHD+</string>
+    <string name="smart_resolution_global_fhd_desc">1080 × 2400 · Хорошее качество, меньше расход энергии</string>
+    <string name="smart_resolution_global_hd_title">HD+</string>
+    <string name="smart_resolution_global_hd_desc">720 × 1600 · Ниже качество, максимальная энергоэффективность</string>
+    <string name="smart_resolution_per_app_paused_summary">Переключите глобальное разрешение на родное для настройки</string>
     <string name="smart_resolution_per_app_title">Разрешение по приложениям</string>
     <string name="smart_resolution_per_app_summary">Выберите разрешение рендеринга для игр и приложений</string>
-    <string name="smart_resolution_footer">По умолчанию приложения работают в родном разрешении 1.5K. Снижение разрешения уменьшает нагрузку на GPU, нагрев и расход энергии. Приложения перезапускаются автоматически.</string>
+    <string name="smart_resolution_footer">Снижение разрешения экрана уменьшает нагрузку на GPU и расход батареи, сохраняя прежний размер интерфейса. Настройка разрешения для отдельных приложений недоступна при активном пользовательском глобальном разрешении.</string>
     <string name="smart_resolution_preview_native">1.5K · Родное</string>
     <string name="smart_resolution_preview_low">Разрешение по умолчанию</string>
     <string name="smart_resolution_games_group">Игры</string>

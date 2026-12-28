@@ -211,9 +211,17 @@
     <!-- Smart Resolution -->
     <string name="smart_resolution_title">स्मार्ट रिज़ॉल्यूशन</string>
     <string name="smart_resolution_summary">स्पष्टता और ऊर्जा दक्षता में संतुलन के लिए प्रति-ऐप रेंडरिंग रिज़ॉल्यूशन समायोजित करें</string>
+    <string name="smart_resolution_global_title">ग्लोबल रिज़ॉल्यूशन</string>
+    <string name="smart_resolution_global_native_title">1.5K (डिफ़ॉल्ट)</string>
+    <string name="smart_resolution_global_native_desc">1220 × 2712 · सर्वश्रेष्ठ डिस्प्ले गुणवत्ता</string>
+    <string name="smart_resolution_global_fhd_title">FHD+</string>
+    <string name="smart_resolution_global_fhd_desc">1080 × 2400 · अच्छी गुणवत्ता, कम बिजली खपत</string>
+    <string name="smart_resolution_global_hd_title">HD+</string>
+    <string name="smart_resolution_global_hd_desc">720 × 1600 · कम गुणवत्ता, सर्वश्रेष्ठ ऊर्जा दक्षता</string>
+    <string name="smart_resolution_per_app_paused_summary">कस्टमाइज़ करने के लिए ग्लोबल रिज़ॉल्यूशन को नेटिव पर स्विच करें</string>
     <string name="smart_resolution_per_app_title">प्रति-ऐप रिज़ॉल्यूशन</string>
     <string name="smart_resolution_per_app_summary">गेम और ऐप्स के लिए कस्टम रेंडरिंग रिज़ॉल्यूशन चुनें</string>
-    <string name="smart_resolution_footer">ऐप्स डिफ़ॉल्ट रूप से नेटिव 1.5K रिज़ॉल्यूशन पर चलते हैं। अलग-अलग ऐप्स के लिए रिज़ॉल्यूशन कम करने से GPU लोड, गर्मी और बिजली की खपत घटती है। बदलने पर ऐप्स स्वतः पुनरारंभ होते हैं।</string>
+    <string name="smart_resolution_footer">डिस्प्ले रिज़ॉल्यूशन कम करने से UI का आकार बदले बिना GPU लोड और बैटरी की खपत घटती है। कस्टम ग्लोबल रिज़ॉल्यूशन सक्रिय होने पर प्रति-ऐप रिज़ॉल्यूशन उपलब्ध नहीं होता।</string>
     <string name="smart_resolution_preview_native">1.5K · नेटिव</string>
     <string name="smart_resolution_preview_low">डिफ़ॉल्ट रिज़ॉल्यूशन</string>
     <string name="smart_resolution_games_group">गेम्स</string>

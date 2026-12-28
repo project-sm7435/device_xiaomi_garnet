@@ -211,9 +211,17 @@
     <!-- Smart Resolution -->
     <string name="smart_resolution_title">الدقة الذكية</string>
     <string name="smart_resolution_summary">ضبط دقة العرض لكل تطبيق للموازنة بين الوضوح وكفاءة الطاقة</string>
+    <string name="smart_resolution_global_title">الدقة العامة</string>
+    <string name="smart_resolution_global_native_title">1.5K (افتراضي)</string>
+    <string name="smart_resolution_global_native_desc">1220 × 2712 · أفضل جودة عرض</string>
+    <string name="smart_resolution_global_fhd_title">FHD+</string>
+    <string name="smart_resolution_global_fhd_desc">1080 × 2400 · جودة جيدة واستهلاك طاقة أقل</string>
+    <string name="smart_resolution_global_hd_title">HD+</string>
+    <string name="smart_resolution_global_hd_desc">720 × 1600 · جودة أقل وأفضل كفاءة للطاقة</string>
+    <string name="smart_resolution_per_app_paused_summary">بدّل الدقة العامة إلى الأصلية للتخصيص</string>
     <string name="smart_resolution_per_app_title">الدقة لكل تطبيق</string>
     <string name="smart_resolution_per_app_summary">اختر دقة عرض مخصصة للألعاب والتطبيقات</string>
-    <string name="smart_resolution_footer">تعمل التطبيقات بدقة 1.5K الأصلية افتراضياً. يقلل خفض الدقة لتطبيقات محددة من حمل وحدة معالجة الرسوميات والحرارة واستهلاك الطاقة. يُعاد تشغيل التطبيقات تلقائياً عند التغيير.</string>
+    <string name="smart_resolution_footer">يقلل خفض دقة الشاشة من حمل وحدة معالجة الرسوميات واستهلاك البطارية مع الحفاظ على حجم الواجهة دون تغيير. لا تتوفر الدقة لكل تطبيق أثناء تفعيل دقة عامة مخصصة.</string>
     <string name="smart_resolution_preview_native">1.5K · أصلية</string>
     <string name="smart_resolution_preview_low">الدقة الافتراضية</string>
     <string name="smart_resolution_games_group">الألعاب</string>

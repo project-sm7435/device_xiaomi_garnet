@@ -3,22 +3,38 @@ package org.lineageos.settings.resolution
 import android.app.ActivityManager
 import android.app.compat.PackageOverride
 import android.content.Context
-import android.provider.Settings
 import android.content.pm.ApplicationInfo
 import android.os.RemoteException
 import android.os.ServiceManager
+import android.os.UserHandle
+import android.provider.Settings
 import android.util.ArrayMap
 import android.util.Log
+import android.view.Display
+import android.view.WindowManagerGlobal
 import com.android.internal.compat.CompatibilityOverrideConfig
 import com.android.internal.compat.IPlatformCompat
 import org.lineageos.settings.R
 import org.lineageos.settings.thermal.ThermalUtils
+import kotlin.math.roundToInt
 
 object SmartResolutionUtils {
 
     private const val TAG = "SmartResolutionUtils"
     private const val PREFS_NAME = "smart_resolution_prefs"
     private const val KEY_PREFIX = "scale_"
+    private const val KEY_GLOBAL_MODE = "global_resolution_mode"
+
+    private const val NATIVE_WIDTH = 1220
+    private const val NATIVE_HEIGHT = 2712
+
+    const val GLOBAL_NATIVE = "native"
+    const val GLOBAL_FHD = "fhd"
+    const val GLOBAL_HD = "hd"
+
+    val ALL_GLOBAL_MODES = arrayOf(
+        GLOBAL_NATIVE, GLOBAL_FHD, GLOBAL_HD
+    )
 
     const val SCALE_NATIVE = "100"
     const val SCALE_90 = "90"
@@ -56,6 +72,87 @@ object SmartResolutionUtils {
         return ThermalUtils(context).getStateForPackage(pkg) == ThermalUtils.STATE_GAMING
     }
 
+    fun getGlobalResolution(context: Context): String {
+        val prefs = context.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
+        return prefs.getString(KEY_GLOBAL_MODE, GLOBAL_NATIVE) ?: GLOBAL_NATIVE
+    }
+
+    fun isGlobalOverrideActive(context: Context): Boolean {
+        return getGlobalResolution(context) != GLOBAL_NATIVE
+    }
+
+    fun setGlobalResolution(context: Context, mode: String) {
+        val prefs = context.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
+        val previousMode = prefs.getString(KEY_GLOBAL_MODE, GLOBAL_NATIVE) ?: GLOBAL_NATIVE
+        if (previousMode == mode) return
+
+        val wm = WindowManagerGlobal.getWindowManagerService()
+        if (wm == null) {
+            Log.e(TAG, "IWindowManager service unavailable")
+            return
+        }
+
+        val savedApps = getAllConfiguredApps(context)
+
+        try {
+            if (mode == GLOBAL_NATIVE) {
+                wm.clearForcedDisplaySize(Display.DEFAULT_DISPLAY)
+                wm.clearForcedDisplayDensityForUser(Display.DEFAULT_DISPLAY, UserHandle.USER_CURRENT)
+
+                for ((pkg, scale) in savedApps) {
+                    applyCompatScale(context, pkg, scale)
+                }
+            } else {
+                if (previousMode == GLOBAL_NATIVE) {
+                    for (pkg in savedApps.keys) {
+                        applyCompatScale(context, pkg, SCALE_NATIVE)
+                    }
+                }
+
+                val (targetW, targetH) = when (mode) {
+                    GLOBAL_FHD -> 1080 to 2400
+                    GLOBAL_HD -> 720 to 1600
+                    else -> NATIVE_WIDTH to NATIVE_HEIGHT
+                }
+                val baseDensity = wm.getInitialDisplayDensity(Display.DEFAULT_DISPLAY)
+                val targetDensity = (baseDensity * (targetW.toFloat() / NATIVE_WIDTH.toFloat())).roundToInt()
+
+                wm.setForcedDisplaySize(Display.DEFAULT_DISPLAY, targetW, targetH)
+                wm.setForcedDisplayDensityForUser(Display.DEFAULT_DISPLAY, targetDensity, UserHandle.USER_CURRENT)
+            }
+
+            prefs.edit().putString(KEY_GLOBAL_MODE, mode).apply()
+            refreshDefaultIme(context)
+        } catch (e: RemoteException) {
+            Log.e(TAG, "Failed to apply global resolution mode $mode", e)
+        } catch (e: SecurityException) {
+            Log.e(TAG, "Permission denied applying global resolution mode $mode", e)
+        }
+    }
+
+    fun getGlobalTitleRes(mode: String): Int = when (mode) {
+        GLOBAL_FHD -> R.string.smart_resolution_global_fhd_title
+        GLOBAL_HD -> R.string.smart_resolution_global_hd_title
+        else -> R.string.smart_resolution_global_native_title
+    }
+
+    fun getGlobalDescRes(mode: String): Int = when (mode) {
+        GLOBAL_FHD -> R.string.smart_resolution_global_fhd_desc
+        GLOBAL_HD -> R.string.smart_resolution_global_hd_desc
+        else -> R.string.smart_resolution_global_native_desc
+    }
+
+    fun getAllConfiguredApps(context: Context): Map<String, String> {
+        val prefs = context.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
+        val result = mutableMapOf<String, String>()
+        for ((key, value) in prefs.all) {
+            if (key.startsWith(KEY_PREFIX) && value is String && value != SCALE_NATIVE) {
+                result[key.removePrefix(KEY_PREFIX)] = value
+            }
+        }
+        return result
+    }
+
     fun getAppScale(context: Context, packageName: String): String {
         val prefs = context.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
         return prefs.getString(KEY_PREFIX + packageName, SCALE_NATIVE) ?: SCALE_NATIVE
@@ -68,7 +165,9 @@ object SmartResolutionUtils {
         } else {
             prefs.edit().putString(KEY_PREFIX + packageName, scale).apply()
         }
-        applyCompatScale(context, packageName, scale)
+        if (!isGlobalOverrideActive(context)) {
+            applyCompatScale(context, packageName, scale)
+        }
     }
 
     private fun applyCompatScale(context: Context, packageName: String, scale: String) {

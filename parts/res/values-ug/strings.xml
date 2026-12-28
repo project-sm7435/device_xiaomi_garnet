@@ -211,9 +211,17 @@
     <!-- Smart Resolution -->
     <string name="smart_resolution_title">ئەقلىي ئېنىقلىق</string>
     <string name="smart_resolution_summary">سۈزۈكلۈك بىلەن توك تېجەشنى تەڭپۇڭلاشتۇرۇش ئۈچۈن ئەپ بويىچە ئېنىقلىقنى تەڭشەڭ</string>
+    <string name="smart_resolution_global_title">ئومۇمىي ئېنىقلىق</string>
+    <string name="smart_resolution_global_native_title">1.5K (سۈكۈتتىكى)</string>
+    <string name="smart_resolution_global_native_desc">1220 × 2712 · ئەڭ ياخشى كۆرسىتىش سۈپىتى</string>
+    <string name="smart_resolution_global_fhd_title">FHD+</string>
+    <string name="smart_resolution_global_fhd_desc">1080 × 2400 · ياخشى سۈپەت، تۆۋەن توك سەرپىياتى</string>
+    <string name="smart_resolution_global_hd_title">HD+</string>
+    <string name="smart_resolution_global_hd_desc">720 × 1600 · تۆۋەن سۈپەت، ئەڭ ياخشى توك تېجەش</string>
+    <string name="smart_resolution_per_app_paused_summary">تەڭشەش ئۈچۈن ئومۇمىي ئېنىقلىقنى ئەسلىگە ئالماشتۇرۇڭ</string>
     <string name="smart_resolution_per_app_title">ئەپ بويىچە ئېنىقلىق</string>
     <string name="smart_resolution_per_app_summary">ئويۇن ۋە ئەپلەر ئۈچۈن خاس ئېنىقلىق تاللاڭ</string>
-    <string name="smart_resolution_footer">ئەپلەر سۈكۈتتە ئەسلى 1.5K ئېنىقلىقتا ئىجرا بولىدۇ. ئېنىقلىقنى تۆۋەنلىتىش GPU يۈكى، قىزىش ۋە توك سەرپىياتىنى ئازايتىدۇ. ئۆزگەرتىلگەندە ئەپلەر ئاپتوماتىك قايتا قوزغىلىدۇ.</string>
+    <string name="smart_resolution_footer">ئېكران ئېنىقلىقىنى تۆۋەنلىتىش كۆرۈنمە يۈز چوڭلۇقىنى ئۆزگەرتمەي GPU يۈكى ۋە باتارېيە سەرپىياتىنى ئازايتىدۇ. خاس ئومۇمىي ئېنىقلىق ئاكتىپ ۋاقىتتا ئەپ ئايرىم ئېنىقلىقىنى ئىشلەتكىلى بولمايدۇ.</string>
     <string name="smart_resolution_preview_native">1.5K · ئەسلى</string>
     <string name="smart_resolution_preview_low">سۈكۈتتىكى ئېنىقلىق</string>
     <string name="smart_resolution_games_group">ئويۇنلار</string>
