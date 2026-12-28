@@ -211,9 +211,17 @@
     <!-- Smart Resolution -->
     <string name="smart_resolution_title">Smart oppløysing</string>
     <string name="smart_resolution_summary">Juster oppløysing per app for å balansera skarpheit og straumsparing</string>
+    <string name="smart_resolution_global_title">Global oppløysing</string>
+    <string name="smart_resolution_global_native_title">1.5K (Standard)</string>
+    <string name="smart_resolution_global_native_desc">1220 × 2712 · Beste skjermkvalitet</string>
+    <string name="smart_resolution_global_fhd_title">FHD+</string>
+    <string name="smart_resolution_global_fhd_desc">1080 × 2400 · God kvalitet, lågare straumbruk</string>
+    <string name="smart_resolution_global_hd_title">HD+</string>
+    <string name="smart_resolution_global_hd_desc">720 × 1600 · Lågare kvalitet, beste straumeffektivitet</string>
+    <string name="smart_resolution_per_app_paused_summary">Byt global oppløysing til standard for å tilpasse</string>
     <string name="smart_resolution_per_app_title">Oppløysing per app</string>
     <string name="smart_resolution_per_app_summary">Vel eigendefinert oppløysing for spel og appar</string>
-    <string name="smart_resolution_footer">Appar køyrer i standard 1.5K-oppløysing som standard. Lågare oppløysing per app reduserer GPU-belastning, varme og straumforbruk. Appar vert starta på nytt automatisk.</string>
+    <string name="smart_resolution_footer">Å senke skjermoppløysinga reduserer GPU-belastninga og batteribruken utan å endre storleiken på brukargrensesnittet. Oppløysing per app er ikkje tilgjengeleg medan ei eigendefinert global oppløysing er aktiv.</string>
     <string name="smart_resolution_preview_native">1.5K · Standard</string>
     <string name="smart_resolution_preview_low">Standardoppløysing</string>
     <string name="smart_resolution_games_group">Spel</string>

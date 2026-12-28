@@ -211,9 +211,17 @@
     <!-- Smart Resolution -->
     <string name="smart_resolution_title">Akıllı Çözünürlük</string>
     <string name="smart_resolution_summary">Görüntü netliği ve güç verimliliğini dengelemek için uygulama bazlı çözünürlüğü ayarlayın</string>
+    <string name="smart_resolution_global_title">Genel çözünürlük</string>
+    <string name="smart_resolution_global_native_title">1.5K (Varsayılan)</string>
+    <string name="smart_resolution_global_native_desc">1220 × 2712 · En iyi ekran kalitesi</string>
+    <string name="smart_resolution_global_fhd_title">FHD+</string>
+    <string name="smart_resolution_global_fhd_desc">1080 × 2400 · İyi kalite, daha düşük güç tüketimi</string>
+    <string name="smart_resolution_global_hd_title">HD+</string>
+    <string name="smart_resolution_global_hd_desc">720 × 1600 · Daha düşük kalite, en iyi güç verimliliği</string>
+    <string name="smart_resolution_per_app_paused_summary">Özelleştirmek için genel çözünürlüğü yerel olarak değiştirin</string>
     <string name="smart_resolution_per_app_title">Uygulama bazlı çözünürlük</string>
     <string name="smart_resolution_per_app_summary">Oyunlar ve uygulamalar için özel işleme çözünürlüğü seçin</string>
-    <string name="smart_resolution_footer">Uygulamalar varsayılan olarak yerel 1.5K çözünürlükte çalışır. Çözünürlüğü düşürmek GPU yükünü, ısıyı ve güç tüketimini azaltır. Değiştirildiğinde uygulamalar otomatik yeniden başlar.</string>
+    <string name="smart_resolution_footer">Ekran çözünürlüğünü düşürmek, arayüz boyutunu değiştirmeden GPU yükünü ve pil tüketimini azaltır. Özel genel çözünürlük etkinken uygulama bazlı çözünürlük kullanılamaz.</string>
     <string name="smart_resolution_preview_native">1.5K · Yerel</string>
     <string name="smart_resolution_preview_low">Varsayılan Çözünürlük</string>
     <string name="smart_resolution_games_group">Oyunlar</string>

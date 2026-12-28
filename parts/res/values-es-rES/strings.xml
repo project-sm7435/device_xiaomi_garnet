@@ -211,9 +211,17 @@
     <!-- Smart Resolution -->
     <string name="smart_resolution_title">Resolución inteligente</string>
     <string name="smart_resolution_summary">Ajusta la resolución de renderizado por aplicación para equilibrar nitidez y eficiencia energética</string>
+    <string name="smart_resolution_global_title">Resolución global</string>
+    <string name="smart_resolution_global_native_title">1.5K (Predeterminada)</string>
+    <string name="smart_resolution_global_native_desc">1220 × 2712 · Mejor calidad de pantalla</string>
+    <string name="smart_resolution_global_fhd_title">FHD+</string>
+    <string name="smart_resolution_global_fhd_desc">1080 × 2400 · Buena calidad, menor consumo de energía</string>
+    <string name="smart_resolution_global_hd_title">HD+</string>
+    <string name="smart_resolution_global_hd_desc">720 × 1600 · Menor calidad, máxima eficiencia energética</string>
+    <string name="smart_resolution_per_app_paused_summary">Cambia la resolución global a nativa para personalizar</string>
     <string name="smart_resolution_per_app_title">Resolución por aplicación</string>
     <string name="smart_resolution_per_app_summary">Elige una resolución personalizada para juegos y aplicaciones</string>
-    <string name="smart_resolution_footer">Las aplicaciones se ejecutan a resolución nativa 1.5K por defecto. Reducir la resolución por aplicación disminuye la carga de la GPU, el calor y el consumo. Las apps se reinician automáticamente al cambiarla.</string>
+    <string name="smart_resolution_footer">Reducir la resolución de pantalla disminuye la carga de la GPU y el consumo de batería sin cambiar el tamaño de la interfaz. La resolución por aplicación no está disponible mientras haya una resolución global personalizada activa.</string>
     <string name="smart_resolution_preview_native">1.5K · Nativa</string>
     <string name="smart_resolution_preview_low">Resolución predeterminada</string>
     <string name="smart_resolution_games_group">Juegos</string>

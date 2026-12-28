@@ -211,9 +211,17 @@
     <!-- Smart Resolution -->
     <string name="smart_resolution_title">وردیی زیرەک</string>
     <string name="smart_resolution_summary">ڕێکخستنی وردیی وێنە بۆ هەر ئەپێک بۆ هاوسەنگیی ڕوونی و وزە</string>
+    <string name="smart_resolution_global_title">وردبینیی گشتی</string>
+    <string name="smart_resolution_global_native_title">1.5K (بنەڕەتی)</string>
+    <string name="smart_resolution_global_native_desc">1220 × 2712 · باشترین کوالێتیی شاشە</string>
+    <string name="smart_resolution_global_fhd_title">FHD+</string>
+    <string name="smart_resolution_global_fhd_desc">1080 × 2400 · کوالێتیی باش، بەکارهێنانی وزەی کەمتر</string>
+    <string name="smart_resolution_global_hd_title">HD+</string>
+    <string name="smart_resolution_global_hd_desc">720 × 1600 · کوالێتیی کەمتر، باشترین کارایی وزە</string>
+    <string name="smart_resolution_per_app_paused_summary">بۆ ڕێکخستن، وردبینیی گشتی بگۆڕە بۆ بنەڕەتی</string>
     <string name="smart_resolution_per_app_title">وردیی بۆ هەر ئەپێک</string>
     <string name="smart_resolution_per_app_summary">وردیی تایبەت هەڵبژێرە بۆ یاری و ئەپەکان</string>
-    <string name="smart_resolution_footer">ئەپەکان بە شێوەی بنەڕەتی بە وردیی 1.5K کار دەکەن. کەمکردنەوەی وردیی بۆ ئەپەکان باری GPU و گەرمی و بەکارهێنانی وزە کەم دەکاتەوە. لە کاتی گۆڕاندا ئەپەکان خۆکار دەستپێدەکەنەوە.</string>
+    <string name="smart_resolution_footer">کەمکردنەوەی وردبینیی شاشە باری GPU و بەکارهێنانی پاتری کەم دەکاتەوە بەبێ گۆڕینی قەبارەی ڕووکار. وردبینی بۆ هەر بەرنامەیەک لەکار دەکەوێت کاتێک وردبینیی گشتیی تایبەت چالاکە.</string>
     <string name="smart_resolution_preview_native">1.5K · بنەڕەتی</string>
     <string name="smart_resolution_preview_low">وردیی بنەڕەتی</string>
     <string name="smart_resolution_games_group">یارییەکان</string>

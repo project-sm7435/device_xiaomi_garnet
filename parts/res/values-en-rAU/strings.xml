@@ -211,9 +211,17 @@
     <!-- Smart Resolution -->
     <string name="smart_resolution_title">Smart Resolution</string>
     <string name="smart_resolution_summary">Adjust per-app rendering resolution to balance visual clarity and power efficiency</string>
+    <string name="smart_resolution_global_title">Global resolution</string>
+    <string name="smart_resolution_global_native_title">1.5K (Default)</string>
+    <string name="smart_resolution_global_native_desc">1220 × 2712 · Best display quality</string>
+    <string name="smart_resolution_global_fhd_title">FHD+</string>
+    <string name="smart_resolution_global_fhd_desc">1080 × 2400 · Good quality, lower power usage</string>
+    <string name="smart_resolution_global_hd_title">HD+</string>
+    <string name="smart_resolution_global_hd_desc">720 × 1600 · Lower quality, best power efficiency</string>
+    <string name="smart_resolution_per_app_paused_summary">Switch Global resolution to Native to customize</string>
     <string name="smart_resolution_per_app_title">Per-app resolution</string>
     <string name="smart_resolution_per_app_summary">Choose custom rendering resolution for games and apps</string>
-    <string name="smart_resolution_footer">Apps run at native 1.5K resolution by default. Lowering resolution for individual apps reduces GPU load, heat, and power consumption. Apps restart automatically when changed.</string>
+    <string name="smart_resolution_footer">Lowering display resolution reduces GPU load and battery usage while keeping UI size unchanged. Per-app resolution is unavailable while a custom global resolution is active.</string>
     <string name="smart_resolution_preview_native">1.5K · Native</string>
     <string name="smart_resolution_preview_low">Default Resolution</string>
     <string name="smart_resolution_games_group">Games</string>

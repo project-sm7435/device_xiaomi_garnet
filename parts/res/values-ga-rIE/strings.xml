@@ -211,9 +211,17 @@
     <!-- Smart Resolution -->
     <string name="smart_resolution_title">Taifeach Cliste</string>
     <string name="smart_resolution_summary">Coigeartaigh taifeach rindreála in aghaidh na haipe chun soiléireacht agus éifeachtúlacht chumhachta a chothromú</string>
+    <string name="smart_resolution_global_title">Taifeach domhanda</string>
+    <string name="smart_resolution_global_native_title">1.5K (Réamhshocrú)</string>
+    <string name="smart_resolution_global_native_desc">1220 × 2712 · Cáilíocht taispeána is fearr</string>
+    <string name="smart_resolution_global_fhd_title">FHD+</string>
+    <string name="smart_resolution_global_fhd_desc">1080 × 2400 · Cáilíocht mhaith, úsáid cumhachta níos ísle</string>
+    <string name="smart_resolution_global_hd_title">HD+</string>
+    <string name="smart_resolution_global_hd_desc">720 × 1600 · Cáilíocht níos ísle, éifeachtúlacht cumhachta is fearr</string>
+    <string name="smart_resolution_per_app_paused_summary">Athraigh an taifeach domhanda go dúchasach le saincheapadh</string>
     <string name="smart_resolution_per_app_title">Taifeach in aghaidh na haipe</string>
     <string name="smart_resolution_per_app_summary">Roghnaigh taifeach rindreála saincheaptha do chluichí agus aipeanna</string>
-    <string name="smart_resolution_footer">Ritheann aipeanna ag taifeach dúchais 1.5K de réir réamhshocraithe. Laghdaíonn ísliú taifigh d\'aipeanna aonair ualach GPU, teas agus ídiú cumhachta. Atosaíonn aipeanna go huathoibríoch nuair a athraítear iad.</string>
+    <string name="smart_resolution_footer">Laghdaíonn ísliú taifigh an taispeána ualach GPU agus úsáid ceallraí gan méid an chomhéadain a athrú. Níl taifeach de réir aipe ar fáil nuair a bhíonn taifeach domhanda saincheaptha gníomhach.</string>
     <string name="smart_resolution_preview_native">1.5K · Dúchais</string>
     <string name="smart_resolution_preview_low">Taifeach Réamhshocraithe</string>
     <string name="smart_resolution_games_group">Cluichí</string>

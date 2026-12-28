@@ -211,9 +211,17 @@
     <!-- Smart Resolution -->
     <string name="smart_resolution_title">스마트 해상도</string>
     <string name="smart_resolution_summary">선명도와 전력 효율의 균형을 위해 앱별 렌더링 해상도 조정</string>
+    <string name="smart_resolution_global_title">전역 해상도</string>
+    <string name="smart_resolution_global_native_title">1.5K (기본값)</string>
+    <string name="smart_resolution_global_native_desc">1220 × 2712 · 최상의 디스플레이 화질</string>
+    <string name="smart_resolution_global_fhd_title">FHD+</string>
+    <string name="smart_resolution_global_fhd_desc">1080 × 2400 · 좋은 화질, 낮은 전력 소모</string>
+    <string name="smart_resolution_global_hd_title">HD+</string>
+    <string name="smart_resolution_global_hd_desc">720 × 1600 · 낮은 화질, 최상의 전력 효율</string>
+    <string name="smart_resolution_per_app_paused_summary">사용자 지정하려면 전역 해상도를 기본으로 전환하세요</string>
     <string name="smart_resolution_per_app_title">앱별 해상도</string>
     <string name="smart_resolution_per_app_summary">게임 및 앱의 사용자 지정 렌더링 해상도 선택</string>
-    <string name="smart_resolution_footer">앱은 기본적으로 네이티브 1.5K 해상도로 실행됩니다. 개별 앱의 해상도를 낮추면 GPU 부하, 발열 및 전력 소모가 줄어듭니다. 변경 시 앱이 자동으로 재시작됩니다.</string>
+    <string name="smart_resolution_footer">디스플레이 해상도를 낮추면 UI 크기를 유지하면서 GPU 부하와 배터리 소모를 줄일 수 있습니다. 사용자 지정 전역 해상도가 활성화되어 있는 동안에는 앱별 해상도를 사용할 수 없습니다.</string>
     <string name="smart_resolution_preview_native">1.5K · 네이티브</string>
     <string name="smart_resolution_preview_low">기본 해상도</string>
     <string name="smart_resolution_games_group">게임</string>

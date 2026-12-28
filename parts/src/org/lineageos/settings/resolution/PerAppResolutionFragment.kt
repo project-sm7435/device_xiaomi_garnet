@@ -3,11 +3,12 @@ package org.lineageos.settings.resolution
 import android.content.Context
 import android.content.Intent
 import android.content.pm.PackageManager
-import android.view.inputmethod.InputMethodManager
 import android.graphics.drawable.Drawable
 import android.os.Bundle
+import android.provider.MediaStore
 import android.text.Editable
 import android.text.TextWatcher
+import android.view.inputmethod.InputMethodManager
 import android.widget.EditText
 import androidx.preference.Preference
 import androidx.preference.PreferenceCategory
@@ -76,6 +77,21 @@ class PerAppResolutionFragment : SettingsBasePreferenceFragment() {
         }
     }
 
+    private fun getCameraPackages(pm: PackageManager): Set<String> {
+        val cameraIntent = Intent(MediaStore.ACTION_IMAGE_CAPTURE)
+        val resolveInfos = pm.queryIntentActivities(cameraIntent, PackageManager.MATCH_ALL)
+        val packages = resolveInfos.mapNotNull { it.activityInfo?.packageName }.toMutableSet()
+        packages.addAll(
+            listOf(
+                "com.android.camera",
+                "com.android.camera2",
+                "org.lineageos.aperture",
+                "com.google.android.GoogleCamera"
+            )
+        )
+        return packages
+    }
+
     private fun loadInstalledApps(context: Context) {
         mAllApps.clear()
         val pm = context.packageManager
@@ -87,10 +103,17 @@ class PerAppResolutionFragment : SettingsBasePreferenceFragment() {
         val uniqueApps = mutableMapOf<String, AppEntry>()
         val imm = context.getSystemService(InputMethodManager::class.java)
         val imePackages = imm?.inputMethodList?.map { it.packageName }?.toSet() ?: emptySet()
+        val cameraPackages = getCameraPackages(pm)
 
         for (info in resolved) {
             val pkg = info.activityInfo?.packageName ?: continue
-            if (pkg == context.packageName || uniqueApps.containsKey(pkg) || imePackages.contains(pkg)) continue
+            if (pkg == context.packageName ||
+                uniqueApps.containsKey(pkg) ||
+                imePackages.contains(pkg) ||
+                cameraPackages.contains(pkg)
+            ) {
+                continue
+            }
             try {
                 val appInfo = pm.getApplicationInfo(pkg, 0)
                 val isGame = SmartResolutionUtils.isGame(context, appInfo, pkg)

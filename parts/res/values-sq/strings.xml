@@ -211,9 +211,17 @@
     <!-- Smart Resolution -->
     <string name="smart_resolution_title">Rezolucioni inteligjent</string>
     <string name="smart_resolution_summary">Rregullo rezolucionin për aplikacion për të balancuar qartësinë dhe efikasitetin energjetik</string>
+    <string name="smart_resolution_global_title">Rezolucioni global</string>
+    <string name="smart_resolution_global_native_title">1.5K (Parazgjedhja)</string>
+    <string name="smart_resolution_global_native_desc">1220 × 2712 · Cilësia më e mirë e ekranit</string>
+    <string name="smart_resolution_global_fhd_title">FHD+</string>
+    <string name="smart_resolution_global_fhd_desc">1080 × 2400 · Cilësi e mirë, konsum më i ulët energjie</string>
+    <string name="smart_resolution_global_hd_title">HD+</string>
+    <string name="smart_resolution_global_hd_desc">720 × 1600 · Cilësi më e ulët, efikasiteti më i mirë i energjisë</string>
+    <string name="smart_resolution_per_app_paused_summary">Kalo rezolucionin global në origjinal për ta personalizuar</string>
     <string name="smart_resolution_per_app_title">Rezolucioni sipas aplikacionit</string>
     <string name="smart_resolution_per_app_summary">Zgjidh rezolucion të personalizuar për lojëra dhe aplikacione</string>
-    <string name="smart_resolution_footer">Aplikacionet punojnë në rezolucionin bazë 1.5K si parazgjedhje. Ulja e rezolucionit ul ngarkesën e GPU-së, nxehtësinë dhe konsumin. Aplikacionet rinisin automatikisht.</string>
+    <string name="smart_resolution_footer">Ulja e rezolucionit të ekranit redukton ngarkesën e GPU-së dhe përdorimin e baterisë duke ruajtur të pandryshuar madhësinë e ndërfaqes. Rezolucioni për aplikacion nuk është i disponueshëm kur një rezolucion global i personalizuar është aktiv.</string>
     <string name="smart_resolution_preview_native">1.5K · Bazë</string>
     <string name="smart_resolution_preview_low">Rezolucioni i parazgjedhur</string>
     <string name="smart_resolution_games_group">Lojëra</string>
