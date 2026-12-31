@@ -8,3 +8,4 @@ ro.product.odm.name=garnetp_global
 
 # USB
 vendor.usb.product_string=POCO X6 5G
+ro.miui.region=GL
