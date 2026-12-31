@@ -8,3 +8,4 @@ ro.product.odm.name=garnet_in
 
 # USB
 vendor.usb.product_string=Redmi Note 13 Pro 5G
+ro.miui.region=IN
