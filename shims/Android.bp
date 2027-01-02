@@ -1,0 +1,5 @@
+cc_library_shared {
+    name: "libqti_perfd_client_shim",
+    srcs: ["libqti_perfd_client_shim.cpp"],
+    vendor: true,
+}
