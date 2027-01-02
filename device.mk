@@ -345,7 +345,10 @@ SPAMMY_LOG_TAGS := \
 
 ifneq ($(TARGET_BUILD_VARIANT),eng)
 PRODUCT_VENDOR_PROPERTIES += \
-    $(foreach tag,$(SPAMMY_LOG_TAGS),log.tag.$(tag)=W)
+    $(foreach tag,$(SPAMMY_LOG_TAGS),log.tag.$(tag)=W) \
+    log.tag.ANDR-PERF-UTIL=S \
+    log.tag.ANDR-PERF-RESOURCEQS=S \
+    log.tag.ANDR-PERF-OPTSHANDLER=S
 endif
 
 # Overlay
